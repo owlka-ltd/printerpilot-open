@@ -1,0 +1,20 @@
+{
+  "gcode_state": "RUNNING",
+  "layer_num": 4,
+  "nozzle_temper": 207,
+  "nozzle_target_temper": 164,
+  "device": {
+    "extruder": {"info": [{"id": 0, "temp": 15728880, "hnow": 0, "htar": 0, "snow": 63488, "star": 63488, "stat": 197376}], "state": 1},
+    "nozzle": {"info": [
+      {"id": 16, "addr_id": 0, "diameter": 0.4, "temp": 36, "snow": 8192, "stat": 160},
+      {"id": 17, "addr_id": 1, "diameter": 0.4, "temp": 36, "snow": 8193, "stat": 160},
+      {"id": 18, "addr_id": 2, "diameter": 0.4, "temp": 36, "snow": 64768, "stat": 160},
+      {"id": 19, "addr_id": 3, "diameter": 0.4, "temp": 36, "snow": 8195, "stat": 160},
+      {"id": 20, "addr_id": 4, "diameter": 0.4, "temp": 10748111, "snow": 8196, "stat": 184},
+      {"id": 21, "addr_id": 5, "diameter": 0.4, "temp": 36, "snow": 64255, "stat": 1},
+      {"id": 22, "addr_id": 6, "diameter": 0.4, "temp": 37, "snow": 8198, "stat": 160},
+      {"id": 0, "addr_id": 7, "diameter": 0.4, "temp": 15728880, "snow": 63488, "stat": 176},
+      {"id": 24, "addr_id": 8, "diameter": 0.4, "temp": 37, "snow": 8200, "stat": 160}
+    ]}
+  }
+}

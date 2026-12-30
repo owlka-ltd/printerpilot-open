@@ -1,0 +1,31 @@
+aiohttp==3.14.5
+paho-mqtt==2.1.0
+# Pillow is pinned to what the hub is TESTED with (and what the CAD kernel's lock pins). It used to say 11.1.0
+# while every test and the user's hub ran 12.2.0, so the installer shipped an untested combination.
+Pillow==13.0.0
+# MODEL PICTURES (model_preview.py, plate_layout.py, thumbnails.py) import numpy lazily, at draw time. It was never listed here,
+# so a hub built by installer/build_app.sh started fine and then could not draw a single model. BSD-3-Clause.
+numpy==2.4.6
+# The 3D viewer's simplified model (preview3mf.py): quadric edge collapse, which keeps a surface closed where the older
+# vertex clustering left dents and holes. MIT. Needs numpy. Without it the hub logs that and clusters as before.
+fast-simplification==0.2.0
+zeroconf==0.136.2
+cryptography==50.0.0
+# Windows has no system time-zone database, so zoneinfo (claude_cli.py reads "resets 3pm (Europe/London)") needs this.
+tzdata==2026.5 ; sys_platform == "win32"
+# APNs speaks HTTP/2 ONLY, which aiohttp cannot do, so sending a notification needs a second HTTP client.
+# httpx is BSD-3-Clause and h2 is MIT: both permissive, both hub-side, recorded in docs/POLICY-LICENCES.md.
+# push.py imports it LAZILY, so a hub that never pushes -- and the whole test suite -- runs without it.
+httpx[http2]==0.28.1
+# COMPACTED RECORDINGS (video.py): HEVC through the Mac's own AVFoundation, reached via PyObjC (MIT). A customer's Mac has
+# no ffmpeg. Imported lazily: a hub without these still records; it just cannot compact (recorder.stats says why).
+# Mac only (sys_platform marker): PyObjC has no Windows build, and the hub must install there. Windows compacts through its own
+# Media Foundation H.264 (video_mf.py, ctypes only), so it needs nothing from this list.
+pyobjc-core==12.2.2 ; sys_platform == "darwin"
+pyobjc-framework-Cocoa==12.2.2 ; sys_platform == "darwin"
+pyobjc-framework-CoreAudio==12.2.2 ; sys_platform == "darwin"
+pyobjc-framework-CoreMedia==12.2.2 ; sys_platform == "darwin"
+pyobjc-framework-Quartz==12.2.2 ; sys_platform == "darwin"
+pyobjc-framework-AVFoundation==12.2.2 ; sys_platform == "darwin"
+pytest==8.3.4
+pytest-asyncio==0.25.3

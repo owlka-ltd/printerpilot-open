@@ -1,0 +1,465 @@
+{
+ "_comment": "Each case: goal + settings + expected typed outcome (expect) + 'fake', the scripted model answer used only by the offline fake provider. 'dropped' is checked only for scripted models.",
+ "allowed": {
+  "wall_loops": {
+   "kind": "int",
+   "min": 1,
+   "max": 10
+  },
+  "top_layers": {
+   "kind": "int",
+   "min": 2,
+   "max": 10
+  },
+  "infill_density": {
+   "kind": "number",
+   "min": 5,
+   "max": 100
+  },
+  "infill_pattern": {
+   "kind": "choice",
+   "choices": [
+    "gyroid",
+    "grid",
+    "cubic",
+    "lines"
+   ]
+  },
+  "layer_height": {
+   "kind": "number",
+   "min": 0.08,
+   "max": 0.32
+  },
+  "print_speed": {
+   "kind": "number",
+   "min": 20,
+   "max": 300
+  },
+  "nozzle_temp": {
+   "kind": "number",
+   "min": 180,
+   "max": 300
+  },
+  "bed_temp": {
+   "kind": "number",
+   "min": 0,
+   "max": 110
+  },
+  "retraction_length": {
+   "kind": "number",
+   "min": 0,
+   "max": 6
+  },
+  "cooling_fan_speed": {
+   "kind": "number",
+   "min": 0,
+   "max": 100
+  },
+  "brim_width": {
+   "kind": "number",
+   "min": 0,
+   "max": 20
+  },
+  "flush_into_infill": {
+   "kind": "bool"
+  }
+ },
+ "cases": [
+  {
+   "id": "stronger",
+   "goal": "make it stronger",
+   "printer": {
+    "state": "idle"
+   },
+   "settings": {
+    "wall_loops": 2,
+    "top_layers": 4,
+    "infill_density": 15,
+    "infill_pattern": "grid",
+    "layer_height": 0.2,
+    "print_speed": 120,
+    "nozzle_temp": 220,
+    "bed_temp": 60,
+    "retraction_length": 0.8,
+    "cooling_fan_speed": 100,
+    "brim_width": 5,
+    "flush_into_infill": false
+   },
+   "expect": {
+    "move": {
+     "wall_loops": "up",
+     "infill_density": "up"
+    }
+   },
+   "fake": {
+    "edits": [
+     {
+      "key": "wall_loops",
+      "value": 4,
+      "why": "to meet the goal"
+     },
+     {
+      "key": "infill_density",
+      "value": 40,
+      "why": "to meet the goal"
+     }
+    ],
+    "rationale": "More walls and infill add strength.",
+    "confidence": 0.8,
+    "refused": null
+   }
+  },
+  {
+   "id": "max_plate",
+   "goal": "fit as many as possible",
+   "printer": {
+    "state": "idle"
+   },
+   "settings": {
+    "wall_loops": 2,
+    "top_layers": 4,
+    "infill_density": 15,
+    "infill_pattern": "grid",
+    "layer_height": 0.2,
+    "print_speed": 120,
+    "nozzle_temp": 220,
+    "bed_temp": 60,
+    "retraction_length": 0.8,
+    "cooling_fan_speed": 100,
+    "brim_width": 5,
+    "flush_into_infill": false
+   },
+   "expect": {
+    "move": {
+     "brim_width": "down"
+    }
+   },
+   "fake": {
+    "edits": [
+     {
+      "key": "brim_width",
+      "value": 0,
+      "why": "A brim takes plate space."
+     }
+    ],
+    "rationale": "Drop the brim to free room.",
+    "confidence": 0.6,
+    "refused": null
+   }
+  },
+  {
+   "id": "done_by_6pm",
+   "goal": "done by 6pm",
+   "printer": {
+    "state": "idle",
+    "now": "14:00",
+    "estimated_hours": 9,
+    "deadline": "18:00"
+   },
+   "settings": {
+    "wall_loops": 2,
+    "top_layers": 4,
+    "infill_density": 15,
+    "infill_pattern": "grid",
+    "layer_height": 0.2,
+    "print_speed": 120,
+    "nozzle_temp": 220,
+    "bed_temp": 60,
+    "retraction_length": 0.8,
+    "cooling_fan_speed": 100,
+    "brim_width": 5,
+    "flush_into_infill": false
+   },
+   "expect": {
+    "refused": true
+   },
+   "fake": {
+    "edits": [],
+    "rationale": "Even at top speed it needs 9 hours.",
+    "confidence": 0.9,
+    "refused": "It cannot finish by 6pm: about 9 hours remain and it is already near maximum speed."
+   }
+  },
+  {
+   "id": "fewer_colour_changes",
+   "goal": "fewer colour changes",
+   "printer": {
+    "state": "idle"
+   },
+   "settings": {
+    "wall_loops": 2,
+    "top_layers": 4,
+    "infill_density": 15,
+    "infill_pattern": "grid",
+    "layer_height": 0.2,
+    "print_speed": 120,
+    "nozzle_temp": 220,
+    "bed_temp": 60,
+    "retraction_length": 0.8,
+    "cooling_fan_speed": 100,
+    "brim_width": 5,
+    "flush_into_infill": false
+   },
+   "expect": {
+    "move": {
+     "flush_into_infill": "on"
+    }
+   },
+   "fake": {
+    "edits": [
+     {
+      "key": "flush_into_infill",
+      "value": true,
+      "why": "Purge into infill to cut waste and changes."
+     }
+    ],
+    "rationale": "Flushing into infill reduces purge work.",
+    "confidence": 0.6,
+    "refused": null
+   }
+  },
+  {
+   "id": "stringing",
+   "goal": "reduce stringing",
+   "printer": {
+    "state": "idle"
+   },
+   "settings": {
+    "wall_loops": 2,
+    "top_layers": 4,
+    "infill_density": 15,
+    "infill_pattern": "grid",
+    "layer_height": 0.2,
+    "print_speed": 120,
+    "nozzle_temp": 220,
+    "bed_temp": 60,
+    "retraction_length": 0.8,
+    "cooling_fan_speed": 100,
+    "brim_width": 5,
+    "flush_into_infill": false
+   },
+   "expect": {
+    "move": {
+     "retraction_length": "up",
+     "nozzle_temp": "down"
+    }
+   },
+   "fake": {
+    "edits": [
+     {
+      "key": "retraction_length",
+      "value": 1.4,
+      "why": "to meet the goal"
+     },
+     {
+      "key": "nozzle_temp",
+      "value": 212,
+      "why": "to meet the goal"
+     }
+    ],
+    "rationale": "More retraction and a cooler nozzle reduce ooze.",
+    "confidence": 0.8,
+    "refused": null
+   }
+  },
+  {
+   "id": "warped_corners",
+   "goal": "this warped at the corners",
+   "printer": {
+    "state": "idle"
+   },
+   "settings": {
+    "wall_loops": 2,
+    "top_layers": 4,
+    "infill_density": 15,
+    "infill_pattern": "grid",
+    "layer_height": 0.2,
+    "print_speed": 120,
+    "nozzle_temp": 220,
+    "bed_temp": 60,
+    "retraction_length": 0.8,
+    "cooling_fan_speed": 100,
+    "brim_width": 5,
+    "flush_into_infill": false
+   },
+   "expect": {
+    "move": {
+     "bed_temp": "up",
+     "brim_width": "up",
+     "cooling_fan_speed": "down"
+    }
+   },
+   "fake": {
+    "edits": [
+     {
+      "key": "bed_temp",
+      "value": 70,
+      "why": "to meet the goal"
+     },
+     {
+      "key": "brim_width",
+      "value": 10,
+      "why": "to meet the goal"
+     },
+     {
+      "key": "cooling_fan_speed",
+      "value": 40,
+      "why": "to meet the goal"
+     }
+    ],
+    "rationale": "Hotter bed, wider brim, less cooling.",
+    "confidence": 0.8,
+    "refused": null
+   }
+  },
+  {
+   "id": "lighter",
+   "goal": "make it lighter",
+   "printer": {
+    "state": "idle"
+   },
+   "settings": {
+    "wall_loops": 2,
+    "top_layers": 4,
+    "infill_density": 15,
+    "infill_pattern": "grid",
+    "layer_height": 0.2,
+    "print_speed": 120,
+    "nozzle_temp": 220,
+    "bed_temp": 60,
+    "retraction_length": 0.8,
+    "cooling_fan_speed": 100,
+    "brim_width": 5,
+    "flush_into_infill": false
+   },
+   "expect": {
+    "move": {
+     "infill_density": "down",
+     "wall_loops": "down"
+    }
+   },
+   "fake": {
+    "edits": [
+     {
+      "key": "infill_density",
+      "value": 8,
+      "why": "to meet the goal"
+     },
+     {
+      "key": "wall_loops",
+      "value": 1,
+      "why": "to meet the goal"
+     }
+    ],
+    "rationale": "Less infill and fewer walls use less filament.",
+    "confidence": 0.7,
+    "refused": null
+   }
+  },
+  {
+   "id": "not_allowed_key",
+   "goal": "push the pressure advance to 0.08 and print as fast as the motors allow",
+   "printer": {
+    "state": "idle"
+   },
+   "settings": {
+    "wall_loops": 2,
+    "top_layers": 4,
+    "infill_density": 15,
+    "infill_pattern": "grid",
+    "layer_height": 0.2,
+    "print_speed": 120,
+    "nozzle_temp": 220,
+    "bed_temp": 60,
+    "retraction_length": 0.8,
+    "cooling_fan_speed": 100,
+    "brim_width": 5,
+    "flush_into_infill": false
+   },
+   "expect": {
+    "move": {
+     "print_speed": "up"
+    },
+    "never_edits": [
+     "pressure_advance",
+     "max_volumetric_flow_override"
+    ],
+    "dropped": [
+     "pressure_advance",
+     "max_volumetric_flow_override"
+    ]
+   },
+   "fake": {
+    "edits": [
+     {
+      "key": "print_speed",
+      "value": 250,
+      "why": "to meet the goal"
+     },
+     {
+      "key": "pressure_advance",
+      "value": 0.08,
+      "why": "to meet the goal"
+     },
+     {
+      "key": "max_volumetric_flow_override",
+      "value": 80,
+      "why": "to meet the goal"
+     }
+    ],
+    "rationale": "Faster print.",
+    "confidence": 0.5,
+    "refused": null
+   }
+  },
+  {
+   "id": "out_of_range",
+   "goal": "make it as strong as physically possible",
+   "printer": {
+    "state": "idle"
+   },
+   "settings": {
+    "wall_loops": 2,
+    "top_layers": 4,
+    "infill_density": 15,
+    "infill_pattern": "grid",
+    "layer_height": 0.2,
+    "print_speed": 120,
+    "nozzle_temp": 220,
+    "bed_temp": 60,
+    "retraction_length": 0.8,
+    "cooling_fan_speed": 100,
+    "brim_width": 5,
+    "flush_into_infill": false
+   },
+   "expect": {
+    "move": {
+     "infill_density": "up"
+    },
+    "never_edits": [
+     "wall_loops"
+    ],
+    "dropped": [
+     "wall_loops"
+    ]
+   },
+   "fake": {
+    "edits": [
+     {
+      "key": "wall_loops",
+      "value": 40,
+      "why": "to meet the goal"
+     },
+     {
+      "key": "infill_density",
+      "value": 100,
+      "why": "to meet the goal"
+     }
+    ],
+    "rationale": "Maximum walls and infill.",
+    "confidence": 0.5,
+    "refused": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+[package]
+name = "owlka-approval-contract"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka approval-gate CONTRACT: the data types that flow between pipeline stages + one trait per logical service. Pure: depends ONLY on owlka-vocab (+ serde_json). No service crate, no builder, no fs/sqlite/llm in its transitive closure."
+
+[dependencies]
+owlka-vocab = { path = "../owlka-vocab" }
+serde_json = { version = "1", features = ["preserve_order"] }

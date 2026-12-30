@@ -1,0 +1,63 @@
+{
+ "count": 6,
+ "hidden": [
+  {
+   "option": "X-Api-Key",
+   "where": "in macro notify"
+  },
+  {
+   "option": "variable_api_key",
+   "where": "in macro notify"
+  }
+ ],
+ "macros": [
+  {
+   "description": null,
+   "gcode": "  G91\n  G1 Z10\n  G90\n  G28 X Y",
+   "name": "_toolhead_park_pause_cancel",
+   "renamed_from": null,
+   "variables": {}
+  },
+  {
+   "description": null,
+   "gcode": "  _TOOLHEAD_PARK_PAUSE_CANCEL\n  CANCEL_PRINT_BASE",
+   "name": "cancel_print",
+   "renamed_from": null,
+   "variables": {}
+  },
+  {
+   "description": null,
+   "gcode": "  SET_PIN PIN=main_led VALUE=1",
+   "name": "mainled_on",
+   "renamed_from": null,
+   "variables": {}
+  },
+  {
+   "description": null,
+   "gcode": "  RUN_SHELL_COMMAND CMD=curl PARAMS=\"-H 'X-Api-Key: [hidden]' http://localhost/x\"",
+   "name": "notify",
+   "renamed_from": null,
+   "variables": {
+    "api_key": "[hidden]"
+   }
+  },
+  {
+   "description": null,
+   "gcode": "  PAUSE_BASE\n  _TOOLHEAD_PARK_PAUSE_CANCEL",
+   "name": "pause",
+   "renamed_from": "PAUSE_BASE",
+   "variables": {}
+  },
+  {
+   "description": "Resume the print",
+   "gcode": "  {% set e = 1 %}\n  _TOOLHEAD_PARK_PAUSE_CANCEL\n  G28 Z\n  RESUME_BASE",
+   "name": "resume",
+   "renamed_from": "RESUME_BASE",
+   "variables": {
+    "state": "idle"
+   }
+  }
+ ],
+ "note": "I hid the value of 2 settings that look like passwords or keys: X-Api-Key in macro notify, variable_api_key in macro notify. Everything else is shown as it is. Ask to include them if you want to see them.",
+ "redacted": 2
+}

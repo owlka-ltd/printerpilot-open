@@ -1,0 +1,10 @@
+PrinterPilot
+Copyright (c) 2026 Owlka Ltd
+
+This repository holds parts under different licences. docs/POLICY-LICENCES.md says which licence covers which folder and lists the
+third-party software PrinterPilot uses.
+
+PrinterPilot is not affiliated with or endorsed by Bambu Lab, Snapmaker, Sovol, OrcaSlicer, MakerWorld, Printables, Thingiverse or
+MyMiniFactory. Their names are used only to say what PrinterPilot works with.
+
+The licences cover the code, not the PrinterPilot or Owlka names, icons and logos. See TRADEMARKS.md.

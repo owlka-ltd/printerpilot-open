@@ -1,0 +1,552 @@
+{
+ "accepted": {
+  "has_plan": false,
+  "job_id": "c5066420d2c3",
+  "phase": "candidate",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "",
+   "percent": null,
+   "stage": "queued"
+  },
+  "request": {
+   "filament": [
+    "Acme PLA"
+   ],
+   "locks": [],
+   "machine": "Acme A1 (0.4 nozzle)",
+   "model": "Dragon Egg.stl",
+   "overrides": {},
+   "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+  },
+  "state": "queued"
+ },
+ "driver_sent": {
+  "acme-a1": [],
+  "mystery": [],
+  "sv08-max": []
+ },
+ "job_unknown": {
+  "body": {
+   "fix": "",
+   "reason": "No such slicing job."
+  },
+  "status": 404
+ },
+ "jobs": {
+  "done": {
+   "has_plan": false,
+   "job_id": "c5066420d2c3",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.4,
+    "message": "finished",
+    "percent": 100.0,
+    "stage": "done"
+   },
+   "request": {
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "Dragon Egg.stl",
+    "overrides": {},
+    "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+   },
+   "result": {
+    "duration_s": 0.22,
+    "error": null,
+    "exit_code": 0,
+    "filament_cost": 0.1,
+    "filament_g": 36.4,
+    "filament_mm": 1020.5,
+    "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-sd12hkj8/data/slicer/jobs/c5066420d2c3-candidate/out/plate_1.gcode",
+    "layer_count": 130,
+    "object_height_mm": 26.0,
+    "ok": true,
+    "override_effects": {},
+    "plate_count": 1,
+    "predicted_time_s": 8045,
+    "resolved_setting_count": 17,
+    "warnings": []
+   },
+   "state": "done"
+  },
+  "done_two_plates": {
+   "has_plan": false,
+   "job_id": "d4f844900855",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.1,
+    "message": "finished",
+    "percent": 100.0,
+    "stage": "done"
+   },
+   "request": {
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "Dragon Egg.stl",
+    "overrides": {},
+    "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+   },
+   "result": {
+    "duration_s": 0.11,
+    "error": null,
+    "exit_code": 0,
+    "filament_cost": 0.1,
+    "filament_g": 36.4,
+    "filament_mm": 1020.5,
+    "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-sd12hkj8/data/slicer/jobs/d4f844900855-candidate/out/plate_1.gcode",
+    "layer_count": 130,
+    "object_height_mm": 26.0,
+    "ok": true,
+    "override_effects": {},
+    "plate_count": 2,
+    "predicted_time_s": 8045,
+    "resolved_setting_count": 17,
+    "warnings": [
+     "2 plates were produced; reporting plate_1.gcode."
+    ]
+   },
+   "state": "done",
+   "warnings": [
+    "2 plates were produced; reporting plate_1.gcode."
+   ]
+  },
+  "failed_invalid_setting": {
+   "has_plan": false,
+   "job_id": "6b3f56b46d68",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.1,
+    "message": "OrcaSlicer refused a setting value as invalid, so nothing was sliced. Orca's own message, which names the setting, is attached.",
+    "percent": null,
+    "stage": "failed"
+   },
+   "request": {
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "Dragon Egg.stl",
+    "overrides": {},
+    "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+   },
+   "result": {
+    "duration_s": 0.11,
+    "error": {
+     "exit_code": 238,
+     "kind": "invalid_setting",
+     "log": "fake orca log line 1\nfake orca log line 2\n",
+     "message": "OrcaSlicer refused a setting value as invalid, so nothing was sliced. Orca's own message, which names the setting, is attached.",
+     "recognised": "Param values in 3mf/config error:  layer_height: invalid value -1.000000",
+     "stderr": "Param values in 3mf/config error: \nlayer_height: invalid value -1.000000\n",
+     "stdout": "run found error, exit\n"
+    },
+    "exit_code": 238,
+    "filament_cost": null,
+    "filament_g": null,
+    "filament_mm": null,
+    "gcode_path": null,
+    "layer_count": null,
+    "object_height_mm": null,
+    "ok": false,
+    "override_effects": {},
+    "plate_count": 1,
+    "predicted_time_s": null,
+    "resolved_setting_count": 0,
+    "warnings": []
+   },
+   "state": "failed"
+  },
+  "failed_noisy": {
+   "has_plan": false,
+   "job_id": "d9e22a70bc4b",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.1,
+    "message": "OrcaSlicer failed with exit code 3. Its output is attached unmodified.",
+    "percent": null,
+    "stage": "failed"
+   },
+   "request": {
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "Dragon Egg.stl",
+    "overrides": {},
+    "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+   },
+   "result": {
+    "duration_s": 0.11,
+    "error": {
+     "exit_code": 3,
+     "kind": "nonzero_exit",
+     "log": "fake orca log line 1\nfake orca log line 2\n",
+     "message": "OrcaSlicer failed with exit code 3. Its output is attached unmodified.",
+     "recognised": null,
+     "stderr": "boom\n",
+     "stdout": "something unrecognised happened\n"
+    },
+    "exit_code": 3,
+    "filament_cost": null,
+    "filament_g": null,
+    "filament_mm": null,
+    "gcode_path": null,
+    "layer_count": null,
+    "object_height_mm": null,
+    "ok": false,
+    "override_effects": {},
+    "plate_count": 1,
+    "predicted_time_s": null,
+    "resolved_setting_count": 0,
+    "warnings": []
+   },
+   "state": "failed"
+  },
+  "failed_silent": {
+   "has_plan": false,
+   "job_id": "d4da20b1d6fc",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.1,
+    "message": "OrcaSlicer failed (exit code 232) and printed no explanation. The log file contents, if any, are attached.",
+    "percent": null,
+    "stage": "failed"
+   },
+   "request": {
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "Dragon Egg.stl",
+    "overrides": {},
+    "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+   },
+   "result": {
+    "duration_s": 0.11,
+    "error": {
+     "exit_code": 232,
+     "kind": "nonzero_exit",
+     "log": "fake orca log line 1\nfake orca log line 2\n",
+     "message": "OrcaSlicer failed (exit code 232) and printed no explanation. The log file contents, if any, are attached.",
+     "recognised": null,
+     "stderr": "",
+     "stdout": ""
+    },
+    "exit_code": 232,
+    "filament_cost": null,
+    "filament_g": null,
+    "filament_mm": null,
+    "gcode_path": null,
+    "layer_count": null,
+    "object_height_mm": null,
+    "ok": false,
+    "override_effects": {},
+    "plate_count": 1,
+    "predicted_time_s": null,
+    "resolved_setting_count": 0,
+    "warnings": []
+   },
+   "state": "failed"
+  },
+  "running": {
+   "has_plan": false,
+   "job_id": "c5066420d2c3",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.2,
+    "message": "",
+    "percent": null,
+    "stage": "queued"
+   },
+   "request": {
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "Dragon Egg.stl",
+    "overrides": {},
+    "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+   },
+   "state": "running"
+  },
+  "running_with_percent": {
+   "has_plan": false,
+   "job_id": "1f6bedc6e8dd",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.1,
+    "message": "progress 42%",
+    "percent": 42.0,
+    "stage": "slicing"
+   },
+   "request": {
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "Dragon Egg.stl",
+    "overrides": {},
+    "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+   },
+   "state": "running"
+  }
+ },
+ "model_name": "Dragon Egg.stl",
+ "model_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-sd12hkj8/Dragon Egg.stl",
+ "presets": {
+  "acme-a1": {
+   "filament": [
+    {
+     "compatible": "yes",
+     "name": "Acme PLA",
+     "vendor": "Acme"
+    },
+    {
+     "compatible": "yes",
+     "name": "Generic PLA",
+     "vendor": "OrcaFilamentLibrary"
+    }
+   ],
+   "machine": [
+    {
+     "name": "Acme A1 (0.4 nozzle)",
+     "nozzle_diameter": null,
+     "printer_variant": "0.4",
+     "vendor": "Acme"
+    },
+    {
+     "name": "Acme A1 (0.6 nozzle)",
+     "nozzle_diameter": [
+      "0.6"
+     ],
+     "printer_variant": "0.6",
+     "vendor": "Acme"
+    }
+   ],
+   "matched_models": [
+    {
+     "model": "Acme A1",
+     "vendor": "Acme"
+    }
+   ],
+   "printer": "acme-a1",
+   "process": [
+    {
+     "compatible": "yes",
+     "name": "0.20 Standard @A1",
+     "vendor": "Acme"
+    },
+    {
+     "compatible": "unverified",
+     "name": "0.20 Cond",
+     "vendor": "Acme"
+    },
+    {
+     "compatible": "yes",
+     "name": "0.20mm Standard @Acme A1 (0.4 nozzle)",
+     "vendor": "Acme"
+    },
+    {
+     "compatible": "yes",
+     "name": "0.30mm Standard @Acme A1 (0.6 nozzle)",
+     "vendor": "Acme"
+    }
+   ]
+  },
+  "mystery": {
+   "filament": [],
+   "machine": [],
+   "matched_models": [],
+   "printer": "mystery",
+   "process": []
+  },
+  "sv08-max": {
+   "filament": [
+    {
+     "compatible": "yes",
+     "name": "Sov PLA",
+     "vendor": "Sovol"
+    },
+    {
+     "compatible": "yes",
+     "name": "Generic PLA",
+     "vendor": "OrcaFilamentLibrary"
+    }
+   ],
+   "machine": [
+    {
+     "name": "Sovol SV08 MAX 0.4 nozzle",
+     "nozzle_diameter": null,
+     "printer_variant": "0.4",
+     "vendor": "Sovol"
+    }
+   ],
+   "matched_models": [
+    {
+     "model": "Sovol SV08 MAX",
+     "vendor": "Sovol"
+    }
+   ],
+   "printer": "sv08-max",
+   "process": [
+    {
+     "compatible": "yes",
+     "name": "0.20 Std @SV08",
+     "vendor": "Sovol"
+    }
+   ]
+  }
+ },
+ "presets_unknown_printer": {
+  "body": {
+   "fix": "",
+   "reason": "No such printer."
+  },
+  "status": 404
+ },
+ "printers": [
+  {
+   "alerts": [],
+   "brand": "Acme",
+   "cameras": [],
+   "capabilities": [
+    "status",
+    "start"
+   ],
+   "colour": "#888888",
+   "family": "moonraker",
+   "id": "acme-a1",
+   "job": null,
+   "materials": [],
+   "model": "A1",
+   "name": "Acme A1",
+   "online": true,
+   "shape": "corexy_enclosed",
+   "state": "idle",
+   "temps": {
+    "bed": {
+     "current": 0.0,
+     "target": 0.0
+    },
+    "chamber": null,
+    "nozzles": []
+   },
+   "tier": "full"
+  },
+  {
+   "alerts": [],
+   "brand": "Sovol",
+   "cameras": [],
+   "capabilities": [
+    "status",
+    "start"
+   ],
+   "colour": "#888888",
+   "family": "moonraker",
+   "id": "sv08-max",
+   "job": null,
+   "materials": [],
+   "model": "SV08 MAX",
+   "name": "SV08 Max",
+   "online": true,
+   "shape": "corexy_enclosed",
+   "state": "idle",
+   "temps": {
+    "bed": {
+     "current": 0.0,
+     "target": 0.0
+    },
+    "chamber": null,
+    "nozzles": []
+   },
+   "tier": "full"
+  },
+  {
+   "alerts": [],
+   "brand": "Nobody",
+   "cameras": [],
+   "capabilities": [
+    "status",
+    "start"
+   ],
+   "colour": "#888888",
+   "family": "moonraker",
+   "id": "mystery",
+   "job": null,
+   "materials": [],
+   "model": "Nothing 9000",
+   "name": "Garage Printer",
+   "online": true,
+   "shape": "corexy_enclosed",
+   "state": "idle",
+   "temps": {
+    "bed": {
+     "current": 0.0,
+     "target": 0.0
+    },
+    "chamber": null,
+    "nozzles": []
+   },
+   "tier": "full"
+  }
+ ],
+ "queue_add_ok": {
+  "body": {
+   "adapt_job": null,
+   "added_at": "2025-07-25T16:44:37Z",
+   "id": "01M52SKTD7ATE08R0K2Q7982TF",
+   "name": "Dragon Egg",
+   "prepared_for": {
+    "brand": "Acme",
+    "model": "A1",
+    "name": "Acme A1",
+    "printer_id": "acme-a1"
+   },
+   "problem": null,
+   "size_bytes": 51179,
+   "target_printer": null
+  },
+  "status": 201
+ },
+ "queue_add_ok_status_note": "see queue_add_ok.status; a hub whose queue is not wired answers its own error",
+ "queue_add_refused": {
+  "body": {
+   "fix": "This file does not say which printer it was made for. Say which of your printers it was prepared for.",
+   "reason": "prepared_for is required."
+  },
+  "status": 422
+ },
+ "refused_bad_preset": {
+  "body": {
+   "fix": "Pick presets from GET /v1/slicer/presets.",
+   "reason": "No process preset named 'No Such Profile' in Acme (or the shared libraries)."
+  },
+  "status": 422
+ },
+ "refused_no_printer": {
+  "body": {
+   "fix": "",
+   "reason": "No such printer."
+  },
+  "status": 404
+ },
+ "refused_not_a_model": {
+  "body": {
+   "fix": "Use one of: .stl, .3mf, .obj, .amf, .step, .stp.",
+   "reason": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-sd12hkj8/nowhere.stl is not a model file the hub can read."
+  },
+  "status": 422
+ }
+}

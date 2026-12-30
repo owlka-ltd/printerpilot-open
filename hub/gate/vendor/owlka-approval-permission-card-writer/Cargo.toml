@@ -1,0 +1,14 @@
+[package]
+name = "owlka-approval-permission-card-writer"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka approval-gate SERVICE 3 (T3): PermissionCardWriterService — the Sonnet permission-card writer (CARD-1). Runs the live write -> grade -> regenerate -> substantive-floor loop and maps CardProse onto the contract CardContent. Depends ONLY on the contract + the card-prose/card-grader/vocab leaves; NEVER on another service crate."
+
+[dependencies]
+owlka-approval-contract = { path = "../owlka-approval-contract" }
+owlka-card-prose = { path = "../owlka-card-prose" }
+owlka-card-grader = { path = "../owlka-card-grader" }
+owlka-vocab = { path = "../owlka-vocab" }
+owlka-context-brief = { path = "../owlka-context-brief" }

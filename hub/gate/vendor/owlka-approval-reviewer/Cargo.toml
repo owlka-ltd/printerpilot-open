@@ -1,0 +1,14 @@
+[package]
+name = "owlka-approval-reviewer"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka approval-gate SERVICE 2 (T3): ReviewerService — the LLM judgement leg (single Claude, or triple when connected). Maps owlka-reviewer-legs LegVerdict legs onto the contract ReviewerVerdict with the spec fail-safe (total outage -> Escalate). Depends ONLY on the contract + the reviewer-legs/vocab leaves; NEVER on another service crate."
+
+[dependencies]
+owlka-approval-contract = { path = "../owlka-approval-contract" }
+owlka-reviewer-legs = { path = "../owlka-reviewer-legs" }
+owlka-vocab = { path = "../owlka-vocab" }
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "process", "io-util", "time", "net"] }

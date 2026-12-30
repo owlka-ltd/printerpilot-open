@@ -1,0 +1,10 @@
+{
+  "what": "The OrcaSlicer build the Windows CI job slices with. The job downloads this file, checks its SHA-256 against the value below, and stops if it differs. It is a test fixture for the hub, not something PrinterPilot ships: Orca is detected on the customer's PC, never bundled.",
+  "version": "2.5.1",
+  "asset": "OrcaSlicer_Windows_V2.5.1_x64_portable.zip",
+  "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.1/OrcaSlicer_Windows_V2.5.1_x64_portable.zip",
+  "sha256": "f73194789c9a114974e3587f646bb627fa69c7686d949bf040fdb710c41515e8",
+  "size_bytes": 201859696,
+  "exe_inside_zip": "orca-slicer.exe",
+  "checked": "2026-11-16: downloaded on a Mac and hashed with shasum -a 256 (matches the digest GitHub lists for the asset); orca-slicer.exe is at the zip root"
+}

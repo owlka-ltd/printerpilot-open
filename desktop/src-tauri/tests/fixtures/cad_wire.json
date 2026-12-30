@@ -1,0 +1,782 @@
+{
+ "_about": "Answers shaped exactly as the hub's cad routes give them (hub/printerpilot_hub/cad/service.py: list_designs, get_design, _revision_view, revise, revert, print_time_for_revision, CadJob.to_dict). Hand-assembled; the vocabulary is cad_vocabulary_wire.json, a copy of the phone's fixture.",
+ "design_id": "pen-tray-4f2a9c",
+ "designs": [
+  {
+   "id": "pen-tray-4f2a9c",
+   "name": "Pen tray",
+   "created_at": "2025-08-22T23:36:18Z",
+   "head": "01R3",
+   "revisions": 3
+  },
+  {
+   "id": "box-945ce7",
+   "name": "Box",
+   "created_at": "2025-08-21T10:00:00Z",
+   "head": "01B1",
+   "revisions": 1
+  },
+  {
+   "id": "broken-0000",
+   "name": "broken-0000",
+   "head": null,
+   "revisions": 0,
+   "damaged": true
+  }
+ ],
+ "design": {
+  "id": "pen-tray-4f2a9c",
+  "name": "Pen tray",
+  "created_at": "2025-08-22T23:36:18Z",
+  "head": "01R3",
+  "head_note": null,
+  "revisions": [
+   {
+    "id": "01R1",
+    "seq": 1,
+    "parent": null,
+    "created_at": "2025-08-22T23:36:18Z",
+    "source": "customer",
+    "intent": "Built step by step.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "volume_mm3": 22000.0,
+    "ok": true
+   },
+   {
+    "id": "01R2",
+    "seq": 2,
+    "parent": "01R1",
+    "created_at": "2025-08-22T23:40:00Z",
+    "source": "customer",
+    "intent": "Added hole.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "volume_mm3": 21400.0,
+    "ok": true
+   },
+   {
+    "id": "01R3",
+    "seq": 3,
+    "parent": "01R2",
+    "created_at": "2025-08-22T23:50:00Z",
+    "source": "customer",
+    "intent": "Added shape.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     15.0
+    ],
+    "volume_mm3": 23400.0,
+    "ok": true
+   }
+  ]
+ },
+ "revision_head": {
+  "design": "pen-tray-4f2a9c",
+  "revision": "01R3",
+  "seq": 3,
+  "parent": "01R2",
+  "created_at": "2025-08-22T23:36:18Z",
+  "source": "customer",
+  "intent": "Added shape.",
+  "is_head": true,
+  "name": "Pen tray",
+  "part": {
+   "schema": 1,
+   "name": "Pen tray",
+   "ops": [
+    {
+     "id": "base",
+     "op": "box",
+     "size": [
+      60.0,
+      40.0,
+      10.0
+     ],
+     "at": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate_z": 0.0,
+     "corner_radius": 2.0,
+     "mode": "add"
+    },
+    {
+     "id": "hole",
+     "op": "cylinder",
+     "diameter": 8.0,
+     "height": 12.0,
+     "at": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "mode": "cut"
+    },
+    {
+     "id": "shape",
+     "op": "shape",
+     "kind": "box",
+     "params": {
+      "width": 20.0,
+      "depth": 20.0,
+      "height": 5.0,
+      "corner_radius": 0.0,
+      "edge_round": 0.0
+     },
+     "at": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate_z": 0.0,
+     "mode": "add"
+    }
+   ]
+  },
+  "dimensions_mm": [
+   60.0,
+   40.0,
+   15.0
+  ],
+  "volume_cm3": 23.4,
+  "ready": false,
+  "summary": "I could not check everything: I do not know this printer's bed size, so I cannot say whether it fits.",
+  "checks": [
+   {
+    "check": "solid",
+    "status": "pass",
+    "sentence": "The shape is a sound solid.",
+    "measurement": {}
+   },
+   {
+    "check": "fits_bed",
+    "status": "unknown",
+    "sentence": "I do not know this printer's bed size, so I cannot say whether it fits.",
+    "measurement": {}
+   }
+  ],
+  "printer": null,
+  "bed": null,
+  "ai": null,
+  "stamp": {},
+  "files": {
+   "3mf": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R3/export?format=3mf",
+   "glb": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R3/export?format=glb",
+   "step": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R3/export?format=step",
+   "stl": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R3/export?format=stl"
+  }
+ },
+ "part_r1": {
+  "schema": 1,
+  "name": "Pen tray",
+  "ops": [
+   {
+    "id": "base",
+    "op": "box",
+    "size": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotate_z": 0.0,
+    "corner_radius": 2.0,
+    "mode": "add"
+   }
+  ]
+ },
+ "part_r2": {
+  "schema": 1,
+  "name": "Pen tray",
+  "ops": [
+   {
+    "id": "base",
+    "op": "box",
+    "size": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotate_z": 0.0,
+    "corner_radius": 2.0,
+    "mode": "add"
+   },
+   {
+    "id": "hole",
+    "op": "cylinder",
+    "diameter": 8.0,
+    "height": 12.0,
+    "at": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "mode": "cut"
+   }
+  ]
+ },
+ "part_r3": {
+  "schema": 1,
+  "name": "Pen tray",
+  "ops": [
+   {
+    "id": "base",
+    "op": "box",
+    "size": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotate_z": 0.0,
+    "corner_radius": 2.0,
+    "mode": "add"
+   },
+   {
+    "id": "hole",
+    "op": "cylinder",
+    "diameter": 8.0,
+    "height": 12.0,
+    "at": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "mode": "cut"
+   },
+   {
+    "id": "shape",
+    "op": "shape",
+    "kind": "box",
+    "params": {
+     "width": 20.0,
+     "depth": 20.0,
+     "height": 5.0,
+     "corner_radius": 0.0,
+     "edge_round": 0.0
+    },
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotate_z": 0.0,
+    "mode": "add"
+   }
+  ]
+ },
+ "saved_r4": {
+  "design": "pen-tray-4f2a9c",
+  "revision": "01R4",
+  "seq": 4,
+  "parent": "01R3",
+  "created_at": "2025-08-22T23:36:18Z",
+  "source": "customer",
+  "intent": "Changed hole.",
+  "is_head": true,
+  "name": "Pen tray",
+  "part": {
+   "schema": 1,
+   "name": "Pen tray",
+   "ops": [
+    {
+     "id": "base",
+     "op": "box",
+     "size": [
+      60.0,
+      40.0,
+      10.0
+     ],
+     "at": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate_z": 0.0,
+     "corner_radius": 2.0,
+     "mode": "add"
+    },
+    {
+     "id": "hole",
+     "op": "cylinder",
+     "diameter": 10.0,
+     "height": 12.0,
+     "at": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "mode": "cut"
+    },
+    {
+     "id": "shape",
+     "op": "shape",
+     "kind": "box",
+     "params": {
+      "width": 20.0,
+      "depth": 20.0,
+      "height": 5.0,
+      "corner_radius": 0.0,
+      "edge_round": 0.0
+     },
+     "at": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate_z": 0.0,
+     "mode": "add"
+    }
+   ]
+  },
+  "dimensions_mm": [
+   60.0,
+   40.0,
+   15.0
+  ],
+  "volume_cm3": 23.1,
+  "ready": false,
+  "summary": "I could not check everything: I do not know this printer's bed size, so I cannot say whether it fits.",
+  "checks": [
+   {
+    "check": "solid",
+    "status": "pass",
+    "sentence": "The shape is a sound solid.",
+    "measurement": {}
+   },
+   {
+    "check": "fits_bed",
+    "status": "unknown",
+    "sentence": "I do not know this printer's bed size, so I cannot say whether it fits.",
+    "measurement": {}
+   }
+  ],
+  "printer": null,
+  "bed": null,
+  "ai": null,
+  "stamp": {},
+  "files": {
+   "3mf": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R4/export?format=3mf",
+   "glb": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R4/export?format=glb",
+   "step": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R4/export?format=step",
+   "stl": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R4/export?format=stl"
+  },
+  "previous": "01R3",
+  "changed": true
+ },
+ "design_after_save": {
+  "id": "pen-tray-4f2a9c",
+  "name": "Pen tray",
+  "created_at": "2025-08-22T23:36:18Z",
+  "head": "01R4",
+  "head_note": null,
+  "revisions": [
+   {
+    "id": "01R1",
+    "seq": 1,
+    "parent": null,
+    "created_at": "2025-08-22T23:36:18Z",
+    "source": "customer",
+    "intent": "Built step by step.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "volume_mm3": 22000.0,
+    "ok": true
+   },
+   {
+    "id": "01R2",
+    "seq": 2,
+    "parent": "01R1",
+    "created_at": "2025-08-22T23:40:00Z",
+    "source": "customer",
+    "intent": "Added hole.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "volume_mm3": 21400.0,
+    "ok": true
+   },
+   {
+    "id": "01R3",
+    "seq": 3,
+    "parent": "01R2",
+    "created_at": "2025-08-22T23:50:00Z",
+    "source": "customer",
+    "intent": "Added shape.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     15.0
+    ],
+    "volume_mm3": 23400.0,
+    "ok": true
+   },
+   {
+    "id": "01R4",
+    "seq": 4,
+    "parent": "01R3",
+    "created_at": "2025-08-23T00:10:00Z",
+    "source": "customer",
+    "intent": "Changed hole.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     15.0
+    ],
+    "volume_mm3": 23100.0,
+    "ok": true
+   }
+  ]
+ },
+ "reverted_r5": {
+  "design": "pen-tray-4f2a9c",
+  "revision": "01R5",
+  "seq": 5,
+  "parent": "01R4",
+  "created_at": "2025-08-22T23:36:18Z",
+  "source": "customer",
+  "intent": "Went back to an earlier version.",
+  "is_head": true,
+  "name": "Pen tray",
+  "part": {
+   "schema": 1,
+   "name": "Pen tray",
+   "ops": [
+    {
+     "id": "base",
+     "op": "box",
+     "size": [
+      60.0,
+      40.0,
+      10.0
+     ],
+     "at": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate_z": 0.0,
+     "corner_radius": 2.0,
+     "mode": "add"
+    }
+   ]
+  },
+  "dimensions_mm": [
+   60.0,
+   40.0,
+   10.0
+  ],
+  "volume_cm3": 22.0,
+  "ready": false,
+  "summary": "I could not check everything: I do not know this printer's bed size, so I cannot say whether it fits.",
+  "checks": [
+   {
+    "check": "solid",
+    "status": "pass",
+    "sentence": "The shape is a sound solid.",
+    "measurement": {}
+   },
+   {
+    "check": "fits_bed",
+    "status": "unknown",
+    "sentence": "I do not know this printer's bed size, so I cannot say whether it fits.",
+    "measurement": {}
+   }
+  ],
+  "printer": null,
+  "bed": null,
+  "ai": null,
+  "stamp": {},
+  "files": {
+   "3mf": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R5/export?format=3mf",
+   "glb": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R5/export?format=glb",
+   "step": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R5/export?format=step",
+   "stl": "/v1/cad/designs/pen-tray-4f2a9c/revisions/01R5/export?format=stl"
+  },
+  "previous": "01R4",
+  "changed": true
+ },
+ "design_after_revert": {
+  "id": "pen-tray-4f2a9c",
+  "name": "Pen tray",
+  "created_at": "2025-08-22T23:36:18Z",
+  "head": "01R5",
+  "head_note": null,
+  "revisions": [
+   {
+    "id": "01R1",
+    "seq": 1,
+    "parent": null,
+    "created_at": "2025-08-22T23:36:18Z",
+    "source": "customer",
+    "intent": "Built step by step.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "volume_mm3": 22000.0,
+    "ok": true
+   },
+   {
+    "id": "01R2",
+    "seq": 2,
+    "parent": "01R1",
+    "created_at": "2025-08-22T23:40:00Z",
+    "source": "customer",
+    "intent": "Added hole.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "volume_mm3": 21400.0,
+    "ok": true
+   },
+   {
+    "id": "01R3",
+    "seq": 3,
+    "parent": "01R2",
+    "created_at": "2025-08-22T23:50:00Z",
+    "source": "customer",
+    "intent": "Added shape.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     15.0
+    ],
+    "volume_mm3": 23400.0,
+    "ok": true
+   },
+   {
+    "id": "01R4",
+    "seq": 4,
+    "parent": "01R3",
+    "created_at": "2025-08-23T00:10:00Z",
+    "source": "customer",
+    "intent": "Changed hole.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     15.0
+    ],
+    "volume_mm3": 23100.0,
+    "ok": true
+   },
+   {
+    "id": "01R5",
+    "seq": 5,
+    "parent": "01R4",
+    "created_at": "2025-08-23T00:20:00Z",
+    "source": "customer",
+    "intent": "Went back to an earlier version.",
+    "name": "Pen tray",
+    "size_mm": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "volume_mm3": 22000.0,
+    "ok": true
+   }
+  ]
+ },
+ "created": {
+  "design": "stand-77aa11",
+  "revision": "01N1",
+  "seq": 1,
+  "parent": null,
+  "created_at": "2025-08-22T23:36:18Z",
+  "source": "customer",
+  "intent": "Built step by step.",
+  "is_head": true,
+  "name": "Stand",
+  "part": {
+   "schema": 1,
+   "name": "Stand",
+   "ops": [
+    {
+     "id": "box",
+     "op": "box",
+     "size": [
+      30.0,
+      30.0,
+      30.0
+     ],
+     "at": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate_z": 0.0,
+     "corner_radius": 0.0,
+     "mode": "add"
+    }
+   ]
+  },
+  "dimensions_mm": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "volume_cm3": 27.0,
+  "ready": false,
+  "summary": "I could not check everything: I do not know this printer's bed size, so I cannot say whether it fits.",
+  "checks": [
+   {
+    "check": "solid",
+    "status": "pass",
+    "sentence": "The shape is a sound solid.",
+    "measurement": {}
+   },
+   {
+    "check": "fits_bed",
+    "status": "unknown",
+    "sentence": "I do not know this printer's bed size, so I cannot say whether it fits.",
+    "measurement": {}
+   }
+  ],
+  "printer": null,
+  "bed": null,
+  "ai": null,
+  "stamp": {},
+  "files": {
+   "3mf": "/v1/cad/designs/stand-77aa11/revisions/01N1/export?format=3mf",
+   "glb": "/v1/cad/designs/stand-77aa11/revisions/01N1/export?format=glb",
+   "step": "/v1/cad/designs/stand-77aa11/revisions/01N1/export?format=step",
+   "stl": "/v1/cad/designs/stand-77aa11/revisions/01N1/export?format=stl"
+  }
+ },
+ "create_refused": {
+  "status": 422,
+  "body": {
+   "reason": "Step 'box': the size must be between 0.4 and 600 mm, not 700.",
+   "fix": "Adjust the change and try again. Nothing was saved."
+  }
+ },
+ "job_queued": {
+  "job_id": "a1b2c3d4e5f6",
+  "kind": "print_time",
+  "state": "queued",
+  "message": "",
+  "elapsed_s": 0.0,
+  "items": [
+   {
+    "label": "Revision 3",
+    "print_time": {
+     "status": "queued"
+    },
+    "revision": "01R3"
+   }
+  ]
+ },
+ "job_running": {
+  "job_id": "a1b2c3d4e5f6",
+  "kind": "print_time",
+  "state": "running",
+  "message": "",
+  "elapsed_s": 1.2,
+  "items": [
+   {
+    "label": "Revision 3",
+    "print_time": {
+     "status": "queued"
+    },
+    "revision": "01R3"
+   }
+  ]
+ },
+ "job_done": {
+  "job_id": "a1b2c3d4e5f6",
+  "kind": "print_time",
+  "state": "done",
+  "message": "",
+  "elapsed_s": 4.0,
+  "items": [
+   {
+    "label": "Revision 3",
+    "revision": "01R3",
+    "print_time": {
+     "status": "pass",
+     "seconds": 4320,
+     "hours": 1.2,
+     "within_limit": null,
+     "sentence": "The slicer says it will take 1 h 12 min."
+    },
+    "profile": {
+     "machine": "m",
+     "process": "p",
+     "filament": "f"
+    }
+   }
+  ]
+ },
+ "job_failed": {
+  "job_id": "a1b2c3d4e5f6",
+  "kind": "print_time",
+  "state": "failed",
+  "message": "Something went wrong measuring the print time: boom",
+  "elapsed_s": 0.0,
+  "items": [
+   {
+    "label": "Revision 3",
+    "print_time": {
+     "status": "queued"
+    },
+    "revision": "01R3"
+   }
+  ]
+ },
+ "no_printer": {
+  "status": 422,
+  "body": {
+   "reason": "Say which printer to measure for.",
+   "fix": "Pass printer."
+  }
+ },
+ "library_entry": {
+  "id": "mdl-1",
+  "name": "Pen tray.stl",
+  "kind": "model",
+  "path": "/Users/me/PrinterPilot/Pen tray.stl",
+  "detail": ""
+ }
+}

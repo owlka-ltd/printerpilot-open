@@ -1,0 +1,133 @@
+{
+ "exclude_object": {
+  "objects": [
+   {
+    "name": "D60_01.STL_ID_0_COPY_0",
+    "center": [
+     74.8952,
+     82.4115
+    ]
+   },
+   {
+    "name": "D60_02.STL_ID_1_COPY_0",
+    "center": [
+     74.8952,
+     194.137
+    ]
+   },
+   {
+    "name": "D60_03.STL_ID_2_COPY_0",
+    "center": [
+     74.8952,
+     305.863
+    ]
+   },
+   {
+    "name": "D60_04.STL_ID_3_COPY_0",
+    "center": [
+     74.8952,
+     417.588
+    ]
+   },
+   {
+    "name": "D60_05.STL_ID_4_COPY_0",
+    "center": [
+     191.632,
+     82.4115
+    ]
+   },
+   {
+    "name": "D60_06.STL_ID_5_COPY_0",
+    "center": [
+     191.632,
+     194.137
+    ]
+   },
+   {
+    "name": "D60_07.STL_ID_6_COPY_0",
+    "center": [
+     191.632,
+     305.863
+    ]
+   },
+   {
+    "name": "D60_08.STL_ID_7_COPY_0",
+    "center": [
+     191.632,
+     417.588
+    ]
+   },
+   {
+    "name": "D60_09.STL_ID_8_COPY_0",
+    "center": [
+     308.368,
+     82.4115
+    ]
+   },
+   {
+    "name": "D60_10.STL_ID_9_COPY_0",
+    "center": [
+     308.368,
+     194.137
+    ]
+   },
+   {
+    "name": "D60_11.STL_ID_10_COPY_0",
+    "center": [
+     308.368,
+     305.863
+    ]
+   },
+   {
+    "name": "D60_12.STL_ID_11_COPY_0",
+    "center": [
+     308.368,
+     417.588
+    ]
+   },
+   {
+    "name": "D60_13.STL_ID_12_COPY_0",
+    "center": [
+     425.105,
+     82.4115
+    ]
+   },
+   {
+    "name": "D60_14.STL_ID_13_COPY_0",
+    "center": [
+     425.105,
+     194.137
+    ]
+   },
+   {
+    "name": "D60_15.STL_ID_14_COPY_0",
+    "center": [
+     425.105,
+     305.863
+    ]
+   },
+   {
+    "name": "D60_16.STL_ID_15_COPY_0",
+    "center": [
+     425.105,
+     417.588
+    ]
+   }
+  ],
+  "excluded_objects": [],
+  "current_object": null
+ },
+ "toolhead": {
+  "axis_minimum": [
+   0,
+   0
+  ],
+  "axis_maximum": [
+   500,
+   500
+  ]
+ },
+ "print_stats": {
+  "filename": "16x_Wyverns_60pct_SV08Max.gcode"
+ }
+}

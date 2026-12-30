@@ -1,0 +1,186 @@
+{
+ "at": "2025-10-26T23:42:07Z",
+ "thresholds": {
+  "amber_s": 10,
+  "stale_s": 30,
+  "lost_s": 120
+ },
+ "verdict": {
+  "tone": "needs",
+  "headline": "2 need you: Bambu H3C paused, filament ran out, Sovol SV08 Max check needed",
+  "detail": "The other one is fine",
+  "first_printer": "h3c"
+ },
+ "printers": [
+  {
+   "id": "h3c",
+   "name": "Bambu H3C",
+   "group": "needs_you",
+   "heard_at": "2025-10-26T23:42:04Z",
+   "stale": false,
+   "rank": 1,
+   "short": "paused, filament ran out",
+   "cards": [
+    {
+     "id": "h3c|paused_runout|",
+     "printer_id": "h3c",
+     "printer_name": "Bambu H3C",
+     "kind": "paused_runout",
+     "severity": "paused",
+     "title": "Bambu H3C paused: filament ran out",
+     "body": "Tray 2 ran out. The bed is holding at 60\u00b0.",
+     "at": "2025-10-26T23:31:07Z",
+     "alert_id": null,
+     "short": "paused, filament ran out",
+     "buttons": [
+      {
+       "action": "load_filament",
+       "label": "Load filament",
+       "style": "primary"
+      },
+      {
+       "action": "resume",
+       "label": "Resume",
+       "style": "normal"
+      },
+      {
+       "action": "stop",
+       "label": "Stop",
+       "style": "danger",
+       "confirm": "Stop the print on Bambu H3C and lose 2 h 30 m of printing? It cannot be resumed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv08",
+   "name": "Sovol SV08 Max",
+   "group": "check_needed",
+   "heard_at": "2025-10-26T23:41:19Z",
+   "stale": true,
+   "rank": 2,
+   "short": "check needed",
+   "cards": [
+    {
+     "id": "sv08|plate_empty|plate-empty",
+     "printer_id": "sv08",
+     "printer_name": "Sovol SV08 Max",
+     "kind": "plate_empty",
+     "severity": "check",
+     "title": "Nothing seems to be on the plate",
+     "body": "The build plate looks empty on the camera.",
+     "at": "2025-10-26T23:41:55Z",
+     "alert_id": "plate-empty",
+     "short": "check needed",
+     "buttons": [
+      {
+       "action": "pause",
+       "label": "Pause",
+       "style": "primary"
+      },
+      {
+       "action": "stop",
+       "label": "Stop print",
+       "style": "danger",
+       "confirm": "Stop the print on Sovol SV08 Max and lose 3 h 20 m of printing? It cannot be resumed."
+      },
+      {
+       "action": "open_camera",
+       "label": "Open camera",
+       "style": "normal"
+      },
+      {
+       "action": "its_fine",
+       "label": "It's fine",
+       "style": "normal",
+       "args": {
+        "alert_id": "plate-empty"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "name": "Snapmaker U1",
+   "group": "ready",
+   "heard_at": "2025-10-26T23:42:05Z",
+   "stale": false,
+   "rank": 9,
+   "short": "",
+   "cards": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "h3c|paused_runout|",
+   "printer_id": "h3c",
+   "printer_name": "Bambu H3C",
+   "kind": "paused_runout",
+   "severity": "paused",
+   "title": "Bambu H3C paused: filament ran out",
+   "body": "Tray 2 ran out. The bed is holding at 60\u00b0.",
+   "at": "2025-10-26T23:31:07Z",
+   "alert_id": null,
+   "short": "paused, filament ran out",
+   "buttons": [
+    {
+     "action": "load_filament",
+     "label": "Load filament",
+     "style": "primary"
+    },
+    {
+     "action": "resume",
+     "label": "Resume",
+     "style": "normal"
+    },
+    {
+     "action": "stop",
+     "label": "Stop",
+     "style": "danger",
+     "confirm": "Stop the print on Bambu H3C and lose 2 h 30 m of printing? It cannot be resumed."
+    }
+   ]
+  },
+  {
+   "id": "sv08|plate_empty|plate-empty",
+   "printer_id": "sv08",
+   "printer_name": "Sovol SV08 Max",
+   "kind": "plate_empty",
+   "severity": "check",
+   "title": "Nothing seems to be on the plate",
+   "body": "The build plate looks empty on the camera.",
+   "at": "2025-10-26T23:41:55Z",
+   "alert_id": "plate-empty",
+   "short": "check needed",
+   "buttons": [
+    {
+     "action": "pause",
+     "label": "Pause",
+     "style": "primary"
+    },
+    {
+     "action": "stop",
+     "label": "Stop print",
+     "style": "danger",
+     "confirm": "Stop the print on Sovol SV08 Max and lose 3 h 20 m of printing? It cannot be resumed."
+    },
+    {
+     "action": "open_camera",
+     "label": "Open camera",
+     "style": "normal"
+    },
+    {
+     "action": "its_fine",
+     "label": "It's fine",
+     "style": "normal",
+     "args": {
+      "alert_id": "plate-empty"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,827 @@
+{
+ "candidates": {
+  "body": [
+   {
+    "adapt_job": "j1",
+    "name": "owl nightlight",
+    "printer_id": "sv08-max",
+    "printer_name": "SV08 Max",
+    "size_bytes": 2700004
+   }
+  ],
+  "status": 200
+ },
+ "candidates_after": {
+  "body": [],
+  "status": 200
+ },
+ "check_match": {
+  "body": {
+   "blocked": false,
+   "headline": "Nothing wrong found. 7 checks could not run.",
+   "look": [],
+   "skipped": [
+    {
+     "check": "commands",
+     "fix": "This printer will not tell the hub which commands it accepts.",
+     "measurement": {},
+     "sentence": "The hub did not check whether sv08-max knows the commands in this file.",
+     "severity": "skipped"
+    },
+    {
+     "check": "travel",
+     "fix": "This printer does not tell the hub how far its head can travel.",
+     "measurement": {},
+     "sentence": "The hub did not check whether this fits on sv08-max.",
+     "severity": "skipped"
+    },
+    {
+     "check": "temperature",
+     "fix": "This printer does not tell the hub how hot its heaters are allowed to get.",
+     "measurement": {},
+     "sentence": "The hub did not check this file's temperatures against sv08-max.",
+     "severity": "skipped"
+    },
+    {
+     "check": "start_macro",
+     "fix": "sv08-max did not describe how its start-up macro is written.",
+     "measurement": {},
+     "sentence": "The hub did not check how this file starts the print on sv08-max.",
+     "severity": "skipped"
+    },
+    {
+     "check": "nozzle",
+     "fix": "This printer does not tell the hub what nozzle is fitted.",
+     "measurement": {},
+     "sentence": "The hub did not check this file's nozzle size.",
+     "severity": "skipped"
+    },
+    {
+     "check": "filament",
+     "fix": "This hub does not keep track of what is left on your reels.",
+     "measurement": {},
+     "sentence": "The hub did not check whether there is enough filament left.",
+     "severity": "skipped"
+    },
+    {
+     "check": "bed_clear",
+     "fix": "The hub cannot tell from a camera picture whether a bed is clear, so nobody checked.",
+     "measurement": {},
+     "sentence": "The hub did not check whether the bed is clear.",
+     "severity": "skipped"
+    }
+   ],
+   "stop": []
+  },
+  "status": 200
+ },
+ "check_mismatch": {
+  "body": {
+   "blocked": false,
+   "headline": "This should print. 1 thing is worth a look first. 7 checks could not run.",
+   "look": [
+    {
+     "check": "prepared_for",
+     "fix": "If that is deliberate, carry on. If not, slice it again with u1 chosen.",
+     "measurement": {
+      "file_says": "Sovol SV08 MAX",
+      "target": "Snapmaker U1"
+     },
+     "sentence": "This file says it was prepared for Sovol SV08 MAX, and you are sending it to u1, which is a Snapmaker U1.",
+     "severity": "look"
+    }
+   ],
+   "skipped": [
+    {
+     "check": "commands",
+     "fix": "This printer will not tell the hub which commands it accepts.",
+     "measurement": {},
+     "sentence": "The hub did not check whether u1 knows the commands in this file.",
+     "severity": "skipped"
+    },
+    {
+     "check": "travel",
+     "fix": "This printer does not tell the hub how far its head can travel.",
+     "measurement": {},
+     "sentence": "The hub did not check whether this fits on u1.",
+     "severity": "skipped"
+    },
+    {
+     "check": "temperature",
+     "fix": "This printer does not tell the hub how hot its heaters are allowed to get.",
+     "measurement": {},
+     "sentence": "The hub did not check this file's temperatures against u1.",
+     "severity": "skipped"
+    },
+    {
+     "check": "start_macro",
+     "fix": "u1 did not describe how its start-up macro is written.",
+     "measurement": {},
+     "sentence": "The hub did not check how this file starts the print on u1.",
+     "severity": "skipped"
+    },
+    {
+     "check": "nozzle",
+     "fix": "This printer does not tell the hub what nozzle is fitted.",
+     "measurement": {},
+     "sentence": "The hub did not check this file's nozzle size.",
+     "severity": "skipped"
+    },
+    {
+     "check": "filament",
+     "fix": "This hub does not keep track of what is left on your reels.",
+     "measurement": {},
+     "sentence": "The hub did not check whether there is enough filament left.",
+     "severity": "skipped"
+    },
+    {
+     "check": "bed_clear",
+     "fix": "The hub cannot tell from a camera picture whether a bed is clear, so nobody checked.",
+     "measurement": {},
+     "sentence": "The hub did not check whether the bed is clear.",
+     "severity": "skipped"
+    }
+   ],
+   "stop": []
+  },
+  "status": 200
+ },
+ "check_unknown_printer": {
+  "body": {
+   "fix": "Pick one of your printers.",
+   "reason": "No such printer."
+  },
+  "status": 404
+ },
+ "choose_again": {
+  "body": {
+   "fix": "Reset that choice for the file first, then choose again.",
+   "reason": "You already chose what to do with this file."
+  },
+  "status": 409
+ },
+ "choose_bad_word": {
+  "body": {
+   "fix": "",
+   "reason": "choice must be \"move\", \"copy\" or \"leave\"."
+  },
+  "status": 422
+ },
+ "choose_copy": {
+  "body": {
+   "choice": "copy",
+   "decision": "chosen",
+   "library": {
+    "detail": "3MF file, 19 bytes. In your PrinterPilot folder; removing it here does not delete the file.",
+    "id": "m-456e75a8a794",
+    "kind": "model",
+    "location": "folder",
+    "name": "Dragon Egg",
+    "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/PrinterPilot/Dragon Egg.3mf",
+    "updated_at": "2025-09-19T19:10:44Z"
+   },
+   "name": "Dragon Egg.3mf",
+   "notes": [],
+   "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/PrinterPilot/Dragon Egg.3mf",
+   "renamed": false
+  },
+  "status": 200
+ },
+ "driver_sent": {
+  "sv08-max": [],
+  "u1": []
+ },
+ "gcode_names_none": {
+  "body": {
+   "filament_types": [],
+   "grams": null,
+   "height_mm": null,
+   "layers": null,
+   "name": "plain.gcode",
+   "nozzle_mm": null,
+   "preview": {
+    "sentence": "The hub is drawing a picture of this file. Look again shortly.",
+    "source": null,
+    "state": "rendering",
+    "url": "/v1/files/thumbnail?path=%2Fprivate%2Fvar%2Ffolders%2Fys%2Ft3c1l9wj4j910jcrgldmqn180000gn%2FT%2Fpp-macbrowser-fixture-r6j1m4_6%2Fhome%2FDownloads%2Fplain.gcode&size=large"
+   },
+   "printers": [
+    {
+     "consequence": "",
+     "fit": "unknown",
+     "fix": "",
+     "printer_id": "sv08-max",
+     "printer_name": "SV08 Max",
+     "sentence": "The hub did not check which printer this file was made for."
+    },
+    {
+     "consequence": "",
+     "fit": "unknown",
+     "fix": "",
+     "printer_id": "u1",
+     "printer_name": "Snapmaker U1",
+     "sentence": "The hub did not check which printer this file was made for."
+    }
+   ],
+   "size_bytes": 594,
+   "sliced_at": null,
+   "sliced_for": null,
+   "sliced_for_sentence": "This file does not say which printer it was sliced for.",
+   "time_s": null
+  },
+  "status": 200
+ },
+ "gcode_names_one": {
+  "body": {
+   "filament_types": [
+    "PLA",
+    "PLA",
+    "PLA",
+    "PLA"
+   ],
+   "grams": 66.56,
+   "height_mm": 150.0,
+   "layers": 750,
+   "name": "sv08.gcode",
+   "nozzle_mm": 0.4,
+   "preview": {
+    "sentence": "The picture the slicer saved inside this file.",
+    "source": "embedded",
+    "state": "ready",
+    "url": "/v1/files/thumbnail?path=%2Fprivate%2Fvar%2Ffolders%2Fys%2Ft3c1l9wj4j910jcrgldmqn180000gn%2FT%2Fpp-macbrowser-fixture-r6j1m4_6%2Fhome%2FDownloads%2Fsv08.gcode&size=large"
+   },
+   "printers": [
+    {
+     "consequence": "",
+     "fit": "match",
+     "fix": "",
+     "printer_id": "sv08-max",
+     "printer_name": "SV08 Max",
+     "sentence": "This file was prepared for Sovol SV08 MAX."
+    },
+    {
+     "consequence": "Its start-up commands, bed size and temperature limits are written for Sovol SV08 MAX. On Snapmaker U1 the print will most likely stop on its first line, or print wrongly.",
+     "fit": "mismatch",
+     "fix": "If that is deliberate, carry on. If not, slice it again with Snapmaker U1 chosen.",
+     "printer_id": "u1",
+     "printer_name": "Snapmaker U1",
+     "sentence": "This file says it was prepared for Sovol SV08 MAX, and you are sending it to Snapmaker U1."
+    }
+   ],
+   "size_bytes": 307409,
+   "sliced_at": 1746198524.0,
+   "sliced_for": "Sovol SV08 MAX",
+   "sliced_for_sentence": "This was prepared for a Sovol SV08 MAX.",
+   "time_s": 9902
+  },
+  "status": 200
+ },
+ "gcode_names_two": {
+  "body": {
+   "filament_types": [
+    "PLA",
+    "PLA",
+    "PLA",
+    "PLA"
+   ],
+   "grams": 66.56,
+   "height_mm": 150.0,
+   "layers": 750,
+   "name": "sv08.gcode",
+   "nozzle_mm": 0.4,
+   "preview": {
+    "sentence": "The picture the slicer saved inside this file.",
+    "source": "embedded",
+    "state": "ready",
+    "url": "/v1/files/thumbnail?path=%2Fprivate%2Fvar%2Ffolders%2Fys%2Ft3c1l9wj4j910jcrgldmqn180000gn%2FT%2Fpp-macbrowser-fixture-r6j1m4_6%2Fhome%2FDownloads%2Fsv08.gcode&size=large"
+   },
+   "printers": [
+    {
+     "consequence": "",
+     "fit": "match",
+     "fix": "",
+     "printer_id": "sv08-max",
+     "printer_name": "SV08 Max",
+     "sentence": "This file was prepared for Sovol SV08 MAX."
+    },
+    {
+     "consequence": "",
+     "fit": "match",
+     "fix": "",
+     "printer_id": "sv08-b",
+     "printer_name": "SV08 Max (garage)",
+     "sentence": "This file was prepared for Sovol SV08 MAX."
+    },
+    {
+     "consequence": "Its start-up commands, bed size and temperature limits are written for Sovol SV08 MAX. On Snapmaker U1 the print will most likely stop on its first line, or print wrongly.",
+     "fit": "mismatch",
+     "fix": "If that is deliberate, carry on. If not, slice it again with Snapmaker U1 chosen.",
+     "printer_id": "u1",
+     "printer_name": "Snapmaker U1",
+     "sentence": "This file says it was prepared for Sovol SV08 MAX, and you are sending it to Snapmaker U1."
+    }
+   ],
+   "size_bytes": 307409,
+   "sliced_at": 1746198524.0,
+   "sliced_for": "Sovol SV08 MAX",
+   "sliced_for_sentence": "This was prepared for a Sovol SV08 MAX.",
+   "time_s": 9902
+  },
+  "status": 200
+ },
+ "gcode_not_gcode": {
+  "body": {
+   "fix": "Use Files for a 3MF or STL.",
+   "reason": "Dragon Egg.3mf is not a G-code file."
+  },
+  "status": 422
+ },
+ "home": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home",
+ "list_downloads": {
+  "body": {
+   "entries": [
+    {
+     "is_dir": true,
+     "is_model": false,
+     "modified": "2025-09-19T19:10:44Z",
+     "name": "Wyverns",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/Wyverns"
+    },
+    {
+     "is_dir": true,
+     "is_model": false,
+     "modified": "2025-09-19T19:10:44Z",
+     "name": "Empty",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/Empty"
+    },
+    {
+     "is_dir": false,
+     "is_model": true,
+     "kind": "stl",
+     "modified": "2025-09-19T19:10:44Z",
+     "name": "benchy.stl",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/benchy.stl",
+     "size": 19
+    },
+    {
+     "is_dir": false,
+     "is_model": true,
+     "kind": "3mf",
+     "modified": "2025-09-19T19:10:44Z",
+     "name": "Dragon Egg.3mf",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/Dragon Egg.3mf",
+     "size": 19
+    },
+    {
+     "is_dir": false,
+     "is_model": false,
+     "modified": "2025-09-19T19:10:44Z",
+     "name": "notes.txt",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/notes.txt",
+     "size": 11
+    },
+    {
+     "is_dir": false,
+     "is_model": true,
+     "kind": "gcode",
+     "modified": "2025-09-19T19:10:44Z",
+     "name": "plain.gcode",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/plain.gcode",
+     "size": 594
+    },
+    {
+     "is_dir": false,
+     "is_model": true,
+     "kind": "gcode",
+     "modified": "2025-09-19T19:10:44Z",
+     "name": "sv08.gcode",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/sv08.gcode",
+     "size": 307409
+    }
+   ],
+   "name": "Downloads",
+   "parent": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home",
+   "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads",
+   "truncated": false
+  },
+  "status": 200
+ },
+ "list_wyverns": {
+  "body": {
+   "entries": [
+    {
+     "is_dir": false,
+     "is_model": true,
+     "kind": "stl",
+     "modified": "2025-09-19T19:10:44Z",
+     "name": "tail.stl",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/Wyverns/tail.stl",
+     "size": 19
+    },
+    {
+     "is_dir": false,
+     "is_model": true,
+     "kind": "gcode",
+     "modified": "2025-09-19T19:10:44Z",
+     "name": "wing.gcode",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/Wyverns/wing.gcode",
+     "size": 594
+    }
+   ],
+   "name": "Wyverns",
+   "parent": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads",
+   "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/Wyverns",
+   "truncated": false
+  },
+  "status": 200
+ },
+ "list_empty": {
+  "body": {
+   "entries": [],
+   "name": "Empty",
+   "parent": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads",
+   "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/Empty",
+   "truncated": false
+  },
+  "status": 200
+ },
+ "list_gone": {
+  "body": {
+   "fix": "Go back and pick it again.",
+   "reason": "That folder is not there any more."
+  },
+  "status": 404
+ },
+ "list_not_shared": {
+  "body": {
+   "fix": "Only your home folder and your cloud-sync folders can be browsed.",
+   "reason": "That folder is not one the hub shares."
+  },
+  "status": 403
+ },
+ "open_ask": {
+  "body": {
+   "decision": "ask",
+   "name": "Dragon Egg.3mf",
+   "notes": [],
+   "options": [
+    {
+     "choice": "move",
+     "consequence": "The file leaves Downloads and lives in your PrinterPilot folder from now on. Every future edit is made there.",
+     "result_name": "Dragon Egg.3mf",
+     "title": "Move it to your PrinterPilot folder"
+    },
+    {
+     "choice": "copy",
+     "consequence": "The original in Downloads is left untouched. Every future edit is made on the copy in your PrinterPilot folder.",
+     "result_name": "Dragon Egg.3mf",
+     "title": "Put a copy in your PrinterPilot folder"
+    },
+    {
+     "choice": "leave",
+     "consequence": "Nothing is moved or copied. Edits are made to the file in Downloads, and it is not kept in your PrinterPilot folder.",
+     "result_name": "Dragon Egg.3mf",
+     "title": "Leave it where it is"
+    }
+   ],
+   "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads/Dragon Egg.3mf"
+  },
+  "status": 200
+ },
+ "open_not_a_model": {
+  "body": {
+   "fix": "Choose a 3MF, STL or G-code file.",
+   "reason": "notes.txt is not a kind of file the hub can use."
+  },
+  "status": 422
+ },
+ "open_remembered": {
+  "body": {
+   "choice": "copy",
+   "decision": "remembered",
+   "name": "Dragon Egg.3mf",
+   "notes": [],
+   "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/PrinterPilot/Dragon Egg.3mf"
+  },
+  "status": 200
+ },
+ "places": {
+  "body": {
+   "places": [
+    {
+     "id": "printerpilot",
+     "kind": "folder",
+     "name": "PrinterPilot",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/PrinterPilot"
+    },
+    {
+     "id": "desktop",
+     "kind": "folder",
+     "name": "Desktop",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Desktop"
+    },
+    {
+     "id": "downloads",
+     "kind": "folder",
+     "name": "Downloads",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Downloads"
+    },
+    {
+     "id": "documents",
+     "kind": "folder",
+     "name": "Documents",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Documents"
+    },
+    {
+     "id": "home",
+     "kind": "folder",
+     "name": "Home",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home"
+    },
+    {
+     "id": "dropbox",
+     "kind": "cloud",
+     "name": "Dropbox",
+     "path": "/private/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-macbrowser-fixture-r6j1m4_6/home/Dropbox"
+    }
+   ]
+  },
+  "status": 200
+ },
+ "queue_add_candidate": {
+  "body": {
+   "adapt_job": "j1",
+   "added_at": "2025-09-19T19:10:45Z",
+   "id": "01M5N2RDT9JKNJ3F2D534EP180",
+   "kind": "file",
+   "name": "Owl Nightlight",
+   "prepared_for": {
+    "brand": "Sovol",
+    "model": "SV08 Max",
+    "name": "SV08 Max",
+    "printer_id": "sv08-max"
+   },
+   "problem": null,
+   "queue_id": "01M5N2RDSXW3GCQXP13GJJ5GH8",
+   "size_bytes": 2700004,
+   "startable": true,
+   "target_printer": "sv08-max",
+   "transfer": null
+  },
+  "status": 201
+ },
+ "queue_add_gcode": {
+  "body": {
+   "adapt_job": null,
+   "added_at": "2025-09-19T19:10:45Z",
+   "id": "01M5N2RDT0YBHMR1R2HPWKZ9PG",
+   "kind": "file",
+   "name": "sv08.gcode",
+   "prepared_for": {
+    "brand": "Sovol",
+    "model": "SV08 Max",
+    "name": "SV08 Max",
+    "printer_id": "sv08-max"
+   },
+   "problem": null,
+   "queue_id": "01M5N2RDSXH683DZR86QCQ3Y3Z",
+   "size_bytes": 307409,
+   "startable": true,
+   "target_printer": null,
+   "transfer": null
+  },
+  "status": 201
+ },
+ "queue_add_gcode_unknown_printer": {
+  "body": {
+   "fix": "Say which of your printers this file was prepared for.",
+   "reason": "prepared_for is required."
+  },
+  "status": 422
+ },
+ "queue_before": {
+  "body": {
+   "entries": [],
+   "forecast": {
+    "as_of": "2025-09-19T19:10:45.053997Z",
+    "basis": "If each job is started as soon as the one before it finishes. Nothing in a queue starts on its own.",
+    "printers": [
+     {
+      "done_by": null,
+      "entry_ids": [],
+      "next_entry_id": null,
+      "note": null,
+      "printer_id": "sv08-max"
+     },
+     {
+      "done_by": null,
+      "entry_ids": [],
+      "next_entry_id": null,
+      "note": null,
+      "printer_id": "u1"
+     }
+    ],
+    "queues": [
+     {
+      "done_by": null,
+      "note": null,
+      "queue_id": "01M5N2RDSXW3GCQXP13GJJ5GH8",
+      "timed_done_by": null,
+      "unknown": 0
+     },
+     {
+      "done_by": null,
+      "note": null,
+      "queue_id": "01M5N2RDSXK6DZ3Z1K4EXXTVGF",
+      "timed_done_by": null,
+      "unknown": 0
+     },
+     {
+      "done_by": null,
+      "note": null,
+      "queue_id": "01M5N2RDSXH683DZR86QCQ3Y3Z",
+      "timed_done_by": null,
+      "unknown": 0
+     }
+    ]
+   },
+   "queues": [
+    {
+     "all_printers": false,
+     "entry_ids": [],
+     "id": "01M5N2RDSXW3GCQXP13GJJ5GH8",
+     "implicit": false,
+     "name": "sv08-max",
+     "printers": [
+      "sv08-max"
+     ]
+    },
+    {
+     "all_printers": false,
+     "entry_ids": [],
+     "id": "01M5N2RDSXK6DZ3Z1K4EXXTVGF",
+     "implicit": false,
+     "name": "u1",
+     "printers": [
+      "u1"
+     ]
+    },
+    {
+     "all_printers": true,
+     "entry_ids": [],
+     "id": "01M5N2RDSXH683DZR86QCQ3Y3Z",
+     "implicit": false,
+     "name": "All printers",
+     "printers": "all"
+    }
+   ],
+   "ready": []
+  },
+  "status": 200
+ },
+ "queue_with_queues": {
+  "body": {
+   "entries": [
+    {
+     "adapt_job": null,
+     "added_at": "2025-09-19T19:10:45Z",
+     "id": "01M5N2RDT0YBHMR1R2HPWKZ9PG",
+     "kind": "file",
+     "name": "sv08.gcode",
+     "plan": {
+      "colours": {
+       "note": "sv08-max has not said what is loaded, so the colours could not be compared.",
+       "printer_id": "sv08-max",
+       "rows": [
+        {
+         "loaded": null,
+         "match": null,
+         "need": {
+          "hex": "#26A69A",
+          "index": 0,
+          "mm": 22137.97,
+          "type": "PLA"
+         },
+         "slot": null
+        }
+       ],
+       "warning": null
+      },
+      "done_at": "2025-09-19T21:55:47.060156Z",
+      "filament": null,
+      "fit": null,
+      "grams": 66.56,
+      "needs": null,
+      "printer_id": "sv08-max",
+      "printer_name": "sv08-max",
+      "starts_at": "2025-09-19T19:10:45.060156Z",
+      "time_basis": "The slicer's estimate.",
+      "time_s": 9902,
+      "warnings": []
+     },
+     "prepared_for": {
+      "brand": "Sovol",
+      "model": "SV08 Max",
+      "name": "SV08 Max",
+      "printer_id": "sv08-max"
+     },
+     "problem": null,
+     "queue_id": "01M5N2RDSXH683DZR86QCQ3Y3Z",
+     "size_bytes": 307409,
+     "startable": true,
+     "target_printer": null,
+     "transfer": null
+    }
+   ],
+   "forecast": {
+    "as_of": "2025-09-19T19:10:45.060156Z",
+    "basis": "If each job is started as soon as the one before it finishes. Nothing in a queue starts on its own.",
+    "printers": [
+     {
+      "done_by": "2025-09-19T21:55:47.060156Z",
+      "entry_ids": [
+       "01M5N2RDT0YBHMR1R2HPWKZ9PG"
+      ],
+      "next_entry_id": "01M5N2RDT0YBHMR1R2HPWKZ9PG",
+      "note": null,
+      "printer_id": "sv08-max"
+     },
+     {
+      "done_by": null,
+      "entry_ids": [],
+      "next_entry_id": null,
+      "note": null,
+      "printer_id": "u1"
+     }
+    ],
+    "queues": [
+     {
+      "done_by": null,
+      "note": null,
+      "queue_id": "01M5N2RDSXW3GCQXP13GJJ5GH8",
+      "timed_done_by": null,
+      "unknown": 0
+     },
+     {
+      "done_by": null,
+      "note": null,
+      "queue_id": "01M5N2RDSXK6DZ3Z1K4EXXTVGF",
+      "timed_done_by": null,
+      "unknown": 0
+     },
+     {
+      "done_by": "2025-09-19T21:55:47.060156Z",
+      "note": null,
+      "queue_id": "01M5N2RDSXH683DZR86QCQ3Y3Z",
+      "timed_done_by": "2025-09-19T21:55:47.060156Z",
+      "unknown": 0
+     }
+    ]
+   },
+   "queues": [
+    {
+     "all_printers": false,
+     "entry_ids": [],
+     "id": "01M5N2RDSXW3GCQXP13GJJ5GH8",
+     "implicit": false,
+     "name": "sv08-max",
+     "printers": [
+      "sv08-max"
+     ]
+    },
+    {
+     "all_printers": false,
+     "entry_ids": [],
+     "id": "01M5N2RDSXK6DZ3Z1K4EXXTVGF",
+     "implicit": false,
+     "name": "u1",
+     "printers": [
+      "u1"
+     ]
+    },
+    {
+     "all_printers": true,
+     "entry_ids": [
+      "01M5N2RDT0YBHMR1R2HPWKZ9PG"
+     ],
+     "id": "01M5N2RDSXH683DZR86QCQ3Y3Z",
+     "implicit": false,
+     "name": "All printers",
+     "printers": "all"
+    }
+   ],
+   "ready": [
+    {
+     "entry_id": "01M5N2RDT0YBHMR1R2HPWKZ9PG",
+     "entry_name": "sv08.gcode",
+     "message": "sv08-max is free. Start sv08.gcode?",
+     "printer_id": "sv08-max",
+     "printer_name": "sv08-max",
+     "queue_id": "01M5N2RDSXH683DZR86QCQ3Y3Z",
+     "queue_name": "All printers"
+    }
+   ]
+  },
+  "status": 200
+ }
+}

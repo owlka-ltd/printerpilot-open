@@ -1,0 +1,371 @@
+{
+ "lists": {
+  "lists": [
+   {
+    "default": true,
+    "id": "l-default",
+    "items": [
+     {
+      "added_at": "2025-07-28T10:00:00Z",
+      "detail": "3MF file, 4 MB.",
+      "id": "i1",
+      "kind": "library",
+      "library_id": "lib-vase",
+      "missing": false,
+      "path": "/Users/t/PrinterPilot/Desk Vase.3mf",
+      "picture_url": "/v1/lists/l-default/items/i1/picture",
+      "source_url": "https://makerworld.com/en/models/9",
+      "title": "Desk Vase"
+     },
+     {
+      "added_at": "2025-07-28T11:00:00Z",
+      "detail": "A link to MakerWorld. Not downloaded yet.",
+      "id": "i2",
+      "kind": "link",
+      "missing": false,
+      "picture_url": "/v1/lists/l-default/items/i2/picture",
+      "site": "MakerWorld",
+      "title": "Cable Hook",
+      "url": "https://makerworld.com/en/models/55"
+     }
+    ],
+    "name": "To print"
+   },
+   {
+    "default": false,
+    "id": "l-xmas",
+    "items": [
+     {
+      "added_at": "2025-07-28T12:00:00Z",
+      "detail": "This model was removed from your Library. Remove it here too, or add it again.",
+      "id": "i3",
+      "kind": "library",
+      "library_id": "lib-gone",
+      "missing": true,
+      "picture_url": "/v1/lists/l-xmas/items/i3/picture",
+      "title": "A model no longer in your Library"
+     }
+    ],
+    "name": "Christmas"
+   },
+   {
+    "default": false,
+    "id": "l-empty",
+    "items": [],
+    "name": "Gifts"
+   }
+  ]
+ },
+ "view": {
+  "entries": [
+   {
+    "adapt_job": null,
+    "added_at": "2023-12-06T08:00:00Z",
+    "id": "01E1",
+    "kind": "file",
+    "library_id": null,
+    "name": "Owl Nightlight",
+    "plan": {
+     "colours": {
+      "note": null,
+      "printer_id": "sv08",
+      "rows": [
+       {
+        "loaded": {
+         "hex": "#EE1111",
+         "name": "Red PLA",
+         "type": "PLA"
+        },
+        "match": {
+         "band": "near",
+         "delta_e": 3.1,
+         "phrase": "nearly the same red"
+        },
+        "need": {
+         "hex": "#FF0000",
+         "type": "PLA"
+        },
+        "slot": 1
+       },
+       {
+        "loaded": {
+         "hex": "#0000FF",
+         "name": "Blue PLA",
+         "type": "PLA"
+        },
+        "match": {
+         "band": "look",
+         "delta_e": 60.0,
+         "phrase": "a different colour"
+        },
+        "need": {
+         "hex": "#00FF00",
+         "type": "PLA"
+        },
+        "slot": 2
+       }
+      ],
+      "warning": "Colour 2 wants green; Blue PLA is loaded."
+     },
+     "done_at": "2025-07-30T11:21:00Z",
+     "filament": {
+      "sentence": "Red PLA has about 12 g to spare.",
+      "verdict": "tight"
+     },
+     "fit": null,
+     "grams": 164.2,
+     "needs": null,
+     "printer_id": "sv08",
+     "printer_name": "SV08 Max",
+     "starts_at": "2025-07-30T08:00:00Z",
+     "time_basis": "The slicer's estimate.",
+     "time_s": 12060,
+     "warnings": [
+      "Colour 2 wants green; Blue PLA is loaded.",
+      "Red PLA has about 12 g to spare."
+     ]
+    },
+    "prepared_for": null,
+    "problem": null,
+    "queue_id": "q-sv08",
+    "size_bytes": 3400000,
+    "startable": true,
+    "target_printer": null,
+    "transfer": null
+   },
+   {
+    "adapt_job": null,
+    "added_at": "2023-12-06T08:00:00Z",
+    "id": "01E2",
+    "kind": "file",
+    "name": "Dragon Wing",
+    "plan": {
+     "colours": null,
+     "done_at": null,
+     "filament": null,
+     "fit": null,
+     "grams": null,
+     "needs": null,
+     "printer_id": "sv08",
+     "printer_name": "SV08 Max",
+     "starts_at": null,
+     "time_basis": null,
+     "time_s": null,
+     "warnings": []
+    },
+    "prepared_for": null,
+    "problem": null,
+    "queue_id": "q-sv08",
+    "size_bytes": 4100000,
+    "startable": true,
+    "target_printer": "sv08",
+    "transfer": null
+   },
+   {
+    "adapt_job": null,
+    "added_at": "2023-12-06T08:00:00Z",
+    "id": "01E3",
+    "kind": "model",
+    "library_id": "lib-vase",
+    "name": "Desk Vase",
+    "plan": {
+     "colours": null,
+     "done_at": null,
+     "filament": null,
+     "fit": null,
+     "grams": null,
+     "needs": "Not prepared yet. Prepare it for SV08 Max and the prepared file takes this place in the queue.",
+     "printer_id": "sv08",
+     "printer_name": "SV08 Max",
+     "starts_at": null,
+     "time_basis": null,
+     "time_s": null,
+     "warnings": []
+    },
+    "prepared_for": null,
+    "problem": null,
+    "queue_id": "q-all",
+    "size_bytes": 0,
+    "startable": false,
+    "target_printer": null,
+    "transfer": null
+   },
+   {
+    "adapt_job": null,
+    "added_at": "2023-12-06T08:00:00Z",
+    "id": "01E4",
+    "kind": "link",
+    "name": "Cable Hook",
+    "plan": {
+     "colours": null,
+     "done_at": null,
+     "filament": null,
+     "fit": null,
+     "grams": null,
+     "needs": "A link only. Download it and prepare it for SV08 Max; the prepared file takes this place in the queue.",
+     "printer_id": "sv08",
+     "printer_name": "SV08 Max",
+     "starts_at": null,
+     "time_basis": null,
+     "time_s": null,
+     "warnings": []
+    },
+    "prepared_for": null,
+    "problem": null,
+    "queue_id": "q-all",
+    "site": "MakerWorld",
+    "size_bytes": 0,
+    "startable": false,
+    "target_printer": null,
+    "thumbnail_url": "https://cdn.example/hook.jpg",
+    "transfer": null,
+    "url": "https://makerworld.com/en/models/55"
+   },
+   {
+    "adapt_job": null,
+    "added_at": "2023-12-06T08:00:00Z",
+    "id": "01E5",
+    "kind": "printer_file",
+    "name": "Calibration Cube",
+    "on_printer": "u1",
+    "plan": {
+     "colours": null,
+     "done_at": null,
+     "filament": null,
+     "fit": null,
+     "grams": null,
+     "needs": null,
+     "printer_id": "u1",
+     "printer_name": "Snapmaker U1",
+     "starts_at": null,
+     "time_basis": null,
+     "time_s": null,
+     "warnings": []
+    },
+    "prepared_for": null,
+    "printer_path": "gcodes/cube.gcode",
+    "problem": null,
+    "queue_id": "q-u1",
+    "size_bytes": 1200,
+    "startable": true,
+    "target_printer": null,
+    "transfer": null
+   }
+  ],
+  "forecast": {
+   "as_of": "2023-12-06T12:00:00Z",
+   "basis": "If each job is started as soon as the one before it finishes. Nothing in a queue starts on its own.",
+   "printers": [
+    {
+     "done_by": "2025-07-30T14:20:00Z",
+     "entry_ids": [
+      "01E1",
+      "01E2"
+     ],
+     "next_entry_id": "01E1",
+     "note": null,
+     "printer_id": "sv08"
+    },
+    {
+     "done_by": null,
+     "entry_ids": [
+      "01E5"
+     ],
+     "next_entry_id": "01E5",
+     "note": "Calibration Cube does not say how long it takes, so later jobs on Snapmaker U1 cannot be timed.",
+     "printer_id": "u1"
+    }
+   ],
+   "queues": [
+    {
+     "done_by": "2025-07-30T14:20:00Z",
+     "note": null,
+     "queue_id": "q-sv08",
+     "timed_done_by": null,
+     "unknown": 0
+    },
+    {
+     "done_by": null,
+     "note": "Calibration Cube does not say how long it takes, so later jobs on Snapmaker U1 cannot be timed.",
+     "queue_id": "q-u1",
+     "timed_done_by": null,
+     "unknown": 1
+    },
+    {
+     "done_by": null,
+     "note": "Not counting 2 jobs not prepared or not timed yet.",
+     "queue_id": "q-all",
+     "timed_done_by": "2025-07-31T09:00:00Z",
+     "unknown": 2
+    },
+    {
+     "done_by": null,
+     "note": null,
+     "queue_id": "q-gifts",
+     "timed_done_by": null,
+     "unknown": 0
+    }
+   ]
+  },
+  "queues": [
+   {
+    "all_printers": false,
+    "entry_ids": [
+     "01E1",
+     "01E2"
+    ],
+    "id": "q-sv08",
+    "implicit": true,
+    "name": "SV08 Max",
+    "printers": [
+     "sv08"
+    ]
+   },
+   {
+    "all_printers": false,
+    "entry_ids": [
+     "01E5"
+    ],
+    "id": "q-u1",
+    "implicit": true,
+    "name": "Snapmaker U1",
+    "printers": [
+     "u1"
+    ]
+   },
+   {
+    "all_printers": true,
+    "entry_ids": [
+     "01E3",
+     "01E4"
+    ],
+    "id": "q-all",
+    "implicit": true,
+    "name": "All printers",
+    "printers": "all"
+   },
+   {
+    "all_printers": false,
+    "entry_ids": [],
+    "id": "q-gifts",
+    "implicit": false,
+    "name": "Gifts",
+    "printers": [
+     "sv08",
+     "u1"
+    ]
+   }
+  ],
+  "ready": [
+   {
+    "entry_id": "01E5",
+    "entry_name": "Calibration Cube",
+    "message": "Snapmaker U1 is free. Start Calibration Cube?",
+    "printer_id": "u1",
+    "printer_name": "Snapmaker U1",
+    "queue_id": "q-u1",
+    "queue_name": "Snapmaker U1"
+   }
+  ]
+ }
+}

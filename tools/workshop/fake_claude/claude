@@ -1,0 +1,319 @@
+#!/usr/bin/env python3
+"""A DETERMINISTIC stand-in for the `claude` program, for the made-up workshop. No model, no network.
+
+The workshop hub finds it first (`hub_runner.py` links it into the workshop's `$HOME/.local/bin/claude`, which is where the
+hub's own lookup looks first) and is allowed to start it and no other `claude`. It answers only what the hub asks:
+
+  --version, --help                       a version line; a help text naming --restricted (so the hub picks this copy)
+  auth status --json                      signed in or not, for the sign-in folder in CLAUDE_CONFIG_DIR (default
+                                          $HOME/.claude), from `.fake_claude_auth.json` in that folder
+  auth login --claudeai                   prints a made-up sign-in link, reads a code on stdin, and any code of 4+
+                                          characters without spaces signs that folder in as workshop-<folder>@example.invalid
+  -p ... --output-format json <prompt>    one-shot: {"type":"result","result":"OK",...}
+  --print --model haiku -- <prompt>       a short tab title
+  -p --input-format stream-json ...       a chat TAB's session: for every user message on stdin it replays the message,
+                                          says `system/init`, and then, by keyword (the same phrases fake_llm.py answers):
+      "take your time"                     first waits PP_WORKSHOP_LLM_SLOW_S seconds (default 45), then carries on
+      "stop the dragon"                    calls the hub's `printer_command` (sv08-max, stop) for real, which the hub turns
+                                          into a proposal (Do it / Not now), and answers that it was not sent
+      "owlka" / "build" (whole words)      calls the hub's MCP tool `hand_to_owlka` FOR REAL (the hub's own server, from
+                                          --mcp-config), then `submit_answer` ("Owlka has it ...")
+      anything else                        a built-in `Bash` step (`date`, simulated: nothing is run) and the hub's read-only
+                                          `list_printers` MCP tool for real, then `submit_answer` naming the printers
+                                          and a `result`.
+
+Every invocation and every MCP call is appended to `$PP_WORKSHOP_OUT/fake_claude.jsonl`. MCP calls go only to a 127.0.0.1
+address; anything else is refused.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+import uuid
+from pathlib import Path
+
+VERSION = "2.1.300 (Claude Code, made-up workshop stand-in)"
+MODEL_DEFAULT = "claude-opus-made-up"
+#: On every answer, as fake_llm's: proof a reply came from here and not a real model (test_madeup_workshop.py looks for it).
+MARK = "(This is the made-up workshop's stand-in AI, a made-up Claude Code, not a real model.)"
+
+
+def _log(what: dict) -> None:
+    out = os.environ.get("PP_WORKSHOP_OUT")
+    if not out:
+        return
+    try:
+        with open(Path(out) / "fake_claude.jsonl", "a", encoding="utf-8") as f:
+            f.write(json.dumps({"ts": time.time(), "pid": os.getpid(), **what}, default=str) + "\n")
+    except OSError:
+        pass
+
+
+def _emit(obj: dict) -> None:
+    sys.stdout.write(json.dumps(obj) + "\n")
+    sys.stdout.flush()
+
+
+# ---- sign-in -----------------------------------------------------------------------------------------------------
+def _config_dir() -> Path:
+    return Path(os.environ.get("CLAUDE_CONFIG_DIR") or (Path.home() / ".claude"))
+
+
+def _auth_file() -> Path:
+    return _config_dir() / ".fake_claude_auth.json"
+
+
+def _auth() -> dict:
+    try:
+        d = json.loads(_auth_file().read_text())
+        return d if isinstance(d, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def auth_status() -> int:
+    a = _auth()
+    signed = a.get("loggedIn") is True
+    out = {"loggedIn": signed, "configDirectory": str(_config_dir())}
+    if signed:
+        out.update(authMethod="claude.ai", email=a.get("email"), subscriptionType="max", orgId="made-up-org")
+    print(json.dumps(out))
+    return 0 if signed else 1
+
+
+def auth_login() -> int:
+    state = uuid.uuid4().hex[:16]
+    # As the real CLI: a line carrying the link (OSC-8 wrapped there; plain here), then a prompt for the code.
+    print("Browser didn't open? Use the url below to sign in (c to copy)\n", flush=True)
+    print(f"https://claude.ai/oauth/authorize?code=true&client_id=made-up-workshop&state={state}\n", flush=True)
+    print("Paste code here if prompted > ", end="", flush=True)
+    code = sys.stdin.readline().strip()
+    _log({"auth_login_code_len": len(code)})
+    if not re.match(r"^[^\s\x00-\x1f\x7f]{4,2048}$", code):
+        print("\nOAuth error: Invalid code", file=sys.stderr, flush=True)
+        return 1
+    name = re.sub(r"[^a-z0-9]+", "-", f"{_config_dir().parent.name}-{_config_dir().name}".lower()).strip("-")
+    p = _auth_file()
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps({"loggedIn": True, "email": f"workshop-{name}@example.invalid"}))
+    print("\nLogin successful.", flush=True)
+    return 0
+
+
+# ---- MCP (the hub's own server, streamable HTTP with JSON replies) ---------------------------------------------------
+class Mcp:
+    def __init__(self, url: str, headers: dict) -> None:
+        if not re.match(r"^http://127\.0\.0\.1:\d+/", url):
+            raise ValueError("made-up claude: MCP servers must be on 127.0.0.1")
+        self.url, self.headers, self.n = url, dict(headers or {}), 0
+        self.tools: list[dict] = []
+        self.rpc("initialize", {"protocolVersion": "2025-06-18", "capabilities": {},
+                                "clientInfo": {"name": "made-up-claude", "version": "1"}})
+        self.notify("notifications/initialized")
+        self.tools = (self.rpc("tools/list", {}) or {}).get("tools") or []
+
+    def _post(self, body: dict) -> dict | None:
+        req = urllib.request.Request(self.url, data=json.dumps(body).encode(), method="POST",
+                                     headers={**self.headers, "Content-Type": "application/json",
+                                              "Accept": "application/json, text/event-stream"})
+        with urllib.request.urlopen(req, timeout=600) as r:
+            raw = r.read()
+        return json.loads(raw) if raw.strip() else None
+
+    def notify(self, method: str) -> None:
+        try:
+            self._post({"jsonrpc": "2.0", "method": method})
+        except Exception:      # noqa: BLE001 - a notification needs no answer
+            pass
+
+    def rpc(self, method: str, params: dict) -> dict | None:
+        self.n += 1
+        reply = self._post({"jsonrpc": "2.0", "id": self.n, "method": method, "params": params}) or {}
+        return reply.get("result")
+
+    def has(self, name: str) -> bool:
+        return any(t.get("name") == name for t in self.tools)
+
+    def call(self, name: str, args: dict) -> dict:
+        res = self.rpc("tools/call", {"name": name, "arguments": args}) or {}
+        _log({"mcp_call": name, "args": args, "is_error": res.get("isError")})
+        return res
+
+
+def _mcp_servers(path: str | None) -> dict[str, Mcp]:
+    if not path:
+        return {}
+    try:
+        cfg = json.loads(Path(path).read_text())
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for name, s in (cfg.get("mcpServers") or {}).items():
+        if isinstance(s, dict) and s.get("type") == "http" and s.get("url"):
+            try:
+                out[name] = Mcp(s["url"], s.get("headers") or {})
+            except Exception as e:     # noqa: BLE001 - a server that will not start is skipped, as the CLI does
+                _log({"mcp_failed": name, "error": f"{type(e).__name__}: {e}"})
+    return out
+
+
+def _arg(argv: list[str], flag: str) -> str | None:
+    if flag in argv:
+        i = argv.index(flag)
+        return argv[i + 1] if i + 1 < len(argv) else None
+    return None
+
+
+def _text_of(res: dict) -> str:
+    return " ".join(str(c.get("text") or "") for c in (res.get("content") or []) if isinstance(c, dict))
+
+
+# ---- a chat tab's session ----------------------------------------------------------------------------------------------
+class Session:
+    def __init__(self, argv: list[str]) -> None:
+        self.session_id = _arg(argv, "--session-id") or _arg(argv, "--resume") or str(uuid.uuid4())
+        self.model = _arg(argv, "--model") or MODEL_DEFAULT
+        self.servers = _mcp_servers(_arg(argv, "--mcp-config"))
+        self.turn = 0
+
+    def assistant(self, content: list[dict]) -> None:
+        _emit({"type": "assistant", "parent_tool_use_id": None, "session_id": self.session_id,
+               "message": {"id": f"msg_{uuid.uuid4().hex[:12]}", "role": "assistant", "model": self.model,
+                           "content": content}})
+
+    def tool_result(self, call_id: str, text: str, error: bool = False) -> None:
+        _emit({"type": "user", "parent_tool_use_id": None, "session_id": self.session_id,
+               "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": call_id,
+                                                         "content": [{"type": "text", "text": text}],
+                                                         "is_error": error}]}})
+
+    def mcp_step(self, server: str, tool: str, args: dict) -> dict:
+        call_id = f"toolu_{uuid.uuid4().hex[:16]}"
+        self.assistant([{"type": "tool_use", "id": call_id, "name": f"mcp__{server}__{tool}", "input": args}])
+        res = self.servers[server].call(tool, args)
+        self.tool_result(call_id, _text_of(res), bool(res.get("isError")))
+        return res
+
+    def say(self, text: str) -> None:
+        _emit({"type": "stream_event", "parent_tool_use_id": None, "session_id": self.session_id,
+               "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": text}}})
+        self.assistant([{"type": "text", "text": text}])
+
+    def one(self, content) -> None:
+        text = content if isinstance(content, str) else " ".join(
+            str(c.get("text") or "") for c in (content or []) if isinstance(c, dict))
+        # The replay first: it is how the hub knows the message was taken in (`--replay-user-messages`).
+        _emit({"type": "user", "isReplay": True, "session_id": self.session_id,
+               "message": {"role": "user", "content": content}})
+        asked = text.split("<printerpilot_context>", 1)[0].strip()
+        self.turn += 1
+        _log({"turn": self.turn, "asked": asked[:300]})
+        _emit({"type": "system", "subtype": "init", "session_id": self.session_id, "model": self.model,
+               "cwd": os.getcwd(), "tools": ["Bash", "Read"] + [f"mcp__{s}__{t.get('name')}" for s, m in
+                                                                self.servers.items() for t in m.tools],
+               "mcp_servers": [{"name": s, "status": "connected"} for s in self.servers],
+               "permissionMode": "default", "apiKeySource": "none"})
+        t0 = time.time()
+        low = asked.lower()
+        pp = next((s for s, m in self.servers.items() if m.has("submit_answer")), None)
+        if "take your time" in low:
+            # A SLOW ANSWER, asked for in words, as fake_llm's: this turn waits before it does anything, as a real model on a
+            # long job does (user.chat.no-short-timeout).
+            time.sleep(float(os.environ.get("PP_WORKSHOP_LLM_SLOW_S", "45")))
+        if pp and "stop the dragon" in low and self.servers[pp].has("printer_command"):
+            # As fake_llm's: the hub's own printer tool asked to stop the SV08 Max; the hub never sends a stop from the
+            # chat, it turns it into a proposal (Do it / Not now).
+            self.say("Asking to stop the SV08 Max.")
+            self.mcp_step(pp, "printer_command", {"printer_id": "sv08-max", "action": "stop", "args": {}})
+            answer = ("Stopping the dragon cannot be undone, so I have not sent it. If you want it stopped, press Do it on "
+                      "the card below. " + MARK)
+        elif pp and re.search(r"\bowlka\b|\bbuild\b", low):
+            if self.servers[pp].has("hand_to_owlka"):
+                self.say("This is system work, so I am passing it to Owlka.")
+                res = self.mcp_step(pp, "hand_to_owlka", {"request": asked, "title": asked[:38]})
+                answer = ("Owlka has it: it is working on it in a new Owlka tab, and the outcome will appear here. " + MARK
+                          if not res.get("isError") else "I could not pass that to Owlka: " + _text_of(res)[:200])
+            else:
+                answer = "This conversation cannot pass work to Owlka, so ask for it in Owlka itself."
+        else:
+            call_id = f"toolu_{uuid.uuid4().hex[:16]}"
+            self.say("Let me look at the printers.")
+            self.assistant([{"type": "tool_use", "id": call_id, "name": "Bash",
+                             "input": {"command": "date", "description": "Check the time on this Mac"}}])
+            self.tool_result(call_id, time.strftime("%a %d %b %Y %H:%M:%S (made-up workshop: nothing was run)"))
+            names = ""
+            if pp and self.servers[pp].has("list_printers"):
+                res = self.mcp_step(pp, "list_printers", {})
+                found = re.findall(r'"name":\s*"([^"]+)"', _text_of(res))
+                names = ", ".join(dict.fromkeys(found))
+            answer = (f"The printers here are: {names}. " if names else "") + \
+                MARK
+        if pp:
+            self.mcp_step(pp, "submit_answer", {"text": answer, "findings": []})
+        else:
+            self.say(answer)
+        _emit({"type": "result", "subtype": "success", "is_error": False, "session_id": self.session_id,
+               "duration_ms": int((time.time() - t0) * 1000), "num_turns": 1, "result": answer,
+               "total_cost_usd": 0.0})
+
+    def run(self) -> int:
+        for raw in sys.stdin:
+            raw = raw.strip()
+            if not raw:
+                continue
+            try:
+                ev = json.loads(raw)
+            except ValueError:
+                continue
+            if ev.get("type") == "control_request":
+                _emit({"type": "control_response", "response": {"subtype": "success",
+                                                                "request_id": ev.get("request_id")}})
+                continue
+            if ev.get("type") == "user":
+                try:
+                    self.one((ev.get("message") or {}).get("content"))
+                except Exception as e:     # noqa: BLE001 - one bad turn ends as an error result, as the CLI does
+                    _log({"turn_failed": f"{type(e).__name__}: {e}"})
+                    _emit({"type": "result", "subtype": "error_during_execution", "is_error": True,
+                           "session_id": self.session_id, "result": f"made-up claude failed: {type(e).__name__}"})
+        return 0
+
+
+def main(argv: list[str]) -> int:
+    _log({"argv": [a if len(a) < 200 else a[:200] + "..." for a in argv][:40]})
+    if not argv or argv[0] in ("--version", "-v"):
+        print(VERSION)
+        return 0
+    if argv[0] in ("--help", "-h"):
+        print("Usage: claude [options] [prompt]\n  -p, --print\n  --restricted\n  --strict-mcp-config\n"
+              "  --output-format <format>\n  --input-format <format>\n  --mcp-config <file>\n  --model <model>")
+        return 0
+    if argv[:2] == ["auth", "status"]:
+        return auth_status()
+    if argv[:2] == ["auth", "login"]:
+        return auth_login()
+    if _arg(argv, "--input-format") == "stream-json":
+        return Session(argv).run()
+    if _arg(argv, "--output-format") == "json":
+        if not _auth().get("loggedIn"):
+            print(json.dumps({"type": "result", "subtype": "success", "is_error": True,
+                              "result": "Not logged in · Please run /login"}))
+            return 1
+        print(json.dumps({"type": "result", "subtype": "success", "is_error": False, "result": "OK",
+                          "session_id": str(uuid.uuid4()), "total_cost_usd": 0.0}))
+        return 0
+    if "--print" in argv or "-p" in argv:
+        prompt = argv[-1] if argv else ""
+        words = [w for w in re.findall(r"[A-Za-z]+", prompt) if len(w) > 3][:3]
+        print(" ".join(words).capitalize() or "Workshop chat")
+        return 0
+    print("made-up claude: interactive mode is not available in the workshop", file=sys.stderr)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

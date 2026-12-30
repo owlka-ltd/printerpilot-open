@@ -1,0 +1,11 @@
+[package]
+name = "owlka-context-brief"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka ContextBrief BUILDER: reads a session transcript tail and returns a bounded, secret-scrubbed ContextBrief. The std::fs-touching half, split from the pure vocab data struct so it is never reachable from the contract crate."
+
+[dependencies]
+owlka-vocab = { path = "../owlka-vocab" }
+serde_json = { version = "1", features = ["preserve_order"] }

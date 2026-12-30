@@ -1,0 +1,16 @@
+# OPTIONAL: Google Nest cameras as printer cameras (printerpilot_hub/nest_camera.py). Install into the hub's own environment:
+#   hub/.venv/bin/pip install -r hub/requirements-nest.txt
+# Kept OUT of requirements.txt on purpose: PyAV (`av`) bundles ffmpeg's libraries (see the size in the PR), and requirements.txt
+# is also what the Mac installer and the Windows payload ship to customers, who have no Nest cameras. Without this the hub
+# starts normally and a Nest camera answers, in words, that the video library is not installed.
+# Licences: aiortc BSD-3-Clause, PyAV BSD-3-Clause (its bundled ffmpeg libraries are LGPL), aioice BSD-3-Clause, pylibsrtp MIT.
+# Resolved on macOS arm64 / Python 3.11 together with requirements.txt (numpy stays as pinned there; pyOpenSSL moved to 26.4.0 for cryptography 50.0.0).
+aiortc==1.17.2
+av==18.1.1
+aioice==0.15.1
+pylibsrtp==1.1.0
+pyee==13.0.1
+google-crc32c==1.9.1
+pyOpenSSL==26.4.0
+dnspython==2.9.2
+ifaddr==0.2.0

@@ -1,0 +1,12 @@
+{
+ "_provenance": "Excerpt of bambulab/BambuStudio resources/profiles/BBL/machine/Bambu Lab H3C 0.4 nozzle.json at release v02.09.01.70 (2026-11-03). OrcaSlicer ships no H3C profile yet, so catalogue.json's H3C bed is checked against this copy.",
+ "name": "Bambu Lab H3C 0.4 nozzle",
+ "printer_model": "Bambu Lab H3C",
+ "printable_area": [
+  "0x0",
+  "330x0",
+  "330x320",
+  "0x320"
+ ],
+ "printable_height": "325"
+}

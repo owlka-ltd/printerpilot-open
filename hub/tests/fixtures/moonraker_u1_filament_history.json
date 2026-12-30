@@ -1,0 +1,123 @@
+{
+ "_captured": "Read-only GET /server/history/list on the Snapmaker U1, made-up sample data. 00019B was still printing when captured.",
+ "jobs": [
+  {
+   "job_id": "00019B",
+   "filename": "10x_Owl_Beacon_U1_5h48m.gcode",
+   "status": "in_progress",
+   "start_time": 1750948549.1287556,
+   "end_time": null,
+   "filament_used": 0.0,
+   "print_duration": 0.0,
+   "total_duration": 0.022311624998110346,
+   "metadata": {
+    "filament_used_mm": [
+     74218.5,
+     3890.88
+    ],
+    "filament_weight": [
+     224.93,
+     11.79
+    ],
+    "filament_type": "PLA;PLA",
+    "filament_diameter": [
+     1.75,
+     1.75
+    ],
+    "filament_total": 78109.38,
+    "filament_weight_total": 236.72,
+    "estimated_time": 22610
+   }
+  },
+  {
+   "job_id": "00019A",
+   "filename": "10x_Owl_Beacon_U1_5h48m.gcode",
+   "status": "completed",
+   "start_time": 1750930561.9039974,
+   "end_time": 1750948363.8096178,
+   "filament_used": 78216.06410012218,
+   "print_duration": 23148.166875996998,
+   "total_duration": 23281.410894894005,
+   "metadata": {
+    "filament_used_mm": [
+     74218.5,
+     3890.88
+    ],
+    "filament_weight": [
+     224.93,
+     11.79
+    ],
+    "filament_type": "PLA;PLA",
+    "filament_diameter": [
+     1.75,
+     1.75
+    ],
+    "filament_total": 78109.38,
+    "filament_weight_total": 236.72,
+    "estimated_time": 22610
+   }
+  },
+  {
+   "job_id": "000199",
+   "filename": "27x_Owl_Buckle_v3_tower_8h35m.gcode",
+   "status": "completed",
+   "start_time": 1750888186.6230955,
+   "end_time": 1750913966.065237,
+   "filament_used": 80532.76412001626,
+   "print_duration": 35034.007263289,
+   "total_duration": 35497.389433051,
+   "metadata": {
+    "filament_used_mm": [
+     51242.06,
+     11435.19,
+     11251.43,
+     6578.36
+    ],
+    "filament_weight": [
+     152.83,
+     34.11,
+     33.56,
+     19.62
+    ],
+    "filament_type": "PLA;PLA;PLA;PLA",
+    "filament_diameter": [
+     1.75,
+     1.75,
+     1.75,
+     1.75
+    ],
+    "filament_total": 80507.04,
+    "filament_weight_total": 240.12,
+    "estimated_time": 35017
+   }
+  },
+  {
+   "job_id": "000198",
+   "filename": "10x_Owl_Beacon_U1_5h48m.gcode",
+   "status": "completed",
+   "start_time": 1750869776.0172582,
+   "end_time": 1750884858.723912,
+   "filament_used": 78216.06409991567,
+   "print_duration": 23148.277821621974,
+   "total_duration": 23268.133933637,
+   "metadata": {
+    "filament_used_mm": [
+     74218.5,
+     3890.88
+    ],
+    "filament_weight": [
+     224.93,
+     11.79
+    ],
+    "filament_type": "PLA;PLA",
+    "filament_diameter": [
+     1.75,
+     1.75
+    ],
+    "filament_total": 78109.38,
+    "filament_weight_total": 236.72,
+    "estimated_time": 22610
+   }
+  }
+ ]
+}

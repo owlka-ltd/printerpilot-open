@@ -1,0 +1,20 @@
+{
+ "downloaded": [],
+ "note": "Nothing is downloaded until you ask for a file.",
+ "repos": [
+  {
+   "id": "snapmaker-u1-klipper",
+   "license": "GPL-3.0",
+   "name": "Snapmaker/u1-klipper",
+   "url": "https://github.com/Snapmaker/u1-klipper",
+   "what": "Snapmaker's fork of Klipper for the U1: the printer's motion, toolchanger and purifier code (klippy/)."
+  },
+  {
+   "id": "snapmaker-u1-moonraker",
+   "license": "GPL-3.0",
+   "name": "Snapmaker/u1-moonraker",
+   "url": "https://github.com/Snapmaker/u1-moonraker",
+   "what": "Snapmaker's fork of Moonraker for the U1: the web service the app talks to."
+  }
+ ]
+}

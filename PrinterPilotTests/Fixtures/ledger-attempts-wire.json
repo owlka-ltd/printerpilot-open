@@ -1,0 +1,234 @@
+[
+ {
+  "ambient_if_known": 21.0,
+  "attempt_id": "01WIREFIXTURE0000000000003",
+  "attempted_objects": 2,
+  "bed_mesh_sha256": "5a079b10eb2d2610477fe9771690af84947a8d0b0e4451b9aae31ee7043a966f",
+  "bed_mesh_status": "captured",
+  "blessed_tuple": {
+   "intent_map_version": "i-5",
+   "orca_version": "2.3.1",
+   "profiles_version": "p-12",
+   "schema_version": "s-3"
+  },
+  "brand": "Sovol",
+  "cad_engine": "build123d-0.9",
+  "chamber_temp_at_start": 34.5,
+  "commands": [
+   {
+    "action": "speed",
+    "approval_card_id": "card-1",
+    "args": {
+     "pct": 90
+    },
+    "at": "2026-10-14T08:40:00Z",
+    "result": "sent",
+    "state_before": "printing"
+   }
+  ],
+  "end_state": null,
+  "ended_at": "2026-10-14T11:20:00Z",
+  "eta_predictions": [
+   {
+    "at": "2026-10-14T08:40:00Z",
+    "method": "blend",
+    "predicted_finish": "2026-10-14T13:00:00Z"
+   }
+  ],
+  "events": [],
+  "failed_at_elapsed_s": 7200,
+  "failed_at_height_mm": 31.2,
+  "failed_at_layer": 156,
+  "failure_class": "clog",
+  "failure_detail": "Extruder clicking",
+  "family": "moonraker",
+  "firmware_version": "v0.12.0",
+  "fragments": [],
+  "gcode_sha256": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+  "intervention_log": [
+   {
+    "at": "2026-10-14T08:40:00Z",
+    "kind": "filament_swap"
+   }
+  ],
+  "interventions": 1,
+  "materials": [
+   {
+    "brand": "Sunlu",
+    "colour": "#E8E8EC",
+    "slot": "0",
+    "spool_id": "spool-7",
+    "type": "PETG"
+   }
+  ],
+  "model": "SV08 Max",
+  "model_ref": "model-abc",
+  "nozzle_diameter": 0.4,
+  "nozzle_status": "captured",
+  "nozzle_type": "hardened_steel",
+  "observed_from": "not_recorded",
+  "outcome": "failed",
+  "outcome_source": null,
+  "pause_log": [],
+  "paused_has_blind_spot": false,
+  "paused_s": 0,
+  "paused_unwatched_s": 0,
+  "pauses": 0,
+  "printer_file": null,
+  "printer_id": "sv08",
+  "printer_job_id": null,
+  "printer_started_at": null,
+  "printing_s": 10200,
+  "printing_s_source": "derived",
+  "project_revision": "rev-7",
+  "recording_id": "sv08-20261014T080000",
+  "restarts": 0,
+  "settings_sha256": "83405b5bb37264dacc0062a5979d4de72d89e02e6e3fe0205cd5a95f7625180b",
+  "settings_status": "captured",
+  "source": "project",
+  "started_at": "2026-10-14T08:30:00Z",
+  "superseded_by": null,
+  "supersedes": "01WIREFIXTURE0000000000002",
+  "unreachable_s": 0,
+  "unreachable_spells": 0,
+  "usable_objects": 1,
+  "variant": "0.4 hardened",
+  "wall_s": 10200
+ },
+ {
+  "ambient_if_known": 21.0,
+  "attempt_id": "01WIREFIXTURE0000000000002",
+  "attempted_objects": null,
+  "bed_mesh_sha256": "5a079b10eb2d2610477fe9771690af84947a8d0b0e4451b9aae31ee7043a966f",
+  "bed_mesh_status": "captured",
+  "blessed_tuple": {
+   "intent_map_version": "i-5",
+   "orca_version": "2.3.1",
+   "profiles_version": "p-12",
+   "schema_version": "s-3"
+  },
+  "brand": "Sovol",
+  "cad_engine": "build123d-0.9",
+  "chamber_temp_at_start": 34.5,
+  "commands": [
+   {
+    "action": "speed",
+    "approval_card_id": "card-1",
+    "args": {
+     "pct": 90
+    },
+    "at": "2026-10-14T08:40:00Z",
+    "result": "sent",
+    "state_before": "printing"
+   }
+  ],
+  "end_state": "error",
+  "ended_at": "2026-10-14T11:20:00Z",
+  "eta_predictions": [
+   {
+    "at": "2026-10-14T08:40:00Z",
+    "method": "blend",
+    "predicted_finish": "2026-10-14T13:00:00Z"
+   }
+  ],
+  "events": [
+   {
+    "at": "2026-10-14T08:20:00Z",
+    "duration_s": 600,
+    "ended_at": "2026-10-14T08:30:00Z",
+    "kind": "hub_restart",
+    "layer": null,
+    "note": "the hub was not watching",
+    "printer_measured_s": null
+   },
+   {
+    "at": "2026-10-14T09:00:00Z",
+    "duration_s": 300,
+    "ended_at": "2026-10-14T09:05:00Z",
+    "kind": "pause",
+    "layer": 40,
+    "note": null,
+    "printer_measured_s": 300
+   },
+   {
+    "at": "2026-10-14T09:10:00Z",
+    "duration_s": 120,
+    "ended_at": "2026-10-14T09:12:00Z",
+    "kind": "printer_unreachable",
+    "layer": null,
+    "note": "the hub could not reach the printer",
+    "printer_measured_s": null
+   }
+  ],
+  "failed_at_elapsed_s": 7200,
+  "failed_at_height_mm": 31.2,
+  "failed_at_layer": 156,
+  "failure_class": "clog",
+  "failure_detail": "Extruder clicking",
+  "family": "moonraker",
+  "firmware_version": "v0.12.0",
+  "fragments": [
+   "01WIREFIXTURE0000000000001"
+  ],
+  "gcode_sha256": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+  "intervention_log": [
+   {
+    "at": "2026-10-14T08:40:00Z",
+    "kind": "filament_swap"
+   }
+  ],
+  "interventions": 1,
+  "materials": [
+   {
+    "brand": "Sunlu",
+    "colour": "#E8E8EC",
+    "slot": "0",
+    "spool_id": "spool-7",
+    "type": "PETG"
+   }
+  ],
+  "model": "SV08 Max",
+  "model_ref": "model-abc",
+  "nozzle_diameter": 0.4,
+  "nozzle_status": "captured",
+  "nozzle_type": "hardened_steel",
+  "observed_from": "start",
+  "outcome": "failed",
+  "outcome_source": "printer",
+  "pause_log": [
+   {
+    "at": "2026-10-14T09:00:00Z",
+    "duration_s": 300,
+    "ended_at": "2026-10-14T09:05:00Z",
+    "layer": 40,
+    "said": "extruder[1]: state: preload_fail, error: residual_filament!",
+    "unwatched_s": 0,
+    "why": "printer"
+   }
+  ],
+  "paused_has_blind_spot": false,
+  "paused_s": 300,
+  "paused_unwatched_s": 0,
+  "pauses": 1,
+  "printer_file": "Dragon_Wing.gcode",
+  "printer_id": "sv08",
+  "printer_job_id": "job-1",
+  "printer_started_at": "2026-10-14T08:00:00Z",
+  "printing_s": 7000,
+  "printing_s_source": "printer",
+  "project_revision": "rev-7",
+  "recording_id": "sv08-20261014T080000",
+  "restarts": 1,
+  "settings_sha256": "83405b5bb37264dacc0062a5979d4de72d89e02e6e3fe0205cd5a95f7625180b",
+  "settings_status": "captured",
+  "source": "project",
+  "started_at": "2026-10-14T08:00:00Z",
+  "superseded_by": "01WIREFIXTURE0000000000003",
+  "supersedes": null,
+  "unreachable_s": 120,
+  "unreachable_spells": 1,
+  "usable_objects": null,
+  "variant": "0.4 hardened",
+  "wall_s": 12000
+ }
+]

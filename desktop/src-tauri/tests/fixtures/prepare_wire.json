@@ -1,0 +1,2725 @@
+{
+ "apply_accepted": {
+  "job_id": "7b9e4f39ccc1",
+  "printer": "u1",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "",
+   "stage": "queued"
+  },
+  "state": "queued",
+  "steps": []
+ },
+ "apply_bad_option": {
+  "body": {
+   "fix": "Use one of: merge_colours, one_colour, use_nearest_legal.",
+   "reason": "'nope' is not an option I can take."
+  },
+  "status": 422
+ },
+ "copies_fill": {
+  "body": {
+   "bed_mm": [
+    270.0,
+    270.0
+   ],
+   "edge_margin_mm": 3.0,
+   "filled": true,
+   "gap_mm": 8.0,
+   "headline": "Filled the plate: 81 copies fit on U1's 270 x 270 mm bed. Each is 20 x 20 mm with 8 mm between them.",
+   "kept_clear": [],
+   "max_fit": 81,
+   "objects_per_copy": 1,
+   "ok": true,
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/data/adapt/7b9e4f39ccc1/Dragon Egg-u1-copies-30c794.3mf",
+   "placed": 81,
+   "requested": null,
+   "set_size_mm": [
+    20.0,
+    20.0
+   ]
+  },
+  "status": 200
+ },
+ "copies_gone": {
+  "body": {
+   "fix": "Prepare it again, then add copies.",
+   "reason": "That prepared file is not available any more."
+  },
+  "status": 404
+ },
+ "copies_one": {
+  "body": {
+   "headline": "Back to one copy, laid out as prepared.",
+   "ok": true,
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/data/adapt/7b9e4f39ccc1/Dragon Egg-u1.3mf",
+   "placed": 1,
+   "requested": 1,
+   "reset": true
+  },
+  "status": 200
+ },
+ "copies_too_many": {
+  "body": {
+   "fix": "Ask for 81 or fewer, or use fill the plate.",
+   "gap_mm": 8.0,
+   "max_fit": 81,
+   "reason": "Only 81 of the 400 copies fit on U1's 270 x 270 mm bed: one copy is 20 x 20 mm, with 8 mm between them.",
+   "set_size_mm": [
+    20.0,
+    20.0
+   ]
+  },
+  "status": 422
+ },
+ "copies_two": {
+  "body": {
+   "bed_mm": [
+    270.0,
+    270.0
+   ],
+   "edge_margin_mm": 3.0,
+   "filled": false,
+   "gap_mm": 8.0,
+   "headline": "2 copies on U1's 270 x 270 mm bed. Each is 20 x 20 mm with 8 mm between them.",
+   "kept_clear": [],
+   "max_fit": 81,
+   "objects_per_copy": 1,
+   "ok": true,
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/data/adapt/7b9e4f39ccc1/Dragon Egg-u1-copies-b7bb08.3mf",
+   "placed": 2,
+   "requested": 2,
+   "set_size_mm": [
+    20.0,
+    20.0
+   ]
+  },
+  "status": 200
+ },
+ "driver_sent": {
+  "max": [],
+  "u1": []
+ },
+ "inspect_bad_path": {
+  "body": {
+   "fix": "Use one of: .3mf, .stl, .gcode, .gco, .gc.",
+   "reason": "nowhere.3mf is not a file the hub can read here."
+  },
+  "status": 422
+ },
+ "inspect_four": {
+  "body": {
+   "kind": "3mf",
+   "model": {
+    "objects": 1,
+    "tallest_mm": 30.0,
+    "widest_mm": 20.0
+   },
+   "name": "Dragon Egg.3mf",
+   "origin": {
+    "bed_polygon": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      256.0,
+      0.0
+     ],
+     [
+      256.0,
+      256.0
+     ],
+     [
+      0.0,
+      256.0
+     ]
+    ],
+    "bed_size_mm": [
+     256.0,
+     256.0
+    ],
+    "designer": "Test Designer",
+    "filament_colours": [
+     "#FF0000",
+     "#00FF00",
+     "#0000FF",
+     "#FFFF00"
+    ],
+    "filament_count": 4,
+    "filament_types": [
+     "PLA",
+     "PLA",
+     "PLA",
+     "PLA"
+    ],
+    "gcode_flavor": "marlin",
+    "kind": "3mf",
+    "licence": "CC-BY",
+    "machine_profile": "Bambu Lab A1 0.4 nozzle",
+    "nozzle_mm": 0.4,
+    "printable_height_mm": 256.0,
+    "printer_model": "Bambu Lab A1",
+    "quality_id": "0.20mm Standard @BBL A1",
+    "slicer": "BambuStudio",
+    "slicer_version": "02.06.00.51",
+    "title": "Test Cube"
+   },
+   "origin_known": true,
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/Dragon Egg.3mf",
+   "printers": [
+    {
+     "already_native": false,
+     "colour_mapping": {
+      "basis": "matched",
+      "basis_sentence": "I matched each colour to the closest one you have loaded.",
+      "reasons": {
+       "1": "It matches Tool 1, Snapmaker PLA exactly.",
+       "2": "It matches Tool 2, Snapmaker PLA exactly.",
+       "3": "It matches Tool 3, Snapmaker PLA exactly.",
+       "4": "It matches Tool 4, Snapmaker PLA exactly."
+      },
+      "sources": [
+       {
+        "colour": "#FF0000",
+        "slot": 1,
+        "type": "PLA"
+       },
+       {
+        "colour": "#00FF00",
+        "slot": 2,
+        "type": "PLA"
+       },
+       {
+        "colour": "#0000FF",
+        "slot": 3,
+        "type": "PLA"
+       },
+       {
+        "colour": "#FFFF00",
+        "slot": 4,
+        "type": "PLA"
+       }
+      ],
+      "suggested": {
+       "1": 0,
+       "2": 1,
+       "3": 2,
+       "4": 3
+      },
+      "targets": [
+       {
+        "colour": "#FF0000",
+        "name": "Snapmaker PLA",
+        "slot": 0,
+        "source": "printer",
+        "type": "PLA"
+       },
+       {
+        "colour": "#00FF00",
+        "name": "Snapmaker PLA",
+        "slot": 1,
+        "source": "printer",
+        "type": "PLA"
+       },
+       {
+        "colour": "#0000FF",
+        "name": "Snapmaker PLA",
+        "slot": 2,
+        "source": "printer",
+        "type": "PLA"
+       },
+       {
+        "colour": "#FFFF00",
+        "name": "Snapmaker PLA",
+        "slot": 3,
+        "source": "printer",
+        "type": "PLA"
+       }
+      ],
+      "warnings": []
+     },
+     "id": "u1",
+     "measurement": {},
+     "name": "U1",
+     "offer": "Adapt it for your U1: made for a Bambu Lab A1, so I swap in your U1's own settings.",
+     "options": [],
+     "reason": null,
+     "status": "ready_to_adapt",
+     "would_change": {
+      "colour_warnings": [],
+      "colours": 4,
+      "intent_settings_in_file": 7,
+      "machine_settings_replaced": 28,
+      "nozzle": null,
+      "profile": {
+       "machine": "Snapmaker U1 (0.4 nozzle)",
+       "process": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+      },
+      "quality": "Your printer's own 0.20 Standard profile.",
+      "quality_how": "exact",
+      "unknown_settings_kept": 2
+     }
+    },
+    {
+     "already_native": false,
+     "id": "max",
+     "measurement": {
+      "colours_are_loaded": false,
+      "colours_available": 1,
+      "colours_needed": 4,
+      "painted": false,
+      "printer_holds": "single",
+      "sources": [
+       {
+        "colour": "#FF0000",
+        "slot": 1,
+        "type": "PLA"
+       },
+       {
+        "colour": "#00FF00",
+        "slot": 2,
+        "type": "PLA"
+       },
+       {
+        "colour": "#0000FF",
+        "slot": 3,
+        "type": "PLA"
+       },
+       {
+        "colour": "#FFFF00",
+        "slot": 4,
+        "type": "PLA"
+       }
+      ],
+      "suggested": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 0
+      },
+      "targets": [
+       {
+        "colour": "#FF0000",
+        "name": "PLA",
+        "slot": 0,
+        "type": "PLA"
+       }
+      ]
+     },
+     "name": "SV08 Max",
+     "options": [
+      "one_colour"
+     ],
+     "reason": "This uses 4 colours and your printer has one. I can print it in one colour instead.",
+     "status": "cannot",
+     "would_change": {}
+    }
+   ],
+   "sentence": "This was prepared for a Bambu Lab A1. You have U1 and SV08 Max.",
+   "why_no_origin": null
+  },
+  "status": 200
+ },
+ "inspect_one_colour": {
+  "body": {
+   "kind": "3mf",
+   "model": {
+    "objects": 1,
+    "tallest_mm": 30.0,
+    "widest_mm": 20.0
+   },
+   "name": "single.3mf",
+   "origin": {
+    "bed_polygon": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      256.0,
+      0.0
+     ],
+     [
+      256.0,
+      256.0
+     ],
+     [
+      0.0,
+      256.0
+     ]
+    ],
+    "bed_size_mm": [
+     256.0,
+     256.0
+    ],
+    "designer": "Test Designer",
+    "filament_colours": [
+     "#FF0000"
+    ],
+    "filament_count": 1,
+    "filament_types": [
+     "PLA"
+    ],
+    "gcode_flavor": "marlin",
+    "kind": "3mf",
+    "licence": "CC-BY",
+    "machine_profile": "Bambu Lab A1 0.4 nozzle",
+    "nozzle_mm": 0.4,
+    "printable_height_mm": 256.0,
+    "printer_model": "Bambu Lab A1",
+    "quality_id": "0.20mm Standard @BBL A1",
+    "slicer": "BambuStudio",
+    "slicer_version": "02.06.00.51",
+    "title": "Test Cube"
+   },
+   "origin_known": true,
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/single.3mf",
+   "printers": [
+    {
+     "already_native": false,
+     "colour_mapping": null,
+     "id": "u1",
+     "measurement": {},
+     "name": "U1",
+     "offer": "Adapt it for your U1: made for a Bambu Lab A1, so I swap in your U1's own settings.",
+     "options": [],
+     "reason": null,
+     "status": "ready_to_adapt",
+     "would_change": {
+      "colour_warnings": [],
+      "colours": 1,
+      "intent_settings_in_file": 7,
+      "machine_settings_replaced": 28,
+      "nozzle": null,
+      "profile": {
+       "machine": "Snapmaker U1 (0.4 nozzle)",
+       "process": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+      },
+      "quality": "Your printer's own 0.20 Standard profile.",
+      "quality_how": "exact",
+      "unknown_settings_kept": 2
+     }
+    },
+    {
+     "already_native": false,
+     "colour_mapping": null,
+     "id": "max",
+     "measurement": {},
+     "name": "SV08 Max",
+     "offer": "Adapt it for your SV08 Max: made for a Bambu Lab A1, so I swap in your SV08 Max's own settings.",
+     "options": [],
+     "reason": null,
+     "status": "ready_to_adapt",
+     "would_change": {
+      "colour_warnings": [],
+      "colours": 1,
+      "intent_settings_in_file": 7,
+      "machine_settings_replaced": 28,
+      "nozzle": null,
+      "profile": {
+       "machine": "Sovol SV08 MAX 0.4 nozzle",
+       "process": "0.20 Standard @Sovol SV08 MAX 0.4 nozzle"
+      },
+      "quality": "Your printer's own 0.20 Standard profile.",
+      "quality_how": "exact",
+      "unknown_settings_kept": 2
+     }
+    }
+   ],
+   "sentence": "This was prepared for a Bambu Lab A1. You have U1 and SV08 Max.",
+   "why_no_origin": null
+  },
+  "status": 200
+ },
+ "inspect_stl": {
+  "body": {
+   "kind": "stl",
+   "model": {
+    "objects": 1,
+    "tallest_mm": 30.0,
+    "widest_mm": 20.0
+   },
+   "name": "Benchy.stl",
+   "origin": null,
+   "origin_known": false,
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/Benchy.stl",
+   "printers": [
+    {
+     "already_native": false,
+     "colour_mapping": null,
+     "id": "u1",
+     "measurement": {},
+     "name": "U1",
+     "offer": "Adapt it for your U1: made for an another printer, so I swap in your U1's own settings.",
+     "options": [],
+     "reason": null,
+     "status": "ready_to_adapt",
+     "would_change": {
+      "colour_warnings": [],
+      "colours": 1,
+      "intent_settings_in_file": 0,
+      "machine_settings_replaced": 0,
+      "nozzle": null,
+      "profile": {
+       "machine": "Snapmaker U1 (0.4 nozzle)",
+       "process": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+      },
+      "quality": "This file does not say which quality it was prepared at, so I started from your printer's standard one.",
+      "quality_how": "default",
+      "unknown_settings_kept": 0
+     }
+    },
+    {
+     "already_native": false,
+     "colour_mapping": null,
+     "id": "max",
+     "measurement": {},
+     "name": "SV08 Max",
+     "offer": "Adapt it for your SV08 Max: made for an another printer, so I swap in your SV08 Max's own settings.",
+     "options": [],
+     "reason": null,
+     "status": "ready_to_adapt",
+     "would_change": {
+      "colour_warnings": [],
+      "colours": 1,
+      "intent_settings_in_file": 0,
+      "machine_settings_replaced": 0,
+      "nozzle": null,
+      "profile": {
+       "machine": "Sovol SV08 MAX 0.4 nozzle",
+       "process": "0.20 Standard @Sovol SV08 MAX 0.4 nozzle"
+      },
+      "quality": "This file does not say which quality it was prepared at, so I started from your printer's standard one.",
+      "quality_how": "default",
+      "unknown_settings_kept": 0
+     }
+    }
+   ],
+   "sentence": "STL files are just a shape and carry no printer settings, so I cannot tell what this was prepared for. You have U1 and SV08 Max.",
+   "why_no_origin": "STL files are just a shape and carry no printer settings, so I cannot tell what this was prepared for."
+  },
+  "status": 200
+ },
+ "inspect_tall": {
+  "body": {
+   "kind": "3mf",
+   "model": {
+    "objects": 1,
+    "tallest_mm": 340.0,
+    "widest_mm": 20.0
+   },
+   "name": "Lighthouse.3mf",
+   "origin": {
+    "bed_polygon": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      256.0,
+      0.0
+     ],
+     [
+      256.0,
+      256.0
+     ],
+     [
+      0.0,
+      256.0
+     ]
+    ],
+    "bed_size_mm": [
+     256.0,
+     256.0
+    ],
+    "designer": "Test Designer",
+    "filament_colours": [
+     "#FF0000"
+    ],
+    "filament_count": 1,
+    "filament_types": [
+     "PLA"
+    ],
+    "gcode_flavor": "marlin",
+    "kind": "3mf",
+    "licence": "CC-BY",
+    "machine_profile": "Bambu Lab A1 0.4 nozzle",
+    "nozzle_mm": 0.4,
+    "printable_height_mm": 256.0,
+    "printer_model": "Bambu Lab A1",
+    "quality_id": "0.20mm Standard @BBL A1",
+    "slicer": "BambuStudio",
+    "slicer_version": "02.06.00.51",
+    "title": "Test Cube"
+   },
+   "origin_known": true,
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/Lighthouse.3mf",
+   "printers": [
+    {
+     "already_native": false,
+     "id": "u1",
+     "measurement": {
+      "kind": "height",
+      "model_mm": 340.0,
+      "printer_mm": 335.0
+     },
+     "name": "U1",
+     "options": [],
+     "reason": "This is 340 mm tall and your U1 tops out at 335 mm.",
+     "status": "cannot",
+     "would_change": {}
+    },
+    {
+     "already_native": false,
+     "colour_mapping": null,
+     "id": "max",
+     "measurement": {},
+     "name": "SV08 Max",
+     "offer": "Adapt it for your SV08 Max: made for a Bambu Lab A1, so I swap in your SV08 Max's own settings.",
+     "options": [],
+     "reason": null,
+     "status": "ready_to_adapt",
+     "would_change": {
+      "colour_warnings": [],
+      "colours": 1,
+      "intent_settings_in_file": 7,
+      "machine_settings_replaced": 28,
+      "nozzle": null,
+      "profile": {
+       "machine": "Sovol SV08 MAX 0.4 nozzle",
+       "process": "0.20 Standard @Sovol SV08 MAX 0.4 nozzle"
+      },
+      "quality": "Your printer's own 0.20 Standard profile.",
+      "quality_how": "exact",
+      "unknown_settings_kept": 2
+     }
+    }
+   ],
+   "sentence": "This was prepared for a Bambu Lab A1. You have U1 and SV08 Max.",
+   "why_no_origin": null
+  },
+  "status": 200
+ },
+ "inspect_two_loaded": {
+  "body": {
+   "kind": "3mf",
+   "model": {
+    "objects": 1,
+    "tallest_mm": 30.0,
+    "widest_mm": 20.0
+   },
+   "name": "two.3mf",
+   "origin": {
+    "bed_polygon": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      256.0,
+      0.0
+     ],
+     [
+      256.0,
+      256.0
+     ],
+     [
+      0.0,
+      256.0
+     ]
+    ],
+    "bed_size_mm": [
+     256.0,
+     256.0
+    ],
+    "designer": "Test Designer",
+    "filament_colours": [
+     "#FF0000",
+     "#00FF00",
+     "#0000FF",
+     "#FFFF00"
+    ],
+    "filament_count": 4,
+    "filament_types": [
+     "PLA",
+     "PLA",
+     "PLA",
+     "PLA"
+    ],
+    "gcode_flavor": "marlin",
+    "kind": "3mf",
+    "licence": "CC-BY",
+    "machine_profile": "Bambu Lab A1 0.4 nozzle",
+    "nozzle_mm": 0.4,
+    "printable_height_mm": 256.0,
+    "printer_model": "Bambu Lab A1",
+    "quality_id": "0.20mm Standard @BBL A1",
+    "slicer": "BambuStudio",
+    "slicer_version": "02.06.00.51",
+    "title": "Test Cube"
+   },
+   "origin_known": true,
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/two.3mf",
+   "printers": [
+    {
+     "already_native": false,
+     "id": "u1",
+     "measurement": {
+      "colours_loaded": 2,
+      "colours_needed": 4,
+      "painted": false,
+      "sources": [
+       {
+        "colour": "#FF0000",
+        "slot": 1,
+        "type": "PLA"
+       },
+       {
+        "colour": "#00FF00",
+        "slot": 2,
+        "type": "PLA"
+       },
+       {
+        "colour": "#0000FF",
+        "slot": 3,
+        "type": "PLA"
+       },
+       {
+        "colour": "#FFFF00",
+        "slot": 4,
+        "type": "PLA"
+       }
+      ],
+      "suggested": {
+       "1": 0,
+       "2": 1,
+       "3": 0,
+       "4": 0
+      },
+      "targets": [
+       {
+        "colour": "#FF0000",
+        "name": "Snapmaker PLA",
+        "slot": 0,
+        "type": "PLA"
+       },
+       {
+        "colour": "#00FF00",
+        "name": "Snapmaker PLA",
+        "slot": 1,
+        "type": "PLA"
+       }
+      ]
+     },
+     "name": "U1",
+     "options": [
+      "one_colour",
+      "merge_colours"
+     ],
+     "reason": "This uses 4 colours and only 2 are loaded on your printer right now. Load the rest, or I can print it in one colour.",
+     "status": "cannot",
+     "would_change": {}
+    },
+    {
+     "already_native": false,
+     "id": "max",
+     "measurement": {
+      "colours_are_loaded": false,
+      "colours_available": 1,
+      "colours_needed": 4,
+      "painted": false,
+      "printer_holds": "single",
+      "sources": [
+       {
+        "colour": "#FF0000",
+        "slot": 1,
+        "type": "PLA"
+       },
+       {
+        "colour": "#00FF00",
+        "slot": 2,
+        "type": "PLA"
+       },
+       {
+        "colour": "#0000FF",
+        "slot": 3,
+        "type": "PLA"
+       },
+       {
+        "colour": "#FFFF00",
+        "slot": 4,
+        "type": "PLA"
+       }
+      ],
+      "suggested": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 0
+      },
+      "targets": [
+       {
+        "colour": "#FF0000",
+        "name": "PLA",
+        "slot": 0,
+        "type": "PLA"
+       }
+      ]
+     },
+     "name": "SV08 Max",
+     "options": [
+      "one_colour"
+     ],
+     "reason": "This uses 4 colours and your printer has one. I can print it in one colour instead.",
+     "status": "cannot",
+     "would_change": {}
+    }
+   ],
+   "sentence": "This was prepared for a Bambu Lab A1. You have U1 and SV08 Max.",
+   "why_no_origin": null
+  },
+  "status": 200
+ },
+ "inspect_unknown": {
+  "body": {
+   "kind": "3mf",
+   "model": {
+    "objects": 1,
+    "tallest_mm": 30.0,
+    "widest_mm": 20.0
+   },
+   "name": "unknown.3mf",
+   "origin": {
+    "bed_polygon": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      256.0,
+      0.0
+     ],
+     [
+      256.0,
+      256.0
+     ],
+     [
+      0.0,
+      256.0
+     ]
+    ],
+    "bed_size_mm": [
+     256.0,
+     256.0
+    ],
+    "designer": "Test Designer",
+    "filament_colours": [
+     "#FF0000",
+     "#00FF00",
+     "#0000FF",
+     "#FFFF00"
+    ],
+    "filament_count": 4,
+    "filament_types": [
+     "PLA",
+     "PLA",
+     "PLA",
+     "PLA"
+    ],
+    "gcode_flavor": "marlin",
+    "kind": "3mf",
+    "licence": "CC-BY",
+    "machine_profile": "Bambu Lab A1 0.4 nozzle",
+    "nozzle_mm": 0.4,
+    "printable_height_mm": 256.0,
+    "printer_model": "Bambu Lab A1",
+    "quality_id": "0.20mm Standard @BBL A1",
+    "slicer": "BambuStudio",
+    "slicer_version": "02.06.00.51",
+    "title": "Test Cube"
+   },
+   "origin_known": true,
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/unknown.3mf",
+   "printers": [
+    {
+     "already_native": false,
+     "colour_mapping": {
+      "basis": "file_order",
+      "basis_sentence": "I can't tell what is loaded in Tool 1, Tool 2, Tool 3, Tool 4: the printer doesn't report it. So I kept the order the designer used. Check each one, or tell me.",
+      "reasons": {
+       "1": "Kept the file's order, so Tool 1. I don't know what is in it.",
+       "2": "Kept the file's order, so Tool 2. I don't know what is in it.",
+       "3": "Kept the file's order, so Tool 3. I don't know what is in it.",
+       "4": "Kept the file's order, so Tool 4. I don't know what is in it."
+      },
+      "sources": [
+       {
+        "colour": "#FF0000",
+        "slot": 1,
+        "type": "PLA"
+       },
+       {
+        "colour": "#00FF00",
+        "slot": 2,
+        "type": "PLA"
+       },
+       {
+        "colour": "#0000FF",
+        "slot": 3,
+        "type": "PLA"
+       },
+       {
+        "colour": "#FFFF00",
+        "slot": 4,
+        "type": "PLA"
+       }
+      ],
+      "suggested": {
+       "1": 0,
+       "2": 1,
+       "3": 2,
+       "4": 3
+      },
+      "targets": [
+       {
+        "colour": null,
+        "name": "Snapmaker PLA",
+        "slot": 0,
+        "source": "unknown",
+        "type": "PLA"
+       },
+       {
+        "colour": null,
+        "name": "Snapmaker PLA",
+        "slot": 1,
+        "source": "unknown",
+        "type": "PLA"
+       },
+       {
+        "colour": null,
+        "name": "Snapmaker PLA",
+        "slot": 2,
+        "source": "unknown",
+        "type": "PLA"
+       },
+       {
+        "colour": null,
+        "name": "Snapmaker PLA",
+        "slot": 3,
+        "source": "unknown",
+        "type": "PLA"
+       }
+      ],
+      "warnings": [
+       "Nothing loaded is close to colour 1 (#FF0000); I used the nearest loaded spool (#FFFFFF).",
+       "Nothing loaded is close to colour 2 (#00FF00); I used the nearest loaded spool (#FFFFFF).",
+       "Nothing loaded is close to colour 3 (#0000FF); I used the nearest loaded spool (#FFFFFF).",
+       "Nothing loaded is close to colour 4 (#FFFF00); I used the nearest loaded spool (#FFFFFF)."
+      ]
+     },
+     "id": "u1",
+     "measurement": {},
+     "name": "U1",
+     "offer": "Adapt it for your U1: made for a Bambu Lab A1, so I swap in your U1's own settings.",
+     "options": [],
+     "reason": null,
+     "status": "ready_to_adapt",
+     "would_change": {
+      "colour_warnings": [
+       "Nothing loaded is close to colour 1 (#FF0000); I used the nearest loaded spool (#FFFFFF).",
+       "Nothing loaded is close to colour 2 (#00FF00); I used the nearest loaded spool (#FFFFFF).",
+       "Nothing loaded is close to colour 3 (#0000FF); I used the nearest loaded spool (#FFFFFF).",
+       "Nothing loaded is close to colour 4 (#FFFF00); I used the nearest loaded spool (#FFFFFF)."
+      ],
+      "colours": 4,
+      "intent_settings_in_file": 7,
+      "machine_settings_replaced": 28,
+      "nozzle": null,
+      "profile": {
+       "machine": "Snapmaker U1 (0.4 nozzle)",
+       "process": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+      },
+      "quality": "Your printer's own 0.20 Standard profile.",
+      "quality_how": "exact",
+      "unknown_settings_kept": 2
+     }
+    },
+    {
+     "already_native": false,
+     "id": "max",
+     "measurement": {
+      "colours_are_loaded": false,
+      "colours_available": 1,
+      "colours_needed": 4,
+      "painted": false,
+      "printer_holds": "single",
+      "sources": [
+       {
+        "colour": "#FF0000",
+        "slot": 1,
+        "type": "PLA"
+       },
+       {
+        "colour": "#00FF00",
+        "slot": 2,
+        "type": "PLA"
+       },
+       {
+        "colour": "#0000FF",
+        "slot": 3,
+        "type": "PLA"
+       },
+       {
+        "colour": "#FFFF00",
+        "slot": 4,
+        "type": "PLA"
+       }
+      ],
+      "suggested": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 0
+      },
+      "targets": [
+       {
+        "colour": "#FF0000",
+        "name": "PLA",
+        "slot": 0,
+        "type": "PLA"
+       }
+      ]
+     },
+     "name": "SV08 Max",
+     "options": [
+      "one_colour"
+     ],
+     "reason": "This uses 4 colours and your printer has one. I can print it in one colour instead.",
+     "status": "cannot",
+     "would_change": {}
+    }
+   ],
+   "sentence": "This was prepared for a Bambu Lab A1. You have U1 and SV08 Max.",
+   "why_no_origin": null
+  },
+  "status": 200
+ },
+ "job_gone": {
+  "body": {
+   "fix": "",
+   "reason": "No such adapt job."
+  },
+  "status": 404
+ },
+ "job_one_colour": {
+  "job_id": "ce210eddbe0a",
+  "printer": "max",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "Prepared for your SV08 Max. Not sliced yet.",
+   "stage": "done"
+  },
+  "result": {
+   "adapted_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/data/adapt/ce210eddbe0a/Dragon Egg-sv08max.3mf",
+   "ai": {
+    "asked": null,
+    "used": false
+   },
+   "changes": [
+    {
+     "kind": "gcode",
+     "text": "your SV08 Max's start and end G-code instead of the Bambu Lab A1's",
+     "weight": 100
+    },
+    {
+     "kind": "colours",
+     "text": "4 colours mapped to your loaded spools",
+     "weight": 90
+    },
+    {
+     "kind": "intent",
+     "text": "kept the designer's brim, supports, infill density, infill pattern, wall count",
+     "weight": 60
+    },
+    {
+     "kind": "machine",
+     "text": "9 speed, motion and temperature settings replaced with your SV08 Max's own",
+     "weight": 50
+    },
+    {
+     "kind": "quality",
+     "text": "Your printer's own 0.20 Standard profile.",
+     "weight": 40
+    }
+   ],
+   "diff": {
+    "classes_version": "2026.10.1",
+    "flush_matrix": {
+     "base": "default 280 mm3 between colours",
+     "size": 1,
+     "source_rule": "used as is",
+     "source_values": 16,
+     "source_values_used": 12
+    },
+    "gcode_swaps": [
+     {
+      "from_bytes": 27,
+      "key": "machine_end_gcode",
+      "to_bytes": 9
+     },
+     {
+      "from_bytes": 29,
+      "key": "machine_start_gcode",
+      "to_bytes": 11
+     }
+    ],
+    "identity_swaps": [
+     {
+      "from_value": "['Bambu PLA 0', 'Bambu PLA 1', 'Bambu PLA 2', 'Bambu PLA 3']",
+      "key": "filament_settings_id",
+      "to_value": "['Sovol PLA']"
+     },
+     {
+      "from_value": "0.20mm Standard @BBL A1",
+      "key": "print_settings_id",
+      "to_value": "0.20 Standard @Sovol SV08 MAX 0.4 nozzle"
+     },
+     {
+      "from_value": "Bambu Lab A1",
+      "key": "printer_model",
+      "to_value": "Sovol SV08 MAX"
+     },
+     {
+      "from_value": "Bambu Lab A1 0.4 nozzle",
+      "key": "printer_settings_id",
+      "to_value": "Sovol SV08 MAX 0.4 nozzle"
+     }
+    ],
+    "intent_carried": {
+     "brim_type": "outer_only",
+     "enable_support": "1",
+     "sparse_infill_density": "25%",
+     "sparse_infill_pattern": "gyroid",
+     "wall_loops": "4"
+    },
+    "keys_dropped": [
+     {
+      "key": "change_filament_gcode",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "enable_prime_tower",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "hot_plate_temp",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "layer_change_gcode",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "machine_max_acceleration_x",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "machine_max_speed_x",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "retraction_length",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "travel_speed",
+      "reason": "not in your printer's profile"
+     }
+    ],
+    "machine_values_replaced": [
+     {
+      "from_value": "10000",
+      "group": "motion",
+      "key": "default_acceleration",
+      "to_value": "5000"
+     },
+     {
+      "from_value": "['#FF0000', '#00FF00', '#0000FF', '#FFFF00']",
+      "group": "materials",
+      "key": "filament_colour",
+      "to_value": "['#FF0000']"
+     },
+     {
+      "from_value": "['PLA', 'PLA', 'PLA', 'PLA']",
+      "group": "materials",
+      "key": "filament_type",
+      "to_value": "['PLA']"
+     },
+     {
+      "from_value": "['0', '101', '102', '103', '110', '0', '112', '113', '120', ... (104 characters)",
+      "group": "materials",
+      "key": "flush_volumes_matrix",
+      "to_value": "['132']"
+     },
+     {
+      "from_value": "marlin",
+      "group": "flavour",
+      "key": "gcode_flavor",
+      "to_value": "klipper"
+     },
+     {
+      "from_value": "['220']",
+      "group": "nozzle",
+      "key": "nozzle_temperature",
+      "to_value": "['210']"
+     },
+     {
+      "from_value": "300",
+      "group": "motion",
+      "key": "outer_wall_speed",
+      "to_value": "120"
+     },
+     {
+      "from_value": "['0x0', '256x0', '256x256', '0x256']",
+      "group": "bed",
+      "key": "printable_area",
+      "to_value": "['0x0', '500x0', '500x500', '0x500']"
+     },
+     {
+      "from_value": "256",
+      "group": "bed",
+      "key": "printable_height",
+      "to_value": "500"
+     }
+    ],
+    "reference_profile": {
+     "machine": "Sovol SV08 MAX 0.4 nozzle",
+     "process": "0.20 Standard @Sovol SV08 MAX 0.4 nozzle"
+    },
+    "rules_matched": [
+     {
+      "matched_on": {
+       "source": "0.20mm Standard @BBL A1",
+       "target": "0.20 Standard @Sovol SV08 MAX 0.4 nozzle"
+      },
+      "overrides_applied": {
+       "how": "exact",
+       "note": "Your printer's own 0.20 Standard profile."
+      },
+      "priority": 0,
+      "rule_name": "quality_tier"
+     },
+     {
+      "matched_on": {
+       "basis": "the file lists which settings its author changed"
+      },
+      "overrides_applied": {
+       "brim_type": "outer_only",
+       "enable_support": "1",
+       "sparse_infill_density": "25%",
+       "sparse_infill_pattern": "gyroid",
+       "wall_loops": "4"
+      },
+      "priority": 5,
+      "rule_name": "author_departures"
+     }
+    ],
+    "slice_artifacts_stripped": [
+     "Metadata/plate_1.gcode",
+     "Metadata/plate_1.gcode.md5"
+    ],
+    "slot_remaps": [
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FF0000",
+      "source_slot": 1,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "one_colour",
+      "note": "printed in the chosen single colour",
+      "source_colour": "#00FF00",
+      "source_slot": 2,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "one_colour",
+      "note": "printed in the chosen single colour",
+      "source_colour": "#0000FF",
+      "source_slot": 3,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "one_colour",
+      "note": "printed in the chosen single colour",
+      "source_colour": "#FFFF00",
+      "source_slot": 4,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     }
+    ],
+    "unknown_preserved": [
+     "designer_note_x",
+     "future_orca_option"
+    ],
+    "values_clamped": []
+   },
+   "gcode_path": null,
+   "headline": "Prepared for your SV08 Max. Not sliced yet.",
+   "layout": {
+    "action": "kept",
+    "objects": 1,
+    "reason": "kept_placed",
+    "why": "I kept your layout: 1 object is already on the bed without overlapping."
+   },
+   "learned": {
+    "applied": {},
+    "dropped": [],
+    "evidence": null,
+    "summary": "",
+    "why_none": "this file has no public model identity, so print memory cannot be matched to it"
+   },
+   "materials": {
+    "assignments": [
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FF0000",
+      "source_slot": 1,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "one_colour",
+      "note": "printed in the chosen single colour",
+      "source_colour": "#00FF00",
+      "source_slot": 2,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "one_colour",
+      "note": "printed in the chosen single colour",
+      "source_colour": "#0000FF",
+      "source_slot": 3,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "one_colour",
+      "note": "printed in the chosen single colour",
+      "source_colour": "#FFFF00",
+      "source_slot": 4,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     }
+    ],
+    "capacity": {
+     "kind": "single",
+     "slots": 1,
+     "state_limited": false,
+     "why": ""
+    },
+    "identity_order": false,
+    "one_colour": true,
+    "refusal": null,
+    "warnings": [
+     "Printing all 4 colours in one: PLA."
+    ]
+   },
+   "measurement": {},
+   "numbers": null,
+   "ok": true,
+   "options": [],
+   "origin": {
+    "bed_polygon": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      256.0,
+      0.0
+     ],
+     [
+      256.0,
+      256.0
+     ],
+     [
+      0.0,
+      256.0
+     ]
+    ],
+    "bed_size_mm": [
+     256.0,
+     256.0
+    ],
+    "designer": "Test Designer",
+    "filament_colours": [
+     "#FF0000",
+     "#00FF00",
+     "#0000FF",
+     "#FFFF00"
+    ],
+    "filament_count": 4,
+    "filament_types": [
+     "PLA",
+     "PLA",
+     "PLA",
+     "PLA"
+    ],
+    "gcode_flavor": "marlin",
+    "kind": "3mf",
+    "licence": "CC-BY",
+    "machine_profile": "Bambu Lab A1 0.4 nozzle",
+    "nozzle_mm": 0.4,
+    "printable_height_mm": 256.0,
+    "printer_model": "Bambu Lab A1",
+    "quality_id": "0.20mm Standard @BBL A1",
+    "slicer": "BambuStudio",
+    "slicer_version": "02.06.00.51",
+    "title": "Test Cube"
+   },
+   "printer_id": "max",
+   "printer_name": "SV08 Max",
+   "reason": null,
+   "slice_job_id": null,
+   "slice_plan": null,
+   "slice_setup": {
+    "arrange": false,
+    "filament": [
+     "Sovol PLA"
+    ],
+    "machine": "Sovol SV08 MAX 0.4 nozzle",
+    "overrides": [
+     {
+      "key": "brim_type",
+      "value": "outer_only"
+     },
+     {
+      "key": "enable_support",
+      "value": "1"
+     },
+     {
+      "key": "sparse_infill_density",
+      "value": "25%"
+     },
+     {
+      "key": "sparse_infill_pattern",
+      "value": "gyroid"
+     },
+     {
+      "key": "wall_loops",
+      "value": "4"
+     }
+    ],
+    "process": "0.20 Standard @Sovol SV08 MAX 0.4 nozzle",
+    "vendor": "Sovol"
+   },
+   "source_name": "Dragon Egg.3mf",
+   "status": "prepared",
+   "steps": [
+    {
+     "detail": "Dragon Egg.3mf",
+     "step": "start"
+    },
+    {
+     "detail": "This was prepared for a Bambu Lab A1.",
+     "step": "read_origin"
+    },
+    {
+     "detail": "fits",
+     "step": "fit"
+    },
+    {
+     "detail": "4 colour(s) mapped",
+     "step": "materials"
+    },
+    {
+     "detail": "5 setting(s) carried (the file lists which settings its author changed)",
+     "step": "intent"
+    },
+    {
+     "detail": "this file has no public model identity, so print memory cannot be matched to it",
+     "step": "memory"
+    },
+    {
+     "detail": "not used",
+     "step": "ai"
+    },
+    {
+     "detail": "Dragon Egg-sv08max.3mf",
+     "step": "project"
+    },
+    {
+     "detail": "kept: I kept your layout: 1 object is already on the bed without overlapping.",
+     "step": "layout"
+    },
+    {
+     "detail": "not sliced",
+     "step": "prepared"
+    }
+   ],
+   "unknown_settings": {
+    "designer_note_x": [
+     "a",
+     "b"
+    ],
+    "future_orca_option": "keep-me-verbatim"
+   },
+   "warnings": [
+    "Printing all 4 colours in one: PLA."
+   ]
+  },
+  "state": "done",
+  "steps": [
+   {
+    "detail": "Dragon Egg.3mf",
+    "step": "start"
+   },
+   {
+    "detail": "This was prepared for a Bambu Lab A1.",
+    "step": "read_origin"
+   },
+   {
+    "detail": "fits",
+    "step": "fit"
+   },
+   {
+    "detail": "4 colour(s) mapped",
+    "step": "materials"
+   },
+   {
+    "detail": "5 setting(s) carried (the file lists which settings its author changed)",
+    "step": "intent"
+   },
+   {
+    "detail": "this file has no public model identity, so print memory cannot be matched to it",
+    "step": "memory"
+   },
+   {
+    "detail": "not used",
+    "step": "ai"
+   },
+   {
+    "detail": "Dragon Egg-sv08max.3mf",
+    "step": "project"
+   },
+   {
+    "detail": "kept: I kept your layout: 1 object is already on the bed without overlapping.",
+    "step": "layout"
+   },
+   {
+    "detail": "not sliced",
+    "step": "prepared"
+   }
+  ]
+ },
+ "job_prepared": {
+  "job_id": "7b9e4f39ccc1",
+  "printer": "u1",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "Prepared for your U1. Not sliced yet.",
+   "stage": "done"
+  },
+  "result": {
+   "adapted_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/data/adapt/7b9e4f39ccc1/Dragon Egg-u1.3mf",
+   "ai": {
+    "asked": null,
+    "used": false
+   },
+   "changes": [
+    {
+     "kind": "gcode",
+     "text": "your U1's start and end G-code instead of the Bambu Lab A1's",
+     "weight": 100
+    },
+    {
+     "kind": "colours",
+     "text": "4 colours mapped to your loaded spools",
+     "weight": 90
+    },
+    {
+     "kind": "intent",
+     "text": "kept the designer's brim, supports, infill density, infill pattern, wall count",
+     "weight": 60
+    },
+    {
+     "kind": "machine",
+     "text": "10 speed, motion and temperature settings replaced with your U1's own",
+     "weight": 50
+    },
+    {
+     "kind": "quality",
+     "text": "Your printer's own 0.20 Standard profile.",
+     "weight": 40
+    }
+   ],
+   "diff": {
+    "classes_version": "2026.10.1",
+    "flush_matrix": {
+     "base": "target profile",
+     "size": 16,
+     "source_rule": "used as is",
+     "source_values": 16,
+     "source_values_used": 0
+    },
+    "gcode_swaps": [
+     {
+      "from_bytes": 27,
+      "key": "machine_end_gcode",
+      "to_bytes": 22
+     },
+     {
+      "from_bytes": 29,
+      "key": "machine_start_gcode",
+      "to_bytes": 96
+     }
+    ],
+    "identity_swaps": [
+     {
+      "from_value": "['Bambu PLA 0', 'Bambu PLA 1', 'Bambu PLA 2', 'Bambu PLA 3']",
+      "key": "filament_settings_id",
+      "to_value": "['Snapmaker PLA @U1', 'Snapmaker PLA @U1', 'Snapmaker PLA @U... (84 characters)"
+     },
+     {
+      "from_value": "0.20mm Standard @BBL A1",
+      "key": "print_settings_id",
+      "to_value": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+     },
+     {
+      "from_value": "Bambu Lab A1",
+      "key": "printer_model",
+      "to_value": "Snapmaker U1"
+     },
+     {
+      "from_value": "Bambu Lab A1 0.4 nozzle",
+      "key": "printer_settings_id",
+      "to_value": "Snapmaker U1 (0.4 nozzle)"
+     }
+    ],
+    "intent_carried": {
+     "brim_type": "outer_only",
+     "enable_support": "1",
+     "sparse_infill_density": "25%",
+     "sparse_infill_pattern": "gyroid",
+     "wall_loops": "4"
+    },
+    "keys_dropped": [
+     {
+      "key": "change_filament_gcode",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "enable_prime_tower",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "hot_plate_temp",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "layer_change_gcode",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "machine_max_speed_x",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "travel_speed",
+      "reason": "not in your printer's profile"
+     }
+    ],
+    "machine_values_replaced": [
+     {
+      "from_value": "10000",
+      "group": "motion",
+      "key": "default_acceleration",
+      "to_value": "5000"
+     },
+     {
+      "from_value": "['0', '101', '102', '103', '110', '0', '112', '113', '120', ... (104 characters)",
+      "group": "materials",
+      "key": "flush_volumes_matrix",
+      "to_value": "['0', '300', '300', '300', '300', '0', '300', '300', '300', ... (104 characters)"
+     },
+     {
+      "from_value": "marlin",
+      "group": "flavour",
+      "key": "gcode_flavor",
+      "to_value": "klipper"
+     },
+     {
+      "from_value": "['20000', '20000']",
+      "group": "machine limits and G-code",
+      "key": "machine_max_acceleration_x",
+      "to_value": "['10000', '10000', '10000', '10000']"
+     },
+     {
+      "from_value": "['0.4']",
+      "group": "nozzle",
+      "key": "nozzle_diameter",
+      "to_value": "['0.4', '0.4', '0.4', '0.4']"
+     },
+     {
+      "from_value": "['220']",
+      "group": "nozzle",
+      "key": "nozzle_temperature",
+      "to_value": "['215', '215', '215', '215']"
+     },
+     {
+      "from_value": "300",
+      "group": "motion",
+      "key": "outer_wall_speed",
+      "to_value": "200"
+     },
+     {
+      "from_value": "['0x0', '256x0', '256x256', '0x256']",
+      "group": "bed",
+      "key": "printable_area",
+      "to_value": "['0x0', '270x0', '270x270', '0x270']"
+     },
+     {
+      "from_value": "256",
+      "group": "bed",
+      "key": "printable_height",
+      "to_value": "335"
+     },
+     {
+      "from_value": "['0.8']",
+      "group": "retraction",
+      "key": "retraction_length",
+      "to_value": "['0.8', '0.8', '0.8', '0.8']"
+     }
+    ],
+    "reference_profile": {
+     "machine": "Snapmaker U1 (0.4 nozzle)",
+     "process": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+    },
+    "rules_matched": [
+     {
+      "matched_on": {
+       "source": "0.20mm Standard @BBL A1",
+       "target": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+      },
+      "overrides_applied": {
+       "how": "exact",
+       "note": "Your printer's own 0.20 Standard profile."
+      },
+      "priority": 0,
+      "rule_name": "quality_tier"
+     },
+     {
+      "matched_on": {
+       "basis": "the file lists which settings its author changed"
+      },
+      "overrides_applied": {
+       "brim_type": "outer_only",
+       "enable_support": "1",
+       "sparse_infill_density": "25%",
+       "sparse_infill_pattern": "gyroid",
+       "wall_loops": "4"
+      },
+      "priority": 5,
+      "rule_name": "author_departures"
+     }
+    ],
+    "slice_artifacts_stripped": [
+     "Metadata/plate_1.gcode",
+     "Metadata/plate_1.gcode.md5"
+    ],
+    "slot_remaps": [
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FF0000",
+      "source_slot": 1,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#00FF00",
+      "source_slot": 2,
+      "source_type": "PLA",
+      "target_colour": "#00FF00",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 1,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#0000FF",
+      "source_slot": 3,
+      "source_type": "PLA",
+      "target_colour": "#0000FF",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 2,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FFFF00",
+      "source_slot": 4,
+      "source_type": "PLA",
+      "target_colour": "#FFFF00",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 3,
+      "target_type": "PLA"
+     }
+    ],
+    "unknown_preserved": [
+     "designer_note_x",
+     "future_orca_option"
+    ],
+    "values_clamped": []
+   },
+   "gcode_path": null,
+   "headline": "Prepared for your U1. Not sliced yet.",
+   "layout": {
+    "action": "kept",
+    "objects": 1,
+    "reason": "kept_placed",
+    "why": "I kept your layout: 1 object is already on the bed without overlapping."
+   },
+   "learned": {
+    "applied": {},
+    "dropped": [],
+    "evidence": null,
+    "summary": "",
+    "why_none": "this file has no public model identity, so print memory cannot be matched to it"
+   },
+   "materials": {
+    "assignments": [
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FF0000",
+      "source_slot": 1,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#00FF00",
+      "source_slot": 2,
+      "source_type": "PLA",
+      "target_colour": "#00FF00",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 1,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#0000FF",
+      "source_slot": 3,
+      "source_type": "PLA",
+      "target_colour": "#0000FF",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 2,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FFFF00",
+      "source_slot": 4,
+      "source_type": "PLA",
+      "target_colour": "#FFFF00",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 3,
+      "target_type": "PLA"
+     }
+    ],
+    "capacity": {
+     "kind": "tools",
+     "slots": 4,
+     "state_limited": false,
+     "why": ""
+    },
+    "identity_order": true,
+    "one_colour": false,
+    "refusal": null,
+    "warnings": []
+   },
+   "measurement": {},
+   "numbers": null,
+   "ok": true,
+   "options": [],
+   "origin": {
+    "bed_polygon": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      256.0,
+      0.0
+     ],
+     [
+      256.0,
+      256.0
+     ],
+     [
+      0.0,
+      256.0
+     ]
+    ],
+    "bed_size_mm": [
+     256.0,
+     256.0
+    ],
+    "designer": "Test Designer",
+    "filament_colours": [
+     "#FF0000",
+     "#00FF00",
+     "#0000FF",
+     "#FFFF00"
+    ],
+    "filament_count": 4,
+    "filament_types": [
+     "PLA",
+     "PLA",
+     "PLA",
+     "PLA"
+    ],
+    "gcode_flavor": "marlin",
+    "kind": "3mf",
+    "licence": "CC-BY",
+    "machine_profile": "Bambu Lab A1 0.4 nozzle",
+    "nozzle_mm": 0.4,
+    "printable_height_mm": 256.0,
+    "printer_model": "Bambu Lab A1",
+    "quality_id": "0.20mm Standard @BBL A1",
+    "slicer": "BambuStudio",
+    "slicer_version": "02.06.00.51",
+    "title": "Test Cube"
+   },
+   "printer_id": "u1",
+   "printer_name": "U1",
+   "reason": null,
+   "slice_job_id": null,
+   "slice_plan": null,
+   "slice_setup": {
+    "arrange": false,
+    "filament": [
+     "Snapmaker PLA @U1",
+     "Snapmaker PLA @U1",
+     "Snapmaker PLA @U1",
+     "Snapmaker PLA @U1"
+    ],
+    "machine": "Snapmaker U1 (0.4 nozzle)",
+    "overrides": [
+     {
+      "key": "brim_type",
+      "value": "outer_only"
+     },
+     {
+      "key": "enable_support",
+      "value": "1"
+     },
+     {
+      "key": "sparse_infill_density",
+      "value": "25%"
+     },
+     {
+      "key": "sparse_infill_pattern",
+      "value": "gyroid"
+     },
+     {
+      "key": "wall_loops",
+      "value": "4"
+     }
+    ],
+    "process": "0.20 Standard @Snapmaker U1 (0.4 nozzle)",
+    "vendor": "Snapmaker"
+   },
+   "source_name": "Dragon Egg.3mf",
+   "status": "prepared",
+   "steps": [
+    {
+     "detail": "Dragon Egg.3mf",
+     "step": "start"
+    },
+    {
+     "detail": "This was prepared for a Bambu Lab A1.",
+     "step": "read_origin"
+    },
+    {
+     "detail": "fits",
+     "step": "fit"
+    },
+    {
+     "detail": "4 colour(s) mapped",
+     "step": "materials"
+    },
+    {
+     "detail": "5 setting(s) carried (the file lists which settings its author changed)",
+     "step": "intent"
+    },
+    {
+     "detail": "this file has no public model identity, so print memory cannot be matched to it",
+     "step": "memory"
+    },
+    {
+     "detail": "not used",
+     "step": "ai"
+    },
+    {
+     "detail": "Dragon Egg-u1.3mf",
+     "step": "project"
+    },
+    {
+     "detail": "kept: I kept your layout: 1 object is already on the bed without overlapping.",
+     "step": "layout"
+    },
+    {
+     "detail": "not sliced",
+     "step": "prepared"
+    }
+   ],
+   "unknown_settings": {
+    "designer_note_x": [
+     "a",
+     "b"
+    ],
+    "future_orca_option": "keep-me-verbatim"
+   },
+   "warnings": []
+  },
+  "state": "done",
+  "steps": [
+   {
+    "detail": "Dragon Egg.3mf",
+    "step": "start"
+   },
+   {
+    "detail": "This was prepared for a Bambu Lab A1.",
+    "step": "read_origin"
+   },
+   {
+    "detail": "fits",
+    "step": "fit"
+   },
+   {
+    "detail": "4 colour(s) mapped",
+    "step": "materials"
+   },
+   {
+    "detail": "5 setting(s) carried (the file lists which settings its author changed)",
+    "step": "intent"
+   },
+   {
+    "detail": "this file has no public model identity, so print memory cannot be matched to it",
+    "step": "memory"
+   },
+   {
+    "detail": "not used",
+    "step": "ai"
+   },
+   {
+    "detail": "Dragon Egg-u1.3mf",
+    "step": "project"
+   },
+   {
+    "detail": "kept: I kept your layout: 1 object is already on the bed without overlapping.",
+    "step": "layout"
+   },
+   {
+    "detail": "not sliced",
+    "step": "prepared"
+   }
+  ]
+ },
+ "job_refused": {
+  "job_id": "118337e5ef0b",
+  "printer": "u1",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "This is 340 mm tall and your U1 tops out at 335 mm.",
+   "stage": "failed"
+  },
+  "result": {
+   "adapted_path": null,
+   "ai": {
+    "used": false
+   },
+   "changes": [],
+   "diff": null,
+   "gcode_path": null,
+   "headline": "This is 340 mm tall and your U1 tops out at 335 mm.",
+   "layout": null,
+   "learned": null,
+   "materials": null,
+   "measurement": {
+    "kind": "height",
+    "model_mm": 340.0,
+    "printer_mm": 335.0
+   },
+   "numbers": null,
+   "ok": false,
+   "options": [],
+   "origin": null,
+   "printer_id": "u1",
+   "printer_name": "U1",
+   "reason": "This is 340 mm tall and your U1 tops out at 335 mm.",
+   "slice_job_id": null,
+   "slice_plan": null,
+   "source_name": "Lighthouse.3mf",
+   "status": "cannot",
+   "steps": [
+    {
+     "detail": "Lighthouse.3mf",
+     "step": "start"
+    },
+    {
+     "detail": "This was prepared for a Bambu Lab A1.",
+     "step": "read_origin"
+    },
+    {
+     "detail": "This is 340 mm tall and your U1 tops out at 335 mm.",
+     "step": "fit"
+    }
+   ],
+   "unknown_settings": {},
+   "warnings": []
+  },
+  "state": "failed",
+  "steps": [
+   {
+    "detail": "Lighthouse.3mf",
+    "step": "start"
+   },
+   {
+    "detail": "This was prepared for a Bambu Lab A1.",
+    "step": "read_origin"
+   },
+   {
+    "detail": "This is 340 mm tall and your U1 tops out at 335 mm.",
+    "step": "fit"
+   }
+  ]
+ },
+ "job_sliced": {
+  "job_id": "030ecf47fa58",
+  "printer": "u1",
+  "progress": {
+   "elapsed_s": 0.7,
+   "message": "Ready for your U1: 1 h 2 min, 1 on the plate, 3 g. I changed 5 things. The big ones: your U1's start and end G-code instead of the Bambu Lab A1's; 4 colours mapped to your loaded spools; kept the designer's brim, supports, infill density, infill pattern, wall count.",
+   "stage": "done"
+  },
+  "result": {
+   "adapted_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/data/adapt/7b9e4f39ccc1/Dragon Egg-u1.3mf",
+   "ai": {
+    "asked": null,
+    "used": false
+   },
+   "changes": [
+    {
+     "kind": "gcode",
+     "text": "your U1's start and end G-code instead of the Bambu Lab A1's",
+     "weight": 100
+    },
+    {
+     "kind": "colours",
+     "text": "4 colours mapped to your loaded spools",
+     "weight": 90
+    },
+    {
+     "kind": "intent",
+     "text": "kept the designer's brim, supports, infill density, infill pattern, wall count",
+     "weight": 60
+    },
+    {
+     "kind": "machine",
+     "text": "10 speed, motion and temperature settings replaced with your U1's own",
+     "weight": 50
+    },
+    {
+     "kind": "quality",
+     "text": "Your printer's own 0.20 Standard profile.",
+     "weight": 40
+    }
+   ],
+   "diff": {
+    "classes_version": "2026.10.1",
+    "flush_matrix": {
+     "base": "target profile",
+     "size": 16,
+     "source_rule": "used as is",
+     "source_values": 16,
+     "source_values_used": 0
+    },
+    "gcode_swaps": [
+     {
+      "from_bytes": 27,
+      "key": "machine_end_gcode",
+      "to_bytes": 22
+     },
+     {
+      "from_bytes": 29,
+      "key": "machine_start_gcode",
+      "to_bytes": 96
+     }
+    ],
+    "identity_swaps": [
+     {
+      "from_value": "['Bambu PLA 0', 'Bambu PLA 1', 'Bambu PLA 2', 'Bambu PLA 3']",
+      "key": "filament_settings_id",
+      "to_value": "['Snapmaker PLA @U1', 'Snapmaker PLA @U1', 'Snapmaker PLA @U... (84 characters)"
+     },
+     {
+      "from_value": "0.20mm Standard @BBL A1",
+      "key": "print_settings_id",
+      "to_value": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+     },
+     {
+      "from_value": "Bambu Lab A1",
+      "key": "printer_model",
+      "to_value": "Snapmaker U1"
+     },
+     {
+      "from_value": "Bambu Lab A1 0.4 nozzle",
+      "key": "printer_settings_id",
+      "to_value": "Snapmaker U1 (0.4 nozzle)"
+     }
+    ],
+    "intent_carried": {
+     "brim_type": "outer_only",
+     "enable_support": "1",
+     "sparse_infill_density": "25%",
+     "sparse_infill_pattern": "gyroid",
+     "wall_loops": "4"
+    },
+    "keys_dropped": [
+     {
+      "key": "change_filament_gcode",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "enable_prime_tower",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "hot_plate_temp",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "layer_change_gcode",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "machine_max_speed_x",
+      "reason": "not in your printer's profile"
+     },
+     {
+      "key": "travel_speed",
+      "reason": "not in your printer's profile"
+     }
+    ],
+    "machine_values_replaced": [
+     {
+      "from_value": "10000",
+      "group": "motion",
+      "key": "default_acceleration",
+      "to_value": "5000"
+     },
+     {
+      "from_value": "['0', '101', '102', '103', '110', '0', '112', '113', '120', ... (104 characters)",
+      "group": "materials",
+      "key": "flush_volumes_matrix",
+      "to_value": "['0', '300', '300', '300', '300', '0', '300', '300', '300', ... (104 characters)"
+     },
+     {
+      "from_value": "marlin",
+      "group": "flavour",
+      "key": "gcode_flavor",
+      "to_value": "klipper"
+     },
+     {
+      "from_value": "['20000', '20000']",
+      "group": "machine limits and G-code",
+      "key": "machine_max_acceleration_x",
+      "to_value": "['10000', '10000', '10000', '10000']"
+     },
+     {
+      "from_value": "['0.4']",
+      "group": "nozzle",
+      "key": "nozzle_diameter",
+      "to_value": "['0.4', '0.4', '0.4', '0.4']"
+     },
+     {
+      "from_value": "['220']",
+      "group": "nozzle",
+      "key": "nozzle_temperature",
+      "to_value": "['215', '215', '215', '215']"
+     },
+     {
+      "from_value": "300",
+      "group": "motion",
+      "key": "outer_wall_speed",
+      "to_value": "200"
+     },
+     {
+      "from_value": "['0x0', '256x0', '256x256', '0x256']",
+      "group": "bed",
+      "key": "printable_area",
+      "to_value": "['0x0', '270x0', '270x270', '0x270']"
+     },
+     {
+      "from_value": "256",
+      "group": "bed",
+      "key": "printable_height",
+      "to_value": "335"
+     },
+     {
+      "from_value": "['0.8']",
+      "group": "retraction",
+      "key": "retraction_length",
+      "to_value": "['0.8', '0.8', '0.8', '0.8']"
+     }
+    ],
+    "reference_profile": {
+     "machine": "Snapmaker U1 (0.4 nozzle)",
+     "process": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+    },
+    "rules_matched": [
+     {
+      "matched_on": {
+       "source": "0.20mm Standard @BBL A1",
+       "target": "0.20 Standard @Snapmaker U1 (0.4 nozzle)"
+      },
+      "overrides_applied": {
+       "how": "exact",
+       "note": "Your printer's own 0.20 Standard profile."
+      },
+      "priority": 0,
+      "rule_name": "quality_tier"
+     },
+     {
+      "matched_on": {
+       "basis": "the file lists which settings its author changed"
+      },
+      "overrides_applied": {
+       "brim_type": "outer_only",
+       "enable_support": "1",
+       "sparse_infill_density": "25%",
+       "sparse_infill_pattern": "gyroid",
+       "wall_loops": "4"
+      },
+      "priority": 5,
+      "rule_name": "author_departures"
+     }
+    ],
+    "slice_artifacts_stripped": [
+     "Metadata/plate_1.gcode",
+     "Metadata/plate_1.gcode.md5"
+    ],
+    "slot_remaps": [
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FF0000",
+      "source_slot": 1,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#00FF00",
+      "source_slot": 2,
+      "source_type": "PLA",
+      "target_colour": "#00FF00",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 1,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#0000FF",
+      "source_slot": 3,
+      "source_type": "PLA",
+      "target_colour": "#0000FF",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 2,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FFFF00",
+      "source_slot": 4,
+      "source_type": "PLA",
+      "target_colour": "#FFFF00",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 3,
+      "target_type": "PLA"
+     }
+    ],
+    "unknown_preserved": [
+     "designer_note_x",
+     "future_orca_option"
+    ],
+    "values_clamped": []
+   },
+   "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/data/slicer/jobs/bb57a19fe83f-candidate/out/plate_1.gcode",
+   "headline": "Ready for your U1: 1 h 2 min, 1 on the plate, 3 g. I changed 5 things. The big ones: your U1's start and end G-code instead of the Bambu Lab A1's; 4 colours mapped to your loaded spools; kept the designer's brim, supports, infill density, infill pattern, wall count.",
+   "layout": {
+    "action": "kept",
+    "objects": 1,
+    "reason": "kept_placed",
+    "why": "I kept your layout: 1 object is already on the bed without overlapping."
+   },
+   "learned": {
+    "applied": {},
+    "dropped": [],
+    "evidence": null,
+    "summary": "",
+    "why_none": "this file has no public model identity, so print memory cannot be matched to it"
+   },
+   "materials": {
+    "assignments": [
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FF0000",
+      "source_slot": 1,
+      "source_type": "PLA",
+      "target_colour": "#FF0000",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 0,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#00FF00",
+      "source_slot": 2,
+      "source_type": "PLA",
+      "target_colour": "#00FF00",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 1,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#0000FF",
+      "source_slot": 3,
+      "source_type": "PLA",
+      "target_colour": "#0000FF",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 2,
+      "target_type": "PLA"
+     },
+     {
+      "match": "exact",
+      "note": "",
+      "source_colour": "#FFFF00",
+      "source_slot": 4,
+      "source_type": "PLA",
+      "target_colour": "#FFFF00",
+      "target_name": "Snapmaker PLA",
+      "target_slot": 3,
+      "target_type": "PLA"
+     }
+    ],
+    "capacity": {
+     "kind": "tools",
+     "slots": 4,
+     "state_limited": false,
+     "why": ""
+    },
+    "identity_order": true,
+    "one_colour": false,
+    "refusal": null,
+    "warnings": []
+   },
+   "measurement": {},
+   "numbers": {
+    "filament_g": 3.0,
+    "height_mm": 26.0,
+    "layers": 130,
+    "objects_on_plate": 1,
+    "plates": 1,
+    "time_s": 3723,
+    "time_text": "1 h 2 min"
+   },
+   "ok": true,
+   "options": [],
+   "origin": {
+    "bed_polygon": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      256.0,
+      0.0
+     ],
+     [
+      256.0,
+      256.0
+     ],
+     [
+      0.0,
+      256.0
+     ]
+    ],
+    "bed_size_mm": [
+     256.0,
+     256.0
+    ],
+    "designer": "Test Designer",
+    "filament_colours": [
+     "#FF0000",
+     "#00FF00",
+     "#0000FF",
+     "#FFFF00"
+    ],
+    "filament_count": 4,
+    "filament_types": [
+     "PLA",
+     "PLA",
+     "PLA",
+     "PLA"
+    ],
+    "gcode_flavor": "marlin",
+    "kind": "3mf",
+    "licence": "CC-BY",
+    "machine_profile": "Bambu Lab A1 0.4 nozzle",
+    "nozzle_mm": 0.4,
+    "printable_height_mm": 256.0,
+    "printer_model": "Bambu Lab A1",
+    "quality_id": "0.20mm Standard @BBL A1",
+    "slicer": "BambuStudio",
+    "slicer_version": "02.06.00.51",
+    "title": "Test Cube"
+   },
+   "printer_id": "u1",
+   "printer_name": "U1",
+   "reason": null,
+   "slice_job_id": "bb57a19fe83f",
+   "slice_plan": {
+    "changes": [
+     {
+      "key": "brim_type",
+      "label": "Brim",
+      "new": "outer_only",
+      "old": "auto_brim",
+      "unexplained": true,
+      "why": null
+     },
+     {
+      "key": "enable_support",
+      "label": "Supports",
+      "new": "1",
+      "old": "0",
+      "unexplained": true,
+      "why": null
+     },
+     {
+      "key": "sparse_infill_density",
+      "label": "Infill density",
+      "new": "25%",
+      "old": "15%",
+      "unexplained": true,
+      "why": null
+     },
+     {
+      "key": "sparse_infill_pattern",
+      "label": "Infill pattern",
+      "new": "gyroid",
+      "old": "grid",
+      "unexplained": true,
+      "why": null
+     },
+     {
+      "key": "wall_loops",
+      "label": "Wall count",
+      "new": "4",
+      "old": "3",
+      "unexplained": true,
+      "why": null
+     }
+    ],
+    "deltas": {
+     "cost": {
+      "after": null,
+      "before": null,
+      "delta": null,
+      "known": false,
+      "percent": null
+     },
+     "grams": {
+      "after": 3.0,
+      "before": 3.0,
+      "delta": 0.0,
+      "percent": 0.0
+     },
+     "layers": {
+      "after": 130,
+      "before": 130,
+      "delta": 0,
+      "percent": 0.0
+     },
+     "time_s": {
+      "after": 3723,
+      "before": 3723,
+      "delta": 0,
+      "percent": 0.0
+     }
+    },
+    "lock_violations": [],
+    "locked": [],
+    "model": null,
+    "not_applied": [],
+    "ok": true,
+    "risks": {
+     "baseline": {
+      "complete": true,
+      "flag_count": 0,
+      "flags": [],
+      "layers": 130,
+      "objects": [
+       "arms.stl"
+      ]
+     },
+     "candidate": {
+      "complete": true,
+      "flag_count": 0,
+      "flags": [],
+      "layers": 130,
+      "objects": [
+       "arms.stl"
+      ]
+     }
+    },
+    "summary": "5 setting(s) changed; time 1 h 2 min to 1 h 2 min; 3.0 g to 3.0 g; 0 risk flag(s)."
+   },
+   "source_name": "Dragon Egg.3mf",
+   "status": "ready",
+   "steps": [],
+   "unknown_settings": {
+    "designer_note_x": [
+     "a",
+     "b"
+    ],
+    "future_orca_option": "keep-me-verbatim"
+   },
+   "warnings": [
+    "Sliced for the Textured PEI Plate (what your files for this printer use). Orca's default would have been the Cool Plate."
+   ]
+  },
+  "state": "done",
+  "steps": [
+   {
+    "detail": "done",
+    "step": "slice"
+   }
+  ]
+ },
+ "library_add": {
+  "body": {
+   "detail": "3MF file, 3 KB. In your PrinterPilot folder; removing it here does not delete the file.",
+   "id": "m-75e682bfe149",
+   "kind": "model",
+   "location": "folder",
+   "name": "Dragon Egg",
+   "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/PrinterPilot/Dragon Egg.3mf",
+   "updated_at": "2025-02-26T10:19:49Z"
+  },
+  "status": 201
+ },
+ "model_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-prepare-fixture-3umyi1b7/Dragon Egg.3mf",
+ "queue_add_prepared": {
+  "body": {
+   "fix": "Prepare it again, then add it to the queue.",
+   "reason": "That prepared file is not available any more."
+  },
+  "status": 404
+ },
+ "queue_add_sliced": {
+  "body": {
+   "adapt_job": "030ecf47fa58",
+   "added_at": "2025-02-26T10:19:49Z",
+   "id": "01M5CD642XWG63Z3VZDJS7ENHQ",
+   "name": "plate 1",
+   "prepared_for": {
+    "brand": "snapmaker",
+    "model": "u1",
+    "name": "U1",
+    "printer_id": "u1"
+   },
+   "problem": null,
+   "size_bytes": 51177,
+   "target_printer": null
+  },
+  "status": 201
+ },
+ "slice_accepted": {
+  "job_id": "030ecf47fa58",
+  "printer": "u1",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "",
+   "stage": "queued"
+  },
+  "state": "queued",
+  "steps": []
+ },
+ "slice_gone": {
+  "body": {
+   "fix": "Prepare it again, then slice it.",
+   "reason": "That prepared file is not available any more."
+  },
+  "status": 404
+ }
+}

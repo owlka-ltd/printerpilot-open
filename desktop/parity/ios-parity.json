@@ -1,0 +1,936 @@
+{
+  "_about": "Every iPhone screen, hub route and printer action, and what the desktop does about it. Checked by src/__tests__/ios-parity.test.ts: a new iPhone screen, route or action fails the desktop tests until it has a row here. Statuses: desktop (files that mirror it), make (the CAD/Orca sibling's lane), phone-only / not-needed / unused (with a reason in words), gap (with the plan slice that closes it).",
+  "screens": {
+    "Alerts/AlertsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Alerts.tsx"
+      ]
+    },
+    "Alerts/NoticeThumbnail.swift": {
+      "status": "desktop",
+      "files": [
+        "src/NoticePicture.tsx"
+      ]
+    },
+    "Alerts/FailureAlertView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/home/FailureAlert.tsx"
+      ]
+    },
+    "Detail/PrinterPage.swift": {
+      "status": "desktop",
+      "files": [
+        "src/home/PrinterPage.tsx",
+        "src/home/ControlSection.tsx",
+        "src/home/FilamentSection.tsx",
+        "src/home/MoreSection.tsx"
+      ]
+    },
+    "Detail/SlotColourSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Filament.tsx"
+      ]
+    },
+    "Detail/SkipObjectSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/home/ControlSection.tsx",
+        "src/LiveControls.tsx"
+      ]
+    },
+    "Printers/ActionCards.swift": {
+      "status": "desktop",
+      "files": [
+        "src/home/CardActions.tsx",
+        "src/home/Press.tsx"
+      ]
+    },
+    "Printers/PrintersHome.swift": {
+      "status": "desktop",
+      "files": [
+        "src/home/PrintersHome.tsx"
+      ]
+    },
+    "Printers/RedesignKit.swift": {
+      "status": "desktop",
+      "files": [
+        "src/home/Pieces.tsx",
+        "src/home/icons.tsx",
+        "src/home/home.css"
+      ]
+    },
+    "Cameras/CamerasView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Cameras.tsx"
+      ]
+    },
+    "Cameras/PlaybackView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Cameras.tsx"
+      ]
+    },
+    "Chat/ChatProposal.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Chat.tsx"
+      ]
+    },
+    "Chat/ChatTab.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Chat.tsx"
+      ]
+    },
+    "Chat/ChatPictures.swift": {
+      "status": "desktop",
+      "files": [
+        "src/ChatDevd.tsx",
+        "src/Chat.tsx"
+      ]
+    },
+    "Console/ConsoleView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Console.tsx"
+      ]
+    },
+    "Detail/ApprovalCardView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/LiveControls.tsx",
+        "src/PrinterPanels.tsx",
+        "src/StartScreen.tsx"
+      ]
+    },
+    "Detail/LivePrintControls.swift": {
+      "status": "desktop",
+      "files": [
+        "src/LiveControls.tsx"
+      ]
+    },
+    "Detail/ObjectSkipView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/LiveControls.tsx"
+      ]
+    },
+    "Detail/PrinterCharts.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrinterDetail.tsx"
+      ]
+    },
+    "Detail/PrinterControlCards.swift": {
+      "status": "desktop",
+      "files": [
+        "src/LiveControls.tsx"
+      ]
+    },
+    "Detail/PrinterDetailView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrinterDetail.tsx",
+        "src/Filament.tsx"
+      ]
+    },
+    "Detail/PrinterPanels.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrinterPanels.tsx"
+      ]
+    },
+    "Detail/PrinterSettingsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrinterManage.tsx"
+      ]
+    },
+    "Detail/PrintToolsCard.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrintTools.tsx"
+      ]
+    },
+    "Detail/PrinterStatusSection.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrinterDetail.tsx",
+        "src/home/ControlSection.tsx"
+      ]
+    },
+    "Detail/RemovePrinterView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrinterManage.tsx"
+      ]
+    },
+    "Detail/ZOffsetCard.swift": {
+      "status": "desktop",
+      "files": [
+        "src/LiveControls.tsx"
+      ]
+    },
+    "Files/FilesView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/StartScreen.tsx",
+        "src/FileDetail.tsx"
+      ]
+    },
+    "Files/ModelThumbnail.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Picture.tsx"
+      ]
+    },
+    "Files/PilotFolderView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Files.tsx"
+      ]
+    },
+    "Files/SaveFileSheet.swift": {
+      "status": "make",
+      "reason": "Saving a changed file is the end of the Prepare and model-change flows, which the CAD/Orca sibling owns."
+    },
+    "Fits/FitsViews.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Fits.tsx"
+      ]
+    },
+    "Fits/PlatePreview.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Fits.tsx",
+        "src/Viewer.tsx"
+      ]
+    },
+    "Fits/SizeTableView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SizeTable.tsx"
+      ]
+    },
+    "Jobs/JobDetailView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Jobs.tsx",
+        "src/PrintDetails.tsx"
+      ]
+    },
+    "Jobs/JobsByPrinter.swift": {
+      "status": "desktop",
+      "files": [
+        "src/JobsBoard.tsx",
+        "src/jobsLogic.ts"
+      ]
+    },
+    "Jobs/JobsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Jobs.tsx",
+        "src/Queue.tsx"
+      ]
+    },
+    "Jobs/PrintTimelapseCards.swift": {
+      "status": "gap",
+      "reason": "The iPhone's past-print page plays the print's timelapse and lists grams per colour, layer height and temperatures (24 Nov 2026); the Mac's print page shows neither yet.",
+      "slice": "not built: timelapse and what-it-was-made-with on the Mac's past-print page"
+    },
+    "Jobs/ReprintSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/AddTo.tsx",
+        "src/StartScreen.tsx"
+      ]
+    },
+    "Make/AISearchSheet.swift": {
+      "status": "make"
+    },
+    "Make/AdaptFlowView.swift": {
+      "status": "make"
+    },
+    "Make/AddToListSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/AddTo.tsx"
+      ]
+    },
+    "Make/ArrivalSheet.swift": {
+      "status": "make"
+    },
+    "Make/AskViews.swift": {
+      "status": "make"
+    },
+    "Make/Cad/CadDesignOptionsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/DesignOptions.tsx",
+        "src/Ask.tsx",
+        "src/Workbench.tsx"
+      ]
+    },
+    "Make/Cad/CadStepEditorView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SketchPad.tsx",
+        "src/Workbench.tsx"
+      ]
+    },
+    "Make/Cad/CadSketchEditorView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SketchPad.tsx",
+        "src/Workbench.tsx"
+      ]
+    },
+    "Make/Cad/CadVariables.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Workbench.tsx"
+      ]
+    },
+    "Make/Cad/CadWorkbenchView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Workbench.tsx"
+      ]
+    },
+    "Make/DesignView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Workbench.tsx",
+        "src/Models.tsx"
+      ]
+    },
+    "Make/ListsSection.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Lists.tsx"
+      ]
+    },
+    "Make/MacFileBrowser.swift": {
+      "status": "desktop",
+      "files": [
+        "src/MacBrowser.tsx"
+      ]
+    },
+    "Make/MakeHome.swift": {
+      "status": "desktop",
+      "files": [
+        "src/MakeFind.tsx",
+        "src/makeFindLogic.ts"
+      ]
+    },
+    "ModelPage/ModelPageSteps.swift": {
+      "status": "desktop",
+      "files": [
+        "src/ModelPage.tsx",
+        "src/modelPageLogic.ts"
+      ]
+    },
+    "ModelPage/ModelPageView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/ModelPage.tsx",
+        "src/modelPageLogic.ts",
+        "src/LayFlat.tsx"
+      ]
+    },
+    "ModelPage/PrintSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrintSheet.tsx"
+      ]
+    },
+    "Make/MakeSources.swift": {
+      "status": "make"
+    },
+    "Make/MakeView.swift": {
+      "status": "make"
+    },
+    "Make/MeshyViews.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Meshy.tsx"
+      ],
+      "gaps": [
+        {
+          "what": "key entry intentionally not mirrored (never ask a customer for an API key)",
+          "slice": "none"
+        }
+      ]
+    },
+    "Make/ModelPreview.swift": {
+      "status": "make"
+    },
+    "Make/ModelWorkView.swift": {
+      "status": "make"
+    },
+    "Make/NewDesignSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Shapes.tsx",
+        "src/Workbench.tsx"
+      ]
+    },
+    "Make/PrepareFileSheet.swift": {
+      "status": "make"
+    },
+    "Make/PrintRenderSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/KeptPrint.tsx"
+      ]
+    },
+    "Make/RenameModelSheet.swift": {
+      "status": "make"
+    },
+    "Make/SearchBothSheet.swift": {
+      "status": "make"
+    },
+    "Make/Shapes/ShapeEditorView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Shapes.tsx",
+        "src/ShapePreview.tsx"
+      ]
+    },
+    "Make/Shapes/ShapePickerView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Shapes.tsx",
+        "src/shapeThumbs.ts"
+      ]
+    },
+    "Make/Shapes/SketchPadView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SketchPad.tsx"
+      ]
+    },
+    "Make/ShapesFirstSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Shapes.tsx"
+      ]
+    },
+    "Make/SiteAddActions.swift": {
+      "status": "make"
+    },
+    "Make/SiteBrowserView.swift": {
+      "status": "make"
+    },
+    "Make/SiteFilterSheet.swift": {
+      "status": "make"
+    },
+    "Make/SiteHomeView.swift": {
+      "status": "make"
+    },
+    "Make/SiteImages.swift": {
+      "status": "make"
+    },
+    "Make/SiteModelView.swift": {
+      "status": "make"
+    },
+    "Make/Slice/SettingsSummary.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SlicerSettings.tsx"
+      ]
+    },
+    "Make/Slice/SliceResultViews.swift": {
+      "status": "make"
+    },
+    "Make/Slice/SliceSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Slice.tsx",
+        "src/SliceAsk.tsx",
+        "src/SlicePlan.tsx"
+      ]
+    },
+    "Make/Slice/SlicerSettingsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SlicerSettings.tsx"
+      ]
+    },
+    "Pairing/AddPrinterFlowView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/AddPrinter.tsx"
+      ]
+    },
+    "Pairing/ConnectView.swift": {
+      "status": "phone-only",
+      "reason": "Sign in with Apple and finding the hub are how the PHONE pairs. The desktop pairs itself on the hub's own computer, or with the phone's twelve-character code, and never signs in."
+    },
+    "Print/ColourMapSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/StartScreen.tsx"
+      ]
+    },
+    "Print/PrintStartSheet.swift": {
+      "status": "gap",
+      "reason": "The iPhone's Print now always opens one start sheet (time, grams, bed temperature, on-the-printer, colours in words, 'not sure what's loaded' for untagged reels) and the printer page lists its ready files. The Mac's StartScreen starts files but has not had this round's wording and facts.",
+      "slice": "Ready to print on the Mac, to follow the iPhone round of 23 Nov 2026"
+    },
+    "Printers/BedMeshView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrinterPanels.tsx",
+        "src/BedMeshMap.tsx"
+      ]
+    },
+    "Printers/NeedsYouView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/NeedsYou.tsx",
+        "src/Printers.tsx"
+      ]
+    },
+    "Printers/PrinterRows.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Hero.tsx",
+        "src/Printers.tsx"
+      ]
+    },
+    "Printers/PrinterSourceView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/PrinterSource.tsx",
+        "src/Ask.tsx",
+        "src-tauri/src/printer_source.rs"
+      ]
+    },
+    "Printers/PrinterThumb.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Picture.tsx",
+        "src/Filament.tsx",
+        "src-tauri/src/materials.rs"
+      ]
+    },
+    "Printers/PrintersView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Printers.tsx"
+      ]
+    },
+    "Queue/AddToQueueSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/QueueAdd.tsx",
+        "src/MacBrowser.tsx"
+      ]
+    },
+    "Queue/ManageQueuesSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Queue.tsx"
+      ]
+    },
+    "Queue/QueuePickerSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/AddTo.tsx"
+      ]
+    },
+    "Queue/QueueSectionViews.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Queue.tsx"
+      ]
+    },
+    "RootView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/App.tsx"
+      ]
+    },
+    "Settings/AIHelpersView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Settings.tsx"
+      ]
+    },
+    "Settings/AccountSection.swift": {
+      "status": "phone-only",
+      "reason": "The account (sign in, sign out, delete it) lives on the phone. The desktop never asks anyone to sign in."
+    },
+    "Settings/AppearancePrefs.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Settings.tsx"
+      ]
+    },
+    "Settings/AssistantMemoryView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Settings.tsx"
+      ]
+    },
+    "Settings/NotificationSettingsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Settings.tsx",
+        "src-tauri/src/ai_check.rs"
+      ]
+    },
+    "Settings/PairCodeCards.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Settings.tsx"
+      ]
+    },
+    "Settings/ConnectionsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SiteConnections.tsx"
+      ],
+      "gaps": [
+        {
+          "what": "The iPhone's Connections checks a Printables sign-in and the desktop does not",
+          "slice": "not built: browsing and adding from Printables needs no sign-in"
+        }
+      ]
+    },
+    "Settings/SettingsHomeView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Settings.tsx"
+      ]
+    },
+    "Settings/SettingsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Settings.tsx",
+        "src-tauri/src/connection.rs"
+      ]
+    },
+    "Shared/FilePicture.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Picture.tsx"
+      ]
+    },
+    "Shared/HubImage.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Picture.tsx"
+      ]
+    },
+    "Shared/PictureViewer.swift": {
+      "status": "desktop",
+      "files": [
+        "src/OpensFullSize.tsx"
+      ]
+    },
+    "Shared/ScreenHeader.swift": {
+      "status": "desktop",
+      "files": [
+        "src/App.tsx"
+      ]
+    },
+    "Viewer/CopiesModel.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Viewer.tsx",
+        "src/copies3d.ts"
+      ]
+    },
+    "Viewer/FileTools.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Viewer.tsx"
+      ],
+      "gaps": [
+        {
+          "what": "starting a design from a model you already have (the mesh step's model field)",
+          "slice": "13g"
+        }
+      ]
+    },
+    "Viewer/FuseView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Models.tsx",
+        "src/Files.tsx"
+      ]
+    },
+    "Viewer/LayerPreviewView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Viewer.tsx",
+        "src/LayerRail.tsx",
+        "src/LayerColours.tsx"
+      ]
+    },
+    "Viewer/ModelViewerView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Viewer.tsx",
+        "src/scene3d.ts"
+      ]
+    },
+    "Printers/BedMeshMapView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/BedMeshMap.tsx",
+        "src/PrinterPanels.tsx"
+      ]
+    },
+    "Make/Slice/SlicePlateSection.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SlicePlate.tsx"
+      ]
+    },
+    "Make/Slice/CalibrationView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Calibration.tsx",
+        "src-tauri/src/calibration.rs"
+      ]
+    },
+    "Make/Slice/MyPresetsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SlicerSettings.tsx",
+        "src-tauri/src/slicer_settings.rs"
+      ]
+    },
+    "Make/Slice/SliceObjectsView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SliceObjects.tsx",
+        "src-tauri/src/slice_objects.rs"
+      ]
+    },
+    "Make/ModelWorkCanvas.swift": {
+      "status": "make",
+      "reason": "The tap-on-the-model canvas of Model work (place, lay flat, measure), which the CAD/Orca sibling owns, as it owns ModelWorkView.swift."
+    },
+    "Make/Slice/SlicePaintView.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SlicePaint.tsx",
+        "src-tauri/src/slice_paint.rs"
+      ]
+    },
+    "Detail/SpoolmanSpools.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Filament.tsx"
+      ]
+    },
+    "Make/Cad/LogoFromPicture.swift": {
+      "status": "desktop",
+      "files": [
+        "src/Make.tsx",
+        "src/Workbench.tsx"
+      ]
+    },
+    "Make/Slice/FilamentProfileFinder.swift": {
+      "status": "desktop",
+      "files": [
+        "src/ProfileFinder.tsx"
+      ]
+    },
+    "Make/Slice/MixColourSheet.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SliceMix.tsx"
+      ]
+    },
+    "Make/Slice/OrcaPreviewViews.swift": {
+      "status": "desktop",
+      "files": [
+        "src/SliceOrca.tsx"
+      ]
+    },
+    "TabToolbar.swift": {
+      "status": "not-needed",
+      "reason": "The phone's fix for iOS 26 aligning each tab's title differently, so the top bar looks the same on every tab. The Mac window has one top bar of its own that never changes alignment, so there is nothing to mirror."
+    }
+  },
+  "routes": {
+    "/v1/printers/{}/bed-mesh": {
+      "status": "desktop",
+      "evidence": "\"bed-mesh\""
+    },
+    "/v1/printers/{}/bed-mesh/profiles": {
+      "status": "desktop",
+      "evidence": "\"bed-mesh/profiles\""
+    },
+    "/v1/printers/{}/commands/catalog": {
+      "status": "desktop",
+      "evidence": "\"commands/catalog\""
+    },
+    "/v1/printers/{}/controls/retry": {
+      "status": "desktop",
+      "evidence": "/controls/retry"
+    },
+    "/v1/printers/{}/console": {
+      "status": "desktop",
+      "evidence": "(\"console\", \"console\")"
+    },
+    "/v1/printers/{}/endstops": {
+      "status": "desktop",
+      "evidence": "(\"endstops\", \"endstops\")"
+    },
+    "/v1/printers/{}/system": {
+      "status": "desktop",
+      "evidence": "(\"system\", \"system\")"
+    },
+    "/v1/printers/{}/temps/history": {
+      "status": "desktop",
+      "evidence": "\"temps/history\""
+    },
+    "/v1/printers/{}/stream": {
+      "status": "not-needed",
+      "reason": "The desktop reads each printer every five seconds instead of holding a live stream open. Same information on screen."
+    },
+    "/v1/printers/{}/config": {
+      "status": "desktop",
+      "evidence": "pub const FILES_PATH: &str = \"config\";"
+    },
+    "/v1/printers/{}/config/file": {
+      "status": "desktop",
+      "evidence": "\"config/file?path={}\""
+    },
+    "/v1/printers/{}/config/macros": {
+      "status": "desktop",
+      "evidence": "\"config/macros?include_secrets=1\""
+    },
+    "/v1/printers/{}/source": {
+      "status": "desktop",
+      "evidence": "pub const SOURCE_PATH: &str = \"source\";"
+    },
+    "/v1/notification-prefs": {
+      "status": "phone-only",
+      "reason": "These are the phone's push switches, and the phone sends its whole copy of them. The desktop keeps its own switches for its own banners and never writes the whole copy. The camera check is the one setting both clients share: each reads it here and changes one printer through the per-printer route, and the hub owns the value."
+    },
+    "/v1/files/content": {
+      "status": "unused",
+      "reason": "The phone's client has it but no phone screen calls it."
+    },
+    "/v1/prints/{}/answer": {
+      "status": "unused",
+      "reason": "The How did it come out? card, which was removed. No phone screen calls it."
+    },
+    "/v1/prints/{}/diagnose": {
+      "status": "unused",
+      "reason": "The How did it come out? card, which was removed. No phone screen calls it."
+    },
+    "/v1/prints/{}/facts": {
+      "status": "gap",
+      "reason": "Only the iPhone's new timelapse card and made-with card ask for this; the Mac's print page does not show either yet.",
+      "slice": "not built: timelapse and what-it-was-made-with on the Mac's past-print page"
+    },
+    "/v1/prints/{}/timelapse": {
+      "status": "gap",
+      "reason": "Only the iPhone's new timelapse card and made-with card ask for this; the Mac's print page does not show either yet.",
+      "slice": "not built: timelapse and what-it-was-made-with on the Mac's past-print page"
+    },
+    "/v1/prints/{}/timelapse/part": {
+      "status": "gap",
+      "reason": "The relay door for the same timelapse video: the iPhone fetches it in pieces when it is away from home. The Mac's print page does not show a timelapse at all yet, by any road.",
+      "slice": "not built: timelapse and what-it-was-made-with on the Mac's past-print page"
+    },
+    "/v1/prints/{}/timelapse/video": {
+      "status": "gap",
+      "reason": "Only the iPhone's new timelapse card and made-with card ask for this; the Mac's print page does not show either yet.",
+      "slice": "not built: timelapse and what-it-was-made-with on the Mac's past-print page"
+    },
+    "/v1/prints/{}/photos": {
+      "status": "unused",
+      "reason": "The How did it come out? card, which was removed. No phone screen calls it."
+    },
+    "/v1/crashes": {
+      "status": "phone-only",
+      "reason": "The phone uploads its own crash and hang reports from iOS. It is not a screen."
+    },
+    "/v1/lan/credential": {
+      "status": "phone-only",
+      "reason": "The phone hands the hub a home-network credential it learnt while pairing, and pairing is the phone's."
+    },
+    "/v1/live-activity-token": {
+      "status": "phone-only",
+      "reason": "Lock-screen Live Activities are an iPhone feature. The desktop's equivalent (slice 11) reads the printers it already has."
+    },
+    "/v1/live-activity-start-token": {
+      "status": "phone-only",
+      "reason": "The push-to-start token for lock-screen Live Activities, an iPhone feature."
+    },
+    "/v1/live-activity-channel": {
+      "status": "phone-only",
+      "reason": "The broadcast channel a lock-screen Live Activity listens on, an iPhone feature."
+    },
+    "/v1/live-activity-channel-card": {
+      "status": "phone-only",
+      "reason": "The iPhone telling the hub its lock-screen card is listening; the desktop has no such card."
+    },
+    "/v1/library/models/{}": {
+      "status": "make"
+    },
+    "/v1/folder/open": {
+      "status": "make"
+    },
+    "/v1/folder/recents": {
+      "status": "make"
+    },
+    "/v1/folder/forget": {
+      "status": "make"
+    },
+    "/v1/folder/save": {
+      "status": "make"
+    },
+    "/v1/folder/save-as": {
+      "status": "make"
+    },
+    "/v1/ask/ai-search/run": {
+      "status": "make"
+    },
+    "/v1/ask/ai-search/stream": {
+      "status": "make"
+    },
+    "/v1/meshy/key": {
+      "status": "not-needed",
+      "reason": "Key entry is intentionally not mirrored; a customer is never asked for an API key."
+    },
+    "/v1/preview/3mf": {
+      "status": "make"
+    },
+    "/v1/sites/recent": {
+      "status": "make"
+    },
+    "/v1/sites/{}{}": {
+      "status": "make"
+    },
+    "/v1/cad/designs/{}/revisions/r{}/export": {
+      "status": "desktop",
+      "evidence": "/revisions/{}/export?format="
+    },
+    "/v1/ask/ai-search/history": {
+      "status": "gap",
+      "reason": "The iPhone reopens and deletes earlier AI searches (Recent searches, #510); the Mac's AI search has no Recent searches list yet.",
+      "slice": "not built: Recent AI searches on the Mac"
+    },
+    "/v1/ask/ai-search/history/{}": {
+      "status": "gap",
+      "reason": "The iPhone reopens and deletes earlier AI searches (Recent searches, #510); the Mac's AI search has no Recent searches list yet.",
+      "slice": "not built: Recent AI searches on the Mac"
+    }
+  },
+  "actions": {}
+}

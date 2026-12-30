@@ -1,0 +1,3574 @@
+{
+ "bracket": {
+  "constraints": [
+   {
+    "id": "k1",
+    "on": "l1",
+    "type": "horizontal"
+   },
+   {
+    "id": "k2",
+    "on": "l2",
+    "type": "vertical"
+   },
+   {
+    "id": "k3",
+    "on": "l3",
+    "type": "horizontal"
+   },
+   {
+    "id": "k4",
+    "on": "l4",
+    "type": "vertical"
+   },
+   {
+    "id": "k5",
+    "on": "l5",
+    "type": "horizontal"
+   },
+   {
+    "id": "k6",
+    "on": "l6",
+    "type": "vertical"
+   },
+   {
+    "a": "p1",
+    "id": "k7",
+    "type": "fixed"
+   },
+   {
+    "id": "d1",
+    "on": "l1",
+    "type": "distance",
+    "value": 40
+   },
+   {
+    "id": "d2",
+    "on": "l2",
+    "type": "distance",
+    "value": 10
+   },
+   {
+    "id": "d3",
+    "on": "l3",
+    "type": "distance",
+    "value": 30
+   },
+   {
+    "id": "d4",
+    "on": "l4",
+    "type": "distance",
+    "value": 20
+   },
+   {
+    "a": "p1",
+    "b": "p7",
+    "id": "d5",
+    "type": "distance_x",
+    "value": 30
+   },
+   {
+    "a": "p1",
+    "b": "p7",
+    "id": "d6",
+    "type": "distance_y",
+    "value": 5
+   },
+   {
+    "id": "d7",
+    "on": "c1",
+    "type": "diameter",
+    "value": 6
+   }
+  ],
+  "entities": [
+   {
+    "a": "p1",
+    "b": "p2",
+    "id": "l1",
+    "type": "line"
+   },
+   {
+    "a": "p2",
+    "b": "p3",
+    "id": "l2",
+    "type": "line"
+   },
+   {
+    "a": "p3",
+    "b": "p4",
+    "id": "l3",
+    "type": "line"
+   },
+   {
+    "a": "p4",
+    "b": "p5",
+    "id": "l4",
+    "type": "line"
+   },
+   {
+    "a": "p5",
+    "b": "p6",
+    "id": "l5",
+    "type": "line"
+   },
+   {
+    "a": "p6",
+    "b": "p1",
+    "id": "l6",
+    "type": "line"
+   },
+   {
+    "centre": "p7",
+    "id": "c1",
+    "r": 3,
+    "type": "circle"
+   }
+  ],
+  "plane": "flat",
+  "points": {
+   "p1": [
+    0,
+    0
+   ],
+   "p2": [
+    40,
+    0
+   ],
+   "p3": [
+    40,
+    10
+   ],
+   "p4": [
+    10,
+    10
+   ],
+   "p5": [
+    10,
+    30
+   ],
+   "p6": [
+    0,
+    30
+   ],
+   "p7": [
+    30,
+    5
+   ]
+  }
+ },
+ "bracket_answer": {
+  "conflicts": [],
+  "dof": 0,
+  "free": [],
+  "points": {
+   "p1": [
+    0.0,
+    0.0
+   ],
+   "p2": [
+    40.0,
+    0.0
+   ],
+   "p3": [
+    40.0,
+    10.0
+   ],
+   "p4": [
+    10.0,
+    10.0
+   ],
+   "p5": [
+    10.0,
+    30.0
+   ],
+   "p6": [
+    0.0,
+    30.0
+   ],
+   "p7": [
+    30.0,
+    5.0
+   ]
+  },
+  "radii": {
+   "c1": 3.0
+  },
+  "state": "exact",
+  "words": "Every point is held in place: this sketch is completely defined."
+ },
+ "fields": {
+  "extrude.sketch": {
+   "default": {
+    "constraints": [
+     {
+      "a": "p1",
+      "id": "k1",
+      "type": "fixed"
+     },
+     {
+      "id": "k2",
+      "on": "l1",
+      "type": "horizontal"
+     },
+     {
+      "id": "k3",
+      "on": "l3",
+      "type": "horizontal"
+     },
+     {
+      "id": "k4",
+      "on": "l2",
+      "type": "vertical"
+     },
+     {
+      "id": "k5",
+      "on": "l4",
+      "type": "vertical"
+     },
+     {
+      "id": "d1",
+      "on": "l1",
+      "type": "distance",
+      "value": 40.0
+     },
+     {
+      "id": "d2",
+      "on": "l2",
+      "type": "distance",
+      "value": 20.0
+     }
+    ],
+    "entities": [
+     {
+      "a": "p1",
+      "b": "p2",
+      "id": "l1",
+      "type": "line"
+     },
+     {
+      "a": "p2",
+      "b": "p3",
+      "id": "l2",
+      "type": "line"
+     },
+     {
+      "a": "p3",
+      "b": "p4",
+      "id": "l3",
+      "type": "line"
+     },
+     {
+      "a": "p4",
+      "b": "p1",
+      "id": "l4",
+      "type": "line"
+     }
+    ],
+    "plane": "flat",
+    "points": {
+     "p1": [
+      -20.0,
+      -10.0
+     ],
+     "p2": [
+      20.0,
+      -10.0
+     ],
+     "p3": [
+      20.0,
+      10.0
+     ],
+     "p4": [
+      -20.0,
+      10.0
+     ]
+    }
+   },
+   "kind": "sketch",
+   "name": "sketch",
+   "required": true,
+   "sketch": {
+    "axes": "across is left to right, back is front to back, seen from above; (0, 0) goes on the step's position",
+    "constraints": [
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "coincident",
+      "value": false,
+      "what": "puts two points in the same place"
+     },
+     {
+      "takes": [
+       {
+        "a": "point"
+       }
+      ],
+      "type": "fixed",
+      "value": false,
+      "what": "pins a point where it is now"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "horizontal",
+      "value": false,
+      "what": "keeps a line, or the line between two points, level (left to right)"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "vertical",
+      "value": false,
+      "what": "keeps a line, or the line between two points, upright (front to back)"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "parallel",
+      "value": false,
+      "what": "keeps two lines parallel"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "perpendicular",
+      "value": false,
+      "what": "keeps two lines at right angles"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "equal",
+      "value": false,
+      "what": "makes two lines the same length, or two arcs or circles the same size"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "curve"
+       },
+       {
+        "a": "curve",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "tangent",
+      "value": false,
+      "what": "makes a line and a curve, or two curves, meet smoothly without a corner"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line|curve"
+       }
+      ],
+      "type": "point_on",
+      "value": false,
+      "what": "keeps a point on a line, an arc or a circle"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point",
+        "on": "line"
+       }
+      ],
+      "type": "symmetric",
+      "value": false,
+      "what": "mirrors two points across a line"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line"
+       }
+      ],
+      "type": "midpoint",
+      "value": false,
+      "what": "keeps a point in the middle of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the straight distance between two points, or the length of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_x",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is to the right of the first (or a line's end of its start); negative is to the left"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_y",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is behind the first (or a line's end of its start); negative is in front"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.01,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "radius",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the radius of an arc or a circle"
+     },
+     {
+      "max": 10000.0,
+      "min": 0.02,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "diameter",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the width across an arc or a circle"
+     },
+     {
+      "max": 180.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "angle",
+      "unit": "degrees",
+      "value": true,
+      "what": "sets the angle between two lines"
+     }
+    ],
+    "drawn_on": "flat",
+    "draws": "outlines",
+    "entities": [
+     {
+      "points": [
+       "a",
+       "b"
+      ],
+      "type": "line",
+      "what": "a straight line between two points"
+     },
+     {
+      "points": [
+       "centre",
+       "a",
+       "b"
+      ],
+      "type": "arc",
+      "what": "part of a circle, drawn anticlockwise from point a to point b around its centre"
+     },
+     {
+      "number": {
+       "max": 5000.0,
+       "min": 0,
+       "min_exclusive": true,
+       "name": "r",
+       "unit": "mm",
+       "what": "radius"
+      },
+      "points": [
+       "centre"
+      ],
+      "type": "circle",
+      "what": "a whole circle around a centre point"
+     }
+    ],
+    "freedom": "a sketch that still has freedom is built as drawn; one whose rules disagree is refused, naming the rule",
+    "holes": "an outline inside another is a hole; one inside a hole is solid again",
+    "ids": "a letter, then up to 31 letters, digits, - or _; every point, line, arc, circle and rule its own",
+    "limits": {
+     "constraints": 200,
+     "entities": 64,
+     "extent": 600.0,
+     "points": 64,
+     "unit": "mm"
+    },
+    "operand_kinds": {
+     "curve": "an arc or a circle",
+     "line": "a line",
+     "line|curve": "a line, an arc or a circle",
+     "point": "a point"
+    },
+    "plane": "flat",
+    "solve": "POST /v1/cad/sketch/solve with {\"sketch\": ...} moves the points and says how many measurements are missing"
+   },
+   "unit": "mm",
+   "what": "outline, seen from above"
+  },
+  "loft.bottom": {
+   "default": {
+    "constraints": [
+     {
+      "a": "p1",
+      "id": "k1",
+      "type": "fixed"
+     },
+     {
+      "id": "k2",
+      "on": "l1",
+      "type": "horizontal"
+     },
+     {
+      "id": "k3",
+      "on": "l3",
+      "type": "horizontal"
+     },
+     {
+      "id": "k4",
+      "on": "l2",
+      "type": "vertical"
+     },
+     {
+      "id": "k5",
+      "on": "l4",
+      "type": "vertical"
+     },
+     {
+      "id": "d1",
+      "on": "l1",
+      "type": "distance",
+      "value": 40.0
+     },
+     {
+      "id": "d2",
+      "on": "l2",
+      "type": "distance",
+      "value": 40.0
+     }
+    ],
+    "entities": [
+     {
+      "a": "p1",
+      "b": "p2",
+      "id": "l1",
+      "type": "line"
+     },
+     {
+      "a": "p2",
+      "b": "p3",
+      "id": "l2",
+      "type": "line"
+     },
+     {
+      "a": "p3",
+      "b": "p4",
+      "id": "l3",
+      "type": "line"
+     },
+     {
+      "a": "p4",
+      "b": "p1",
+      "id": "l4",
+      "type": "line"
+     }
+    ],
+    "plane": "flat",
+    "points": {
+     "p1": [
+      -20.0,
+      -20.0
+     ],
+     "p2": [
+      20.0,
+      -20.0
+     ],
+     "p3": [
+      20.0,
+      20.0
+     ],
+     "p4": [
+      -20.0,
+      20.0
+     ]
+    }
+   },
+   "kind": "sketch",
+   "name": "bottom",
+   "required": true,
+   "sketch": {
+    "axes": "across is left to right, back is front to back, seen from above; (0, 0) goes on the step's position",
+    "constraints": [
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "coincident",
+      "value": false,
+      "what": "puts two points in the same place"
+     },
+     {
+      "takes": [
+       {
+        "a": "point"
+       }
+      ],
+      "type": "fixed",
+      "value": false,
+      "what": "pins a point where it is now"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "horizontal",
+      "value": false,
+      "what": "keeps a line, or the line between two points, level (left to right)"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "vertical",
+      "value": false,
+      "what": "keeps a line, or the line between two points, upright (front to back)"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "parallel",
+      "value": false,
+      "what": "keeps two lines parallel"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "perpendicular",
+      "value": false,
+      "what": "keeps two lines at right angles"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "equal",
+      "value": false,
+      "what": "makes two lines the same length, or two arcs or circles the same size"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "curve"
+       },
+       {
+        "a": "curve",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "tangent",
+      "value": false,
+      "what": "makes a line and a curve, or two curves, meet smoothly without a corner"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line|curve"
+       }
+      ],
+      "type": "point_on",
+      "value": false,
+      "what": "keeps a point on a line, an arc or a circle"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point",
+        "on": "line"
+       }
+      ],
+      "type": "symmetric",
+      "value": false,
+      "what": "mirrors two points across a line"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line"
+       }
+      ],
+      "type": "midpoint",
+      "value": false,
+      "what": "keeps a point in the middle of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the straight distance between two points, or the length of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_x",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is to the right of the first (or a line's end of its start); negative is to the left"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_y",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is behind the first (or a line's end of its start); negative is in front"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.01,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "radius",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the radius of an arc or a circle"
+     },
+     {
+      "max": 10000.0,
+      "min": 0.02,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "diameter",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the width across an arc or a circle"
+     },
+     {
+      "max": 180.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "angle",
+      "unit": "degrees",
+      "value": true,
+      "what": "sets the angle between two lines"
+     }
+    ],
+    "drawn_on": "flat",
+    "draws": "outline",
+    "entities": [
+     {
+      "points": [
+       "a",
+       "b"
+      ],
+      "type": "line",
+      "what": "a straight line between two points"
+     },
+     {
+      "points": [
+       "centre",
+       "a",
+       "b"
+      ],
+      "type": "arc",
+      "what": "part of a circle, drawn anticlockwise from point a to point b around its centre"
+     },
+     {
+      "number": {
+       "max": 5000.0,
+       "min": 0,
+       "min_exclusive": true,
+       "name": "r",
+       "unit": "mm",
+       "what": "radius"
+      },
+      "points": [
+       "centre"
+      ],
+      "type": "circle",
+      "what": "a whole circle around a centre point"
+     }
+    ],
+    "freedom": "a sketch that still has freedom is built as drawn; one whose rules disagree is refused, naming the rule",
+    "ids": "a letter, then up to 31 letters, digits, - or _; every point, line, arc, circle and rule its own",
+    "limits": {
+     "constraints": 200,
+     "entities": 64,
+     "extent": 600.0,
+     "points": 64,
+     "unit": "mm"
+    },
+    "one": "exactly one closed outline: no holes and no separate pieces",
+    "operand_kinds": {
+     "curve": "an arc or a circle",
+     "line": "a line",
+     "line|curve": "a line, an arc or a circle",
+     "point": "a point"
+    },
+    "plane": "flat",
+    "solve": "POST /v1/cad/sketch/solve with {\"sketch\": ...} moves the points and says how many measurements are missing"
+   },
+   "unit": "mm",
+   "what": "outline at the bottom, seen from above"
+  },
+  "loft.top": {
+   "default": {
+    "constraints": [
+     {
+      "a": "p1",
+      "id": "k1",
+      "type": "fixed"
+     },
+     {
+      "id": "k2",
+      "on": "l1",
+      "type": "horizontal"
+     },
+     {
+      "id": "k3",
+      "on": "l3",
+      "type": "horizontal"
+     },
+     {
+      "id": "k4",
+      "on": "l2",
+      "type": "vertical"
+     },
+     {
+      "id": "k5",
+      "on": "l4",
+      "type": "vertical"
+     },
+     {
+      "id": "d1",
+      "on": "l1",
+      "type": "distance",
+      "value": 20.0
+     },
+     {
+      "id": "d2",
+      "on": "l2",
+      "type": "distance",
+      "value": 20.0
+     }
+    ],
+    "entities": [
+     {
+      "a": "p1",
+      "b": "p2",
+      "id": "l1",
+      "type": "line"
+     },
+     {
+      "a": "p2",
+      "b": "p3",
+      "id": "l2",
+      "type": "line"
+     },
+     {
+      "a": "p3",
+      "b": "p4",
+      "id": "l3",
+      "type": "line"
+     },
+     {
+      "a": "p4",
+      "b": "p1",
+      "id": "l4",
+      "type": "line"
+     }
+    ],
+    "plane": "flat",
+    "points": {
+     "p1": [
+      -10.0,
+      -10.0
+     ],
+     "p2": [
+      10.0,
+      -10.0
+     ],
+     "p3": [
+      10.0,
+      10.0
+     ],
+     "p4": [
+      -10.0,
+      10.0
+     ]
+    }
+   },
+   "kind": "sketch",
+   "name": "top",
+   "required": true,
+   "sketch": {
+    "axes": "across is left to right, back is front to back, seen from above; (0, 0) goes on the step's position",
+    "constraints": [
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "coincident",
+      "value": false,
+      "what": "puts two points in the same place"
+     },
+     {
+      "takes": [
+       {
+        "a": "point"
+       }
+      ],
+      "type": "fixed",
+      "value": false,
+      "what": "pins a point where it is now"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "horizontal",
+      "value": false,
+      "what": "keeps a line, or the line between two points, level (left to right)"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "vertical",
+      "value": false,
+      "what": "keeps a line, or the line between two points, upright (front to back)"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "parallel",
+      "value": false,
+      "what": "keeps two lines parallel"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "perpendicular",
+      "value": false,
+      "what": "keeps two lines at right angles"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "equal",
+      "value": false,
+      "what": "makes two lines the same length, or two arcs or circles the same size"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "curve"
+       },
+       {
+        "a": "curve",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "tangent",
+      "value": false,
+      "what": "makes a line and a curve, or two curves, meet smoothly without a corner"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line|curve"
+       }
+      ],
+      "type": "point_on",
+      "value": false,
+      "what": "keeps a point on a line, an arc or a circle"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point",
+        "on": "line"
+       }
+      ],
+      "type": "symmetric",
+      "value": false,
+      "what": "mirrors two points across a line"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line"
+       }
+      ],
+      "type": "midpoint",
+      "value": false,
+      "what": "keeps a point in the middle of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the straight distance between two points, or the length of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_x",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is to the right of the first (or a line's end of its start); negative is to the left"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_y",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is behind the first (or a line's end of its start); negative is in front"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.01,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "radius",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the radius of an arc or a circle"
+     },
+     {
+      "max": 10000.0,
+      "min": 0.02,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "diameter",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the width across an arc or a circle"
+     },
+     {
+      "max": 180.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "angle",
+      "unit": "degrees",
+      "value": true,
+      "what": "sets the angle between two lines"
+     }
+    ],
+    "drawn_on": "flat",
+    "draws": "outline",
+    "entities": [
+     {
+      "points": [
+       "a",
+       "b"
+      ],
+      "type": "line",
+      "what": "a straight line between two points"
+     },
+     {
+      "points": [
+       "centre",
+       "a",
+       "b"
+      ],
+      "type": "arc",
+      "what": "part of a circle, drawn anticlockwise from point a to point b around its centre"
+     },
+     {
+      "number": {
+       "max": 5000.0,
+       "min": 0,
+       "min_exclusive": true,
+       "name": "r",
+       "unit": "mm",
+       "what": "radius"
+      },
+      "points": [
+       "centre"
+      ],
+      "type": "circle",
+      "what": "a whole circle around a centre point"
+     }
+    ],
+    "freedom": "a sketch that still has freedom is built as drawn; one whose rules disagree is refused, naming the rule",
+    "ids": "a letter, then up to 31 letters, digits, - or _; every point, line, arc, circle and rule its own",
+    "limits": {
+     "constraints": 200,
+     "entities": 64,
+     "extent": 600.0,
+     "points": 64,
+     "unit": "mm"
+    },
+    "one": "exactly one closed outline: no holes and no separate pieces",
+    "operand_kinds": {
+     "curve": "an arc or a circle",
+     "line": "a line",
+     "line|curve": "a line, an arc or a circle",
+     "point": "a point"
+    },
+    "plane": "flat",
+    "solve": "POST /v1/cad/sketch/solve with {\"sketch\": ...} moves the points and says how many measurements are missing"
+   },
+   "unit": "mm",
+   "what": "outline at the top, seen from above"
+  },
+  "revolve.sketch": {
+   "default": {
+    "constraints": [
+     {
+      "a": "p1",
+      "id": "k1",
+      "type": "fixed"
+     },
+     {
+      "id": "k2",
+      "on": "l1",
+      "type": "horizontal"
+     },
+     {
+      "id": "k3",
+      "on": "l3",
+      "type": "horizontal"
+     },
+     {
+      "id": "k4",
+      "on": "l2",
+      "type": "vertical"
+     },
+     {
+      "id": "k5",
+      "on": "l4",
+      "type": "vertical"
+     },
+     {
+      "id": "d1",
+      "on": "l1",
+      "type": "distance",
+      "value": 10.0
+     },
+     {
+      "id": "d2",
+      "on": "l2",
+      "type": "distance",
+      "value": 20.0
+     }
+    ],
+    "entities": [
+     {
+      "a": "p1",
+      "b": "p2",
+      "id": "l1",
+      "type": "line"
+     },
+     {
+      "a": "p2",
+      "b": "p3",
+      "id": "l2",
+      "type": "line"
+     },
+     {
+      "a": "p3",
+      "b": "p4",
+      "id": "l3",
+      "type": "line"
+     },
+     {
+      "a": "p4",
+      "b": "p1",
+      "id": "l4",
+      "type": "line"
+     }
+    ],
+    "plane": "flat",
+    "points": {
+     "p1": [
+      0.0,
+      0.0
+     ],
+     "p2": [
+      10.0,
+      0.0
+     ],
+     "p3": [
+      10.0,
+      20.0
+     ],
+     "p4": [
+      0.0,
+      20.0
+     ]
+    }
+   },
+   "kind": "sketch",
+   "name": "sketch",
+   "required": true,
+   "sketch": {
+    "axes": "across is outward from the middle line the sketch spins around (never less than 0); back is up",
+    "constraints": [
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "coincident",
+      "value": false,
+      "what": "puts two points in the same place"
+     },
+     {
+      "takes": [
+       {
+        "a": "point"
+       }
+      ],
+      "type": "fixed",
+      "value": false,
+      "what": "pins a point where it is now"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "horizontal",
+      "value": false,
+      "what": "keeps a line, or the line between two points, level (left to right)"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "vertical",
+      "value": false,
+      "what": "keeps a line, or the line between two points, upright (front to back)"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "parallel",
+      "value": false,
+      "what": "keeps two lines parallel"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "perpendicular",
+      "value": false,
+      "what": "keeps two lines at right angles"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "equal",
+      "value": false,
+      "what": "makes two lines the same length, or two arcs or circles the same size"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "curve"
+       },
+       {
+        "a": "curve",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "tangent",
+      "value": false,
+      "what": "makes a line and a curve, or two curves, meet smoothly without a corner"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line|curve"
+       }
+      ],
+      "type": "point_on",
+      "value": false,
+      "what": "keeps a point on a line, an arc or a circle"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point",
+        "on": "line"
+       }
+      ],
+      "type": "symmetric",
+      "value": false,
+      "what": "mirrors two points across a line"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line"
+       }
+      ],
+      "type": "midpoint",
+      "value": false,
+      "what": "keeps a point in the middle of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the straight distance between two points, or the length of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_x",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is to the right of the first (or a line's end of its start); negative is to the left"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_y",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is behind the first (or a line's end of its start); negative is in front"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.01,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "radius",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the radius of an arc or a circle"
+     },
+     {
+      "max": 10000.0,
+      "min": 0.02,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "diameter",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the width across an arc or a circle"
+     },
+     {
+      "max": 180.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "angle",
+      "unit": "degrees",
+      "value": true,
+      "what": "sets the angle between two lines"
+     }
+    ],
+    "drawn_on": "side",
+    "draws": "outlines",
+    "entities": [
+     {
+      "points": [
+       "a",
+       "b"
+      ],
+      "type": "line",
+      "what": "a straight line between two points"
+     },
+     {
+      "points": [
+       "centre",
+       "a",
+       "b"
+      ],
+      "type": "arc",
+      "what": "part of a circle, drawn anticlockwise from point a to point b around its centre"
+     },
+     {
+      "number": {
+       "max": 5000.0,
+       "min": 0,
+       "min_exclusive": true,
+       "name": "r",
+       "unit": "mm",
+       "what": "radius"
+      },
+      "points": [
+       "centre"
+      ],
+      "type": "circle",
+      "what": "a whole circle around a centre point"
+     }
+    ],
+    "freedom": "a sketch that still has freedom is built as drawn; one whose rules disagree is refused, naming the rule",
+    "holes": "an outline inside another is a hole; one inside a hole is solid again",
+    "ids": "a letter, then up to 31 letters, digits, - or _; every point, line, arc, circle and rule its own",
+    "limits": {
+     "constraints": 200,
+     "entities": 64,
+     "extent": 600.0,
+     "points": 64,
+     "unit": "mm"
+    },
+    "operand_kinds": {
+     "curve": "an arc or a circle",
+     "line": "a line",
+     "line|curve": "a line, an arc or a circle",
+     "point": "a point"
+    },
+    "plane": "flat",
+    "solve": "POST /v1/cad/sketch/solve with {\"sketch\": ...} moves the points and says how many measurements are missing"
+   },
+   "unit": "mm",
+   "what": "half cross-section: across is out from the middle line, back is up"
+  },
+  "sweep.path": {
+   "default": {
+    "constraints": [
+     {
+      "a": "p1",
+      "id": "k1",
+      "type": "fixed"
+     },
+     {
+      "id": "k2",
+      "on": "l1",
+      "type": "vertical"
+     },
+     {
+      "id": "d1",
+      "on": "l1",
+      "type": "distance",
+      "value": 20.0
+     },
+     {
+      "a": "l1",
+      "b": "a1",
+      "id": "k3",
+      "type": "tangent"
+     },
+     {
+      "id": "r1",
+      "on": "a1",
+      "type": "radius",
+      "value": 10.0
+     },
+     {
+      "a": "a1",
+      "b": "l2",
+      "id": "k4",
+      "type": "tangent"
+     },
+     {
+      "id": "k5",
+      "on": "l2",
+      "type": "horizontal"
+     },
+     {
+      "id": "d2",
+      "on": "l2",
+      "type": "distance",
+      "value": 20.0
+     }
+    ],
+    "entities": [
+     {
+      "a": "p1",
+      "b": "p2",
+      "id": "l1",
+      "type": "line"
+     },
+     {
+      "a": "p3",
+      "b": "p2",
+      "centre": "pc",
+      "id": "a1",
+      "type": "arc"
+     },
+     {
+      "a": "p3",
+      "b": "p4",
+      "id": "l2",
+      "type": "line"
+     }
+    ],
+    "plane": "flat",
+    "points": {
+     "p1": [
+      0.0,
+      0.0
+     ],
+     "p2": [
+      0.0,
+      20.0
+     ],
+     "p3": [
+      10.0,
+      30.0
+     ],
+     "p4": [
+      30.0,
+      30.0
+     ],
+     "pc": [
+      10.0,
+      20.0
+     ]
+    }
+   },
+   "kind": "sketch",
+   "name": "path",
+   "required": true,
+   "sketch": {
+    "axes": "seen from the front: across is left to right, back is up; (0, 0) goes on the step's position",
+    "constraints": [
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "coincident",
+      "value": false,
+      "what": "puts two points in the same place"
+     },
+     {
+      "takes": [
+       {
+        "a": "point"
+       }
+      ],
+      "type": "fixed",
+      "value": false,
+      "what": "pins a point where it is now"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "horizontal",
+      "value": false,
+      "what": "keeps a line, or the line between two points, level (left to right)"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "vertical",
+      "value": false,
+      "what": "keeps a line, or the line between two points, upright (front to back)"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "parallel",
+      "value": false,
+      "what": "keeps two lines parallel"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "perpendicular",
+      "value": false,
+      "what": "keeps two lines at right angles"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "equal",
+      "value": false,
+      "what": "makes two lines the same length, or two arcs or circles the same size"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "curve"
+       },
+       {
+        "a": "curve",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "tangent",
+      "value": false,
+      "what": "makes a line and a curve, or two curves, meet smoothly without a corner"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line|curve"
+       }
+      ],
+      "type": "point_on",
+      "value": false,
+      "what": "keeps a point on a line, an arc or a circle"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point",
+        "on": "line"
+       }
+      ],
+      "type": "symmetric",
+      "value": false,
+      "what": "mirrors two points across a line"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line"
+       }
+      ],
+      "type": "midpoint",
+      "value": false,
+      "what": "keeps a point in the middle of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the straight distance between two points, or the length of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_x",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is to the right of the first (or a line's end of its start); negative is to the left"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_y",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is behind the first (or a line's end of its start); negative is in front"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.01,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "radius",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the radius of an arc or a circle"
+     },
+     {
+      "max": 10000.0,
+      "min": 0.02,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "diameter",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the width across an arc or a circle"
+     },
+     {
+      "max": 180.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "angle",
+      "unit": "degrees",
+      "value": true,
+      "what": "sets the angle between two lines"
+     }
+    ],
+    "drawn_on": "side",
+    "draws": "path",
+    "entities": [
+     {
+      "points": [
+       "a",
+       "b"
+      ],
+      "type": "line",
+      "what": "a straight line between two points"
+     },
+     {
+      "points": [
+       "centre",
+       "a",
+       "b"
+      ],
+      "type": "arc",
+      "what": "part of a circle, drawn anticlockwise from point a to point b around its centre"
+     },
+     {
+      "number": {
+       "max": 5000.0,
+       "min": 0,
+       "min_exclusive": true,
+       "name": "r",
+       "unit": "mm",
+       "what": "radius"
+      },
+      "points": [
+       "centre"
+      ],
+      "type": "circle",
+      "what": "a whole circle around a centre point"
+     }
+    ],
+    "freedom": "a sketch that still has freedom is built as drawn; one whose rules disagree is refused, naming the rule",
+    "ids": "a letter, then up to 31 letters, digits, - or _; every point, line, arc, circle and rule its own",
+    "limits": {
+     "constraints": 200,
+     "entities": 64,
+     "extent": 600.0,
+     "points": 64,
+     "unit": "mm"
+    },
+    "operand_kinds": {
+     "curve": "an arc or a circle",
+     "line": "a line",
+     "line|curve": "a line, an arc or a circle",
+     "point": "a point"
+    },
+    "path": "one open line of lines and arcs joined end to end, with two free ends and no circles; it starts at whichever end is nearer (0, 0)",
+    "plane": "flat",
+    "solve": "POST /v1/cad/sketch/solve with {\"sketch\": ...} moves the points and says how many measurements are missing"
+   },
+   "unit": "mm",
+   "what": "path, seen from the front"
+  },
+  "sweep.profile": {
+   "default": {
+    "constraints": [
+     {
+      "a": "c",
+      "id": "k1",
+      "type": "fixed"
+     },
+     {
+      "id": "r1",
+      "on": "c1",
+      "type": "radius",
+      "value": 3.0
+     }
+    ],
+    "entities": [
+     {
+      "centre": "c",
+      "id": "c1",
+      "r": 3.0,
+      "type": "circle"
+     }
+    ],
+    "plane": "flat",
+    "points": {
+     "c": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "kind": "sketch",
+   "name": "profile",
+   "required": true,
+   "sketch": {
+    "axes": "seen looking along the path from its start, so from above when the path starts straight up: across is left to right, back is front to back; (0, 0) sits on the path",
+    "constraints": [
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "coincident",
+      "value": false,
+      "what": "puts two points in the same place"
+     },
+     {
+      "takes": [
+       {
+        "a": "point"
+       }
+      ],
+      "type": "fixed",
+      "value": false,
+      "what": "pins a point where it is now"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "horizontal",
+      "value": false,
+      "what": "keeps a line, or the line between two points, level (left to right)"
+     },
+     {
+      "takes": [
+       {
+        "on": "line"
+       },
+       {
+        "a": "point",
+        "b": "point"
+       }
+      ],
+      "type": "vertical",
+      "value": false,
+      "what": "keeps a line, or the line between two points, upright (front to back)"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "parallel",
+      "value": false,
+      "what": "keeps two lines parallel"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "perpendicular",
+      "value": false,
+      "what": "keeps two lines at right angles"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "equal",
+      "value": false,
+      "what": "makes two lines the same length, or two arcs or circles the same size"
+     },
+     {
+      "takes": [
+       {
+        "a": "line",
+        "b": "curve"
+       },
+       {
+        "a": "curve",
+        "b": "line"
+       },
+       {
+        "a": "curve",
+        "b": "curve"
+       }
+      ],
+      "type": "tangent",
+      "value": false,
+      "what": "makes a line and a curve, or two curves, meet smoothly without a corner"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line|curve"
+       }
+      ],
+      "type": "point_on",
+      "value": false,
+      "what": "keeps a point on a line, an arc or a circle"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "b": "point",
+        "on": "line"
+       }
+      ],
+      "type": "symmetric",
+      "value": false,
+      "what": "mirrors two points across a line"
+     },
+     {
+      "takes": [
+       {
+        "a": "point",
+        "on": "line"
+       }
+      ],
+      "type": "midpoint",
+      "value": false,
+      "what": "keeps a point in the middle of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the straight distance between two points, or the length of a line"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_x",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is to the right of the first (or a line's end of its start); negative is to the left"
+     },
+     {
+      "max": 5000.0,
+      "min": -5000.0,
+      "takes": [
+       {
+        "a": "point",
+        "b": "point"
+       },
+       {
+        "on": "line"
+       }
+      ],
+      "type": "distance_y",
+      "unit": "mm",
+      "value": true,
+      "what": "sets how far the second point is behind the first (or a line's end of its start); negative is in front"
+     },
+     {
+      "max": 5000.0,
+      "min": 0.01,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "radius",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the radius of an arc or a circle"
+     },
+     {
+      "max": 10000.0,
+      "min": 0.02,
+      "takes": [
+       {
+        "on": "curve"
+       }
+      ],
+      "type": "diameter",
+      "unit": "mm",
+      "value": true,
+      "what": "sets the width across an arc or a circle"
+     },
+     {
+      "max": 180.0,
+      "min": 0.0,
+      "takes": [
+       {
+        "a": "line",
+        "b": "line"
+       }
+      ],
+      "type": "angle",
+      "unit": "degrees",
+      "value": true,
+      "what": "sets the angle between two lines"
+     }
+    ],
+    "drawn_on": "across",
+    "draws": "outline",
+    "entities": [
+     {
+      "points": [
+       "a",
+       "b"
+      ],
+      "type": "line",
+      "what": "a straight line between two points"
+     },
+     {
+      "points": [
+       "centre",
+       "a",
+       "b"
+      ],
+      "type": "arc",
+      "what": "part of a circle, drawn anticlockwise from point a to point b around its centre"
+     },
+     {
+      "number": {
+       "max": 5000.0,
+       "min": 0,
+       "min_exclusive": true,
+       "name": "r",
+       "unit": "mm",
+       "what": "radius"
+      },
+      "points": [
+       "centre"
+      ],
+      "type": "circle",
+      "what": "a whole circle around a centre point"
+     }
+    ],
+    "freedom": "a sketch that still has freedom is built as drawn; one whose rules disagree is refused, naming the rule",
+    "ids": "a letter, then up to 31 letters, digits, - or _; every point, line, arc, circle and rule its own",
+    "limits": {
+     "constraints": 200,
+     "entities": 64,
+     "extent": 600.0,
+     "points": 64,
+     "unit": "mm"
+    },
+    "one": "exactly one closed outline: no holes and no separate pieces",
+    "operand_kinds": {
+     "curve": "an arc or a circle",
+     "line": "a line",
+     "line|curve": "a line, an arc or a circle",
+     "point": "a point"
+    },
+    "plane": "flat",
+    "solve": "POST /v1/cad/sketch/solve with {\"sketch\": ...} moves the points and says how many measurements are missing"
+   },
+   "unit": "mm",
+   "what": "outline carried along the path"
+  }
+ },
+ "linked_parsed": {
+  "links": {
+   "extrude.sketch.d1": "width"
+  },
+  "name": "PP test bracket",
+  "ops": [
+   {
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "height": 5.0,
+    "id": "extrude",
+    "mode": "add",
+    "op": "extrude",
+    "rotate_z": 0.0,
+    "sketch": {
+     "constraints": [
+      {
+       "id": "k1",
+       "on": "l1",
+       "type": "horizontal"
+      },
+      {
+       "id": "k2",
+       "on": "l2",
+       "type": "vertical"
+      },
+      {
+       "id": "k3",
+       "on": "l3",
+       "type": "horizontal"
+      },
+      {
+       "id": "k4",
+       "on": "l4",
+       "type": "vertical"
+      },
+      {
+       "id": "k5",
+       "on": "l5",
+       "type": "horizontal"
+      },
+      {
+       "id": "k6",
+       "on": "l6",
+       "type": "vertical"
+      },
+      {
+       "a": "p1",
+       "id": "k7",
+       "type": "fixed"
+      },
+      {
+       "id": "d1",
+       "on": "l1",
+       "type": "distance",
+       "value": 50.0
+      },
+      {
+       "id": "d2",
+       "on": "l2",
+       "type": "distance",
+       "value": 10.0
+      },
+      {
+       "id": "d3",
+       "on": "l3",
+       "type": "distance",
+       "value": 30.0
+      },
+      {
+       "id": "d4",
+       "on": "l4",
+       "type": "distance",
+       "value": 20.0
+      },
+      {
+       "a": "p1",
+       "b": "p7",
+       "id": "d5",
+       "type": "distance_x",
+       "value": 30.0
+      },
+      {
+       "a": "p1",
+       "b": "p7",
+       "id": "d6",
+       "type": "distance_y",
+       "value": 5.0
+      },
+      {
+       "id": "d7",
+       "on": "c1",
+       "type": "diameter",
+       "value": 6.0
+      }
+     ],
+     "entities": [
+      {
+       "a": "p1",
+       "b": "p2",
+       "id": "l1",
+       "type": "line"
+      },
+      {
+       "a": "p2",
+       "b": "p3",
+       "id": "l2",
+       "type": "line"
+      },
+      {
+       "a": "p3",
+       "b": "p4",
+       "id": "l3",
+       "type": "line"
+      },
+      {
+       "a": "p4",
+       "b": "p5",
+       "id": "l4",
+       "type": "line"
+      },
+      {
+       "a": "p5",
+       "b": "p6",
+       "id": "l5",
+       "type": "line"
+      },
+      {
+       "a": "p6",
+       "b": "p1",
+       "id": "l6",
+       "type": "line"
+      },
+      {
+       "centre": "p7",
+       "id": "c1",
+       "r": 3.0,
+       "type": "circle"
+      }
+     ],
+     "plane": "flat",
+     "points": {
+      "p1": [
+       -1.3916725024100403e-10,
+       1.438890963300384e-11
+      ],
+      "p2": [
+       49.999999999754806,
+       2.7319807202106294e-11
+      ],
+      "p3": [
+       49.999999999667324,
+       10.000000000038794
+      ],
+      "p4": [
+       19.999999999605024,
+       10.000000000048047
+      ],
+      "p5": [
+       19.99999999957264,
+       30.00000000005453
+      ],
+      "p6": [
+       -1.5049330151355335e-10,
+       30.000000000057863
+      ],
+      "p7": [
+       29.999999999849507,
+       5.000000000015118
+      ]
+     }
+    }
+   }
+  ],
+  "schema": 1,
+  "variables": [
+   {
+    "name": "width",
+    "value": 50.0
+   }
+  ]
+ },
+ "linked_part": {
+  "links": {
+   "extrude.sketch.d1": "width"
+  },
+  "name": "PP test bracket",
+  "ops": [
+   {
+    "height": 5,
+    "id": "extrude",
+    "op": "extrude",
+    "sketch": {
+     "constraints": [
+      {
+       "id": "k1",
+       "on": "l1",
+       "type": "horizontal"
+      },
+      {
+       "id": "k2",
+       "on": "l2",
+       "type": "vertical"
+      },
+      {
+       "id": "k3",
+       "on": "l3",
+       "type": "horizontal"
+      },
+      {
+       "id": "k4",
+       "on": "l4",
+       "type": "vertical"
+      },
+      {
+       "id": "k5",
+       "on": "l5",
+       "type": "horizontal"
+      },
+      {
+       "id": "k6",
+       "on": "l6",
+       "type": "vertical"
+      },
+      {
+       "a": "p1",
+       "id": "k7",
+       "type": "fixed"
+      },
+      {
+       "id": "d1",
+       "on": "l1",
+       "type": "distance",
+       "value": 40
+      },
+      {
+       "id": "d2",
+       "on": "l2",
+       "type": "distance",
+       "value": 10
+      },
+      {
+       "id": "d3",
+       "on": "l3",
+       "type": "distance",
+       "value": 30
+      },
+      {
+       "id": "d4",
+       "on": "l4",
+       "type": "distance",
+       "value": 20
+      },
+      {
+       "a": "p1",
+       "b": "p7",
+       "id": "d5",
+       "type": "distance_x",
+       "value": 30
+      },
+      {
+       "a": "p1",
+       "b": "p7",
+       "id": "d6",
+       "type": "distance_y",
+       "value": 5
+      },
+      {
+       "id": "d7",
+       "on": "c1",
+       "type": "diameter",
+       "value": 6
+      }
+     ],
+     "entities": [
+      {
+       "a": "p1",
+       "b": "p2",
+       "id": "l1",
+       "type": "line"
+      },
+      {
+       "a": "p2",
+       "b": "p3",
+       "id": "l2",
+       "type": "line"
+      },
+      {
+       "a": "p3",
+       "b": "p4",
+       "id": "l3",
+       "type": "line"
+      },
+      {
+       "a": "p4",
+       "b": "p5",
+       "id": "l4",
+       "type": "line"
+      },
+      {
+       "a": "p5",
+       "b": "p6",
+       "id": "l5",
+       "type": "line"
+      },
+      {
+       "a": "p6",
+       "b": "p1",
+       "id": "l6",
+       "type": "line"
+      },
+      {
+       "centre": "p7",
+       "id": "c1",
+       "r": 3,
+       "type": "circle"
+      }
+     ],
+     "plane": "flat",
+     "points": {
+      "p1": [
+       0,
+       0
+      ],
+      "p2": [
+       40,
+       0
+      ],
+      "p3": [
+       40,
+       10
+      ],
+      "p4": [
+       10,
+       10
+      ],
+      "p5": [
+       10,
+       30
+      ],
+      "p6": [
+       0,
+       30
+      ],
+      "p7": [
+       30,
+       5
+      ]
+     }
+    }
+   }
+  ],
+  "schema": 1,
+  "variables": [
+   {
+    "name": "width",
+    "value": 50
+   }
+  ]
+ },
+ "linked_variables": [
+  {
+   "formula": null,
+   "name": "width",
+   "problem": null,
+   "value": 50.0
+  }
+ ],
+ "over": {
+  "constraints": [
+   {
+    "id": "k1",
+    "on": "l1",
+    "type": "horizontal"
+   },
+   {
+    "id": "k2",
+    "on": "l2",
+    "type": "vertical"
+   },
+   {
+    "id": "k3",
+    "on": "l3",
+    "type": "horizontal"
+   },
+   {
+    "id": "k4",
+    "on": "l4",
+    "type": "vertical"
+   },
+   {
+    "id": "k5",
+    "on": "l5",
+    "type": "horizontal"
+   },
+   {
+    "id": "k6",
+    "on": "l6",
+    "type": "vertical"
+   },
+   {
+    "a": "p1",
+    "id": "k7",
+    "type": "fixed"
+   },
+   {
+    "id": "d1",
+    "on": "l1",
+    "type": "distance",
+    "value": 40
+   },
+   {
+    "id": "d2",
+    "on": "l2",
+    "type": "distance",
+    "value": 10
+   },
+   {
+    "id": "d3",
+    "on": "l3",
+    "type": "distance",
+    "value": 30
+   },
+   {
+    "id": "d4",
+    "on": "l4",
+    "type": "distance",
+    "value": 20
+   },
+   {
+    "a": "p1",
+    "b": "p7",
+    "id": "d5",
+    "type": "distance_x",
+    "value": 30
+   },
+   {
+    "a": "p1",
+    "b": "p7",
+    "id": "d6",
+    "type": "distance_y",
+    "value": 5
+   },
+   {
+    "id": "d7",
+    "on": "c1",
+    "type": "diameter",
+    "value": 6
+   },
+   {
+    "id": "d8",
+    "on": "l5",
+    "type": "distance",
+    "value": 12
+   }
+  ],
+  "entities": [
+   {
+    "a": "p1",
+    "b": "p2",
+    "id": "l1",
+    "type": "line"
+   },
+   {
+    "a": "p2",
+    "b": "p3",
+    "id": "l2",
+    "type": "line"
+   },
+   {
+    "a": "p3",
+    "b": "p4",
+    "id": "l3",
+    "type": "line"
+   },
+   {
+    "a": "p4",
+    "b": "p5",
+    "id": "l4",
+    "type": "line"
+   },
+   {
+    "a": "p5",
+    "b": "p6",
+    "id": "l5",
+    "type": "line"
+   },
+   {
+    "a": "p6",
+    "b": "p1",
+    "id": "l6",
+    "type": "line"
+   },
+   {
+    "centre": "p7",
+    "id": "c1",
+    "r": 3,
+    "type": "circle"
+   }
+  ],
+  "plane": "flat",
+  "points": {
+   "p1": [
+    0,
+    0
+   ],
+   "p2": [
+    40,
+    0
+   ],
+   "p3": [
+    40,
+    10
+   ],
+   "p4": [
+    10,
+    10
+   ],
+   "p5": [
+    10,
+    30
+   ],
+   "p6": [
+    0,
+    30
+   ],
+   "p7": [
+    30,
+    5
+   ]
+  }
+ },
+ "over_answer": {
+  "conflicts": [
+   "d8"
+  ],
+  "dof": 0,
+  "free": [],
+  "points": {
+   "p1": [
+    0.0,
+    0.0
+   ],
+   "p2": [
+    40.0,
+    0.0
+   ],
+   "p3": [
+    40.0,
+    10.0
+   ],
+   "p4": [
+    10.0,
+    10.0
+   ],
+   "p5": [
+    10.0,
+    30.0
+   ],
+   "p6": [
+    0.0,
+    30.0
+   ],
+   "p7": [
+    30.0,
+    5.0
+   ]
+  },
+  "radii": {
+   "c1": 3.0
+  },
+  "state": "over",
+  "words": "The rule d8 cannot be true together with the others. Remove or change it."
+ },
+ "shapes": {
+  "one_outline": {
+   "constraints": [
+    {
+     "a": "p1",
+     "id": "k1",
+     "type": "fixed"
+    }
+   ],
+   "entities": [
+    {
+     "a": "p1",
+     "b": "p2",
+     "id": "l1",
+     "type": "line"
+    },
+    {
+     "a": "p2",
+     "b": "p3",
+     "id": "l2",
+     "type": "line"
+    },
+    {
+     "a": "p3",
+     "b": "p4",
+     "id": "l3",
+     "type": "line"
+    },
+    {
+     "a": "p4",
+     "b": "p1",
+     "id": "l4",
+     "type": "line"
+    }
+   ],
+   "points": {
+    "p1": [
+     -20,
+     -10
+    ],
+    "p2": [
+     -5,
+     -10
+    ],
+    "p3": [
+     -5,
+     10
+    ],
+    "p4": [
+     -20,
+     10
+    ]
+   }
+  },
+  "outline_with_hole": {
+   "constraints": [
+    {
+     "a": "p1",
+     "id": "k1",
+     "type": "fixed"
+    }
+   ],
+   "entities": [
+    {
+     "a": "p1",
+     "b": "p2",
+     "id": "l1",
+     "type": "line"
+    },
+    {
+     "a": "p2",
+     "b": "p3",
+     "id": "l2",
+     "type": "line"
+    },
+    {
+     "a": "p3",
+     "b": "p4",
+     "id": "l3",
+     "type": "line"
+    },
+    {
+     "a": "p4",
+     "b": "p1",
+     "id": "l4",
+     "type": "line"
+    },
+    {
+     "centre": "c",
+     "id": "c1",
+     "r": 5,
+     "type": "circle"
+    }
+   ],
+   "points": {
+    "c": [
+     0,
+     0
+    ],
+    "p1": [
+     -20,
+     -20
+    ],
+    "p2": [
+     20,
+     -20
+    ],
+    "p3": [
+     20,
+     20
+    ],
+    "p4": [
+     -20,
+     20
+    ]
+   }
+  },
+  "path_closed": {
+   "constraints": [
+    {
+     "a": "p1",
+     "id": "k1",
+     "type": "fixed"
+    }
+   ],
+   "entities": [
+    {
+     "a": "p1",
+     "b": "p2",
+     "id": "l1",
+     "type": "line"
+    },
+    {
+     "a": "p2",
+     "b": "p3",
+     "id": "l2",
+     "type": "line"
+    },
+    {
+     "a": "p3",
+     "b": "p1",
+     "id": "l3",
+     "type": "line"
+    }
+   ],
+   "points": {
+    "p1": [
+     0,
+     0
+    ],
+    "p2": [
+     20,
+     0
+    ],
+    "p3": [
+     0,
+     20
+    ]
+   }
+  },
+  "path_left": {
+   "constraints": [
+    {
+     "a": "p1",
+     "id": "k1",
+     "type": "fixed"
+    }
+   ],
+   "entities": [
+    {
+     "a": "p1",
+     "b": "p2",
+     "id": "l1",
+     "type": "line"
+    },
+    {
+     "a": "p2",
+     "b": "p3",
+     "id": "l2",
+     "type": "line"
+    }
+   ],
+   "points": {
+    "p1": [
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     20
+    ],
+    "p3": [
+     -15,
+     20
+    ]
+   }
+  },
+  "path_with_circle": {
+   "constraints": [
+    {
+     "a": "p1",
+     "id": "k1",
+     "type": "fixed"
+    }
+   ],
+   "entities": [
+    {
+     "a": "p1",
+     "b": "p2",
+     "id": "l1",
+     "type": "line"
+    },
+    {
+     "centre": "c",
+     "id": "c1",
+     "r": 2,
+     "type": "circle"
+    }
+   ],
+   "points": {
+    "c": [
+     10,
+     10
+    ],
+    "p1": [
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     20
+    ]
+   }
+  },
+  "two_outlines": {
+   "constraints": [
+    {
+     "a": "p1",
+     "id": "k1",
+     "type": "fixed"
+    }
+   ],
+   "entities": [
+    {
+     "a": "p1",
+     "b": "p2",
+     "id": "l1",
+     "type": "line"
+    },
+    {
+     "a": "p2",
+     "b": "p3",
+     "id": "l2",
+     "type": "line"
+    },
+    {
+     "a": "p3",
+     "b": "p4",
+     "id": "l3",
+     "type": "line"
+    },
+    {
+     "a": "p4",
+     "b": "p1",
+     "id": "l4",
+     "type": "line"
+    },
+    {
+     "a": "q1",
+     "b": "q2",
+     "id": "m1",
+     "type": "line"
+    },
+    {
+     "a": "q2",
+     "b": "q3",
+     "id": "m2",
+     "type": "line"
+    },
+    {
+     "a": "q3",
+     "b": "q4",
+     "id": "m3",
+     "type": "line"
+    },
+    {
+     "a": "q4",
+     "b": "q1",
+     "id": "m4",
+     "type": "line"
+    }
+   ],
+   "points": {
+    "p1": [
+     -20,
+     -10
+    ],
+    "p2": [
+     -5,
+     -10
+    ],
+    "p3": [
+     -5,
+     10
+    ],
+    "p4": [
+     -20,
+     10
+    ],
+    "q1": [
+     5,
+     -10
+    ],
+    "q2": [
+     20,
+     -10
+    ],
+    "q3": [
+     20,
+     10
+    ],
+    "q4": [
+     5,
+     10
+    ]
+   }
+  }
+ },
+ "verdicts": {
+  "one_outline": {
+   "draws": "outline",
+   "verdict": "ok"
+  },
+  "outline_with_hole": {
+   "draws": "outline",
+   "verdict": "This sketch has 2 outlines, and it must be exactly one closed outline: no holes and no separate pieces."
+  },
+  "path_closed": {
+   "draws": "path",
+   "verdict": "The path is closed: it goes all the way round, so it has no start and no end."
+  },
+  "path_left": {
+   "draws": "path",
+   "verdict": "ok"
+  },
+  "path_with_circle": {
+   "draws": "path",
+   "verdict": "A path cannot have a whole circle in it (c1): it is lines and arcs joined end to end, with two free ends."
+  },
+  "two_outlines": {
+   "draws": "outline",
+   "verdict": "This sketch has 2 outlines, and it must be exactly one closed outline: no holes and no separate pieces."
+  }
+ },
+ "wider": {
+  "constraints": [
+   {
+    "id": "k1",
+    "on": "l1",
+    "type": "horizontal"
+   },
+   {
+    "id": "k2",
+    "on": "l2",
+    "type": "vertical"
+   },
+   {
+    "id": "k3",
+    "on": "l3",
+    "type": "horizontal"
+   },
+   {
+    "id": "k4",
+    "on": "l4",
+    "type": "vertical"
+   },
+   {
+    "id": "k5",
+    "on": "l5",
+    "type": "horizontal"
+   },
+   {
+    "id": "k6",
+    "on": "l6",
+    "type": "vertical"
+   },
+   {
+    "a": "p1",
+    "id": "k7",
+    "type": "fixed"
+   },
+   {
+    "id": "d1",
+    "on": "l1",
+    "type": "distance",
+    "value": 50
+   },
+   {
+    "id": "d2",
+    "on": "l2",
+    "type": "distance",
+    "value": 10
+   },
+   {
+    "id": "d3",
+    "on": "l3",
+    "type": "distance",
+    "value": 30
+   },
+   {
+    "id": "d4",
+    "on": "l4",
+    "type": "distance",
+    "value": 20
+   },
+   {
+    "a": "p1",
+    "b": "p7",
+    "id": "d5",
+    "type": "distance_x",
+    "value": 30
+   },
+   {
+    "a": "p1",
+    "b": "p7",
+    "id": "d6",
+    "type": "distance_y",
+    "value": 5
+   },
+   {
+    "id": "d7",
+    "on": "c1",
+    "type": "diameter",
+    "value": 6
+   }
+  ],
+  "entities": [
+   {
+    "a": "p1",
+    "b": "p2",
+    "id": "l1",
+    "type": "line"
+   },
+   {
+    "a": "p2",
+    "b": "p3",
+    "id": "l2",
+    "type": "line"
+   },
+   {
+    "a": "p3",
+    "b": "p4",
+    "id": "l3",
+    "type": "line"
+   },
+   {
+    "a": "p4",
+    "b": "p5",
+    "id": "l4",
+    "type": "line"
+   },
+   {
+    "a": "p5",
+    "b": "p6",
+    "id": "l5",
+    "type": "line"
+   },
+   {
+    "a": "p6",
+    "b": "p1",
+    "id": "l6",
+    "type": "line"
+   },
+   {
+    "centre": "p7",
+    "id": "c1",
+    "r": 3,
+    "type": "circle"
+   }
+  ],
+  "plane": "flat",
+  "points": {
+   "p1": [
+    0,
+    0
+   ],
+   "p2": [
+    40,
+    0
+   ],
+   "p3": [
+    40,
+    10
+   ],
+   "p4": [
+    10,
+    10
+   ],
+   "p5": [
+    10,
+    30
+   ],
+   "p6": [
+    0,
+    30
+   ],
+   "p7": [
+    30,
+    5
+   ]
+  }
+ },
+ "wider_answer": {
+  "conflicts": [],
+  "dof": 0,
+  "free": [],
+  "points": {
+   "p1": [
+    -1.3916725024100403e-10,
+    1.438890963300384e-11
+   ],
+   "p2": [
+    49.999999999754806,
+    2.7319807202106294e-11
+   ],
+   "p3": [
+    49.999999999667324,
+    10.000000000038794
+   ],
+   "p4": [
+    19.999999999605024,
+    10.000000000048047
+   ],
+   "p5": [
+    19.99999999957264,
+    30.00000000005453
+   ],
+   "p6": [
+    -1.5049330151355335e-10,
+    30.000000000057863
+   ],
+   "p7": [
+    29.999999999849507,
+    5.000000000015118
+   ]
+  },
+  "radii": {
+   "c1": 3.0
+  },
+  "state": "exact",
+  "words": "Every point is held in place: this sketch is completely defined."
+ }
+}

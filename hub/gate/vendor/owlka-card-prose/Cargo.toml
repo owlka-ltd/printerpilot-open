@@ -1,0 +1,17 @@
+[package]
+name = "owlka-card-prose"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka card-prose ENGINE (T2 leaf): the merged card_writer + prose modules (Sonnet grandma-prose writer + deterministic floor/shippability/menu prose + grade/regenerate loop). Owns WRITER_MODELS. Breaks the card_writer<->prose cross-crate cycle."
+
+[dependencies]
+owlka-spawn = { path = "../owlka-spawn" }
+owlka-vocab = { path = "../owlka-vocab" }
+owlka-llm-spawn = { path = "../owlka-llm-spawn" }
+owlka-card-grader = { path = "../owlka-card-grader" }
+owlka-risk-classifier = { path = "../owlka-risk-classifier" }
+owlka-context-brief = { path = "../owlka-context-brief" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }

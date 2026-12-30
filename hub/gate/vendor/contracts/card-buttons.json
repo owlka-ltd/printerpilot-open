@@ -1,0 +1,49 @@
+{
+  "contract_version": 1,
+  "what_this_is": [
+    "The card's BUTTON NAMES. The buttons are drawn by the CLIENTS — the iPhone",
+    "app's AskCardView and the desktop mirror's AskCards.tsx. The card BODY that",
+    "tells the reader which button to tap is written on the MAC, in the Rust",
+    "crate owlka-card-prose. Those are two different programs, and until",
+    "2026-08-12 they were coupled only by having been typed the same way twice."
+  ],
+  "why_it_exists": [
+    "A button was once renamed on the phone while the Mac went on writing the old",
+    "name into its card sentences, so a card told the reader to tap a button that",
+    "was not there. No new build of the phone could have fixed it.",
+    "",
+    "A value one side writes and the other reads needs something that fails when",
+    "the two disagree."
+  ],
+  "what_is_enforced_and_where": {
+    "desktop_rust": "owlka_vocab::buttons is the ONE definition. Every card sentence interpolates it. `card_buttons_contract_matches_the_constants` fails the desktop build if this file and those constants disagree, and `no_card_prose_string_names_a_retired_button` fails it if any shipped sentence types a retired name by hand.",
+    "desktop_mirror": "src/mirror/cardButtons.test.ts reads this file and fails the frontend build if AskCards.tsx renders a name that is not in it.",
+    "ios": "NOT ENFORCED. The iOS repo commits no copy of this file and asserts nothing about it, exactly as contracts/IOS-BRIEF.md records for the wire-reply contract. Carrying a change across the repo boundary is a manual, unchecked step. What this file buys is that the dependency is a named, reviewable artifact in both repos instead of a phrase nobody knew was load-bearing."
+  },
+  "how_to_change_it": [
+    "1. Change owlka_vocab::buttons.",
+    "2. Change this file to match (step 1 fails the build until you do).",
+    "3. Change src/mirror/AskCards.tsx (step 2's vitest fails until you do).",
+    "4. Change TerminalApp/Views/AskCardView.swift in the iOS repo, in the same",
+    "   wave, and copy this file into TerminalAppTests/ beside",
+    "   desktop_reply_shapes.json. Steps 1-3 are enforced; step 4 is NOT.",
+    "   Nothing reddens if you skip it, which is why it is written down here."
+  ],
+  "buttons": {
+    "explain": {
+      "label": "Explain this",
+      "capped_label": "Explained 3 times",
+      "verb": "explain",
+      "role": null,
+      "note": "Client-side affordance. The wire strips the `discuss` option role and adds no new one — an unknown role decodes to .unknown on iOS and flips the whole card read-only (DF-2, GC-6). The card prose names this label when it points the reader at the button."
+    },
+    "approve": { "label": "Yes, go ahead", "role": "approve" },
+    "decline": { "label": "No, don't do this", "role": "deny" },
+    "snooze": { "label": "Decide later", "verb": "snooze", "role": null }
+  },
+  "ios_decodable_option_roles": ["approve", "approve_always", "deny", "custom"],
+  "ios_decodable_option_roles_note": "The wire mirror of the iOS AskOptionRole enum (build 29). An option role OUTSIDE this set decodes to .unknown on the phone, which flips the card read-only and hides its buttons. 'discuss' is deliberately absent: the Discuss/Explain affordance is client-side (see buttons.explain.note); it survives only as the wire VERB action:'discuss'. Desktop Rust pins owlka_vocab::buttons::IOS_DECODABLE_OPTION_ROLES to this list; OptionRole has no variant outside it, and the wire floor (owlka_ask_store::envelope) drops 'discuss' and floors unknown roles to 'custom'.",
+  "retired": {
+    "Discuss this": "Renamed to 'Explain this' 2026-08-09 (owner order). Card prose must never name it. Still accepted as a WIRE VERB (`discuss`) so a phone that has not shipped the relabel behaves exactly as it does today — the retirement is of the NAME, not of the verb."
+  }
+}

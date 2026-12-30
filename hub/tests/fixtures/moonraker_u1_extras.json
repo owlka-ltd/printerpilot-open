@@ -1,0 +1,712 @@
+{
+ "objects_list": [
+  "gcode",
+  "webhooks",
+  "exception_manager",
+  "configfile",
+  "mcu",
+  "mcu e0",
+  "mcu e1",
+  "mcu e2",
+  "mcu e3",
+  "gcode_move",
+  "print_stats",
+  "gcode_macro _PL_SAVE_VARIABLE",
+  "virtual_sdcard",
+  "pause_resume",
+  "display_status",
+  "gcode_macro M600",
+  "gcode_macro T4",
+  "gcode_macro T5",
+  "gcode_macro T6",
+  "gcode_macro T7",
+  "gcode_macro T8",
+  "gcode_macro T9",
+  "gcode_macro T10",
+  "gcode_macro T11",
+  "gcode_macro T12",
+  "gcode_macro T13",
+  "gcode_macro T14",
+  "gcode_macro T15",
+  "gcode_macro T16",
+  "gcode_macro T17",
+  "gcode_macro T18",
+  "gcode_macro T19",
+  "gcode_macro T20",
+  "gcode_macro T21",
+  "gcode_macro T22",
+  "gcode_macro T23",
+  "gcode_macro T24",
+  "gcode_macro T25",
+  "gcode_macro T26",
+  "gcode_macro T27",
+  "gcode_macro T28",
+  "gcode_macro T29",
+  "gcode_macro T30",
+  "gcode_macro T31",
+  "gcode_macro MOVE_TO_DISCARD_FILAMENT_POSITION",
+  "gcode_macro SHAPER_CALIBRATE",
+  "gcode_macro PRINT_START",
+  "gcode_macro PRINT_PRESTART_CHECK",
+  "gcode_macro PRINT_END",
+  "gcode_macro CANCEL_PRINT",
+  "gcode_macro INNER_PAUSE",
+  "gcode_macro INNER_RESUME",
+  "gcode_macro SET_PAUSE_NEXT_LAYER",
+  "gcode_macro SET_PAUSE_AT_LAYER",
+  "gcode_macro SET_PRINT_STATS_INFO",
+  "gcode_macro _CLIENT_EXTRUDE",
+  "gcode_macro _CLIENT_RETRACT",
+  "gcode_macro INNER_FILAMENT_UNLOAD",
+  "gcode_macro AUTO_FEEDING",
+  "gcode_macro AUTO_FEEDING_PREHEAT",
+  "gcode_macro MANUAL_FEEDING",
+  "gcode_macro FEEDING_RUNOUT_EVENT_HANDLE",
+  "gcode_macro ROUGHLY_CLEAN_NOZZLE",
+  "gcode_macro ROUGHLY_CLEAN_NOZZLE_WITH_DISCARD",
+  "gcode_macro FINELY_CLEAN_NOZZLE_STAGE_1",
+  "gcode_macro FINELY_CLEAN_NOZZLE_STAGE_2",
+  "gcode_macro SM_PRINT_CHECK_SWITCH_EXTRUDER",
+  "gcode_macro SM_PRINT_EXTRUDER_PREHEAT",
+  "gcode_macro SM_PRINT_AUTO_FEED",
+  "gcode_macro SM_PRINT_END_AUTO_UNLOAD_FILAMENT",
+  "gcode_macro SM_PRINT_START_LINE",
+  "gcode_macro SM_PRINT_START_LINE_EXTRUDER_0",
+  "gcode_macro SM_PRINT_START_LINE_EXTRUDER_1",
+  "gcode_macro SM_PRINT_START_LINE_EXTRUDER_2",
+  "gcode_macro SM_PRINT_START_LINE_EXTRUDER_3",
+  "gcode_macro INNER_ROUGHLY_CLEAN_NOZZLE_BASE_DISCARD",
+  "gcode_macro INNER_DISCARD_FILAMENT_BASE_DISCARD",
+  "gcode_macro INNER_CUTOFF_BASE_DISCARD",
+  "gcode_macro INNER_FLUSH_FILAMENT",
+  "gcode_macro INNER_MANUAL_FEED_STAGE_PREPARE",
+  "gcode_macro INNER_MANUAL_FEED_STAGE_EXTRUDE",
+  "gcode_macro INNER_MANUAL_FEED_STAGE_FLUSH",
+  "gcode_macro INNER_MANUAL_FEED_STAGE_FINISH",
+  "gcode_macro INNER_MANUAL_FEED_STAGE_CANCEL",
+  "gcode_macro INNER_FLOW_MEASURE_END_BASE_DISCARD",
+  "gcode_macro INNER_FLOW_CALIB_END_BASE_DISCARD",
+  "gcode_macro INNER_PREEXTRUDE_FILAMENT",
+  "gcode_macro INNER_DETECT_NOZZLE_STAGE_1",
+  "gcode_macro INNER_DETECT_NOZZLE_STAGE_2",
+  "gcode_macro CONTROL_EXTRUDE_ACTION",
+  "gcode_macro CONTROL_RETRACT_ACTION",
+  "gcode_macro FEED_HANG_NEUTRAL",
+  "gcode_macro AUTO_FEEDING_BATCH",
+  "exclude_object",
+  "print_task_config",
+  "mqtt",
+  "timelapse",
+  "filament_detect",
+  "resonance_tester",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_PRESTART",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_PREHOMING",
+  "gcode_macro _DETECT_PLATE",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_PREHEAT",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_HEAT_T0",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_HEAT_T1",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_HEAT_T2",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_HEAT_T3",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_AUTO_CLEAN_T0",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_AUTO_CLEAN_T1",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_AUTO_CLEAN_T2",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_AUTO_CLEAN_T3",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_MANUAL_CLEAN_T0",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_MANUAL_CLEAN_T1",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_MANUAL_CLEAN_T2",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_MANUAL_CLEAN_T3",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_WAIT_COOL_T0",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_WAIT_COOL_T1",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_WAIT_COOL_T2",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_WAIT_COOL_T3",
+  "gcode_macro EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_ALL",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_T0",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_T1",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_T2",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_T3",
+  "gcode_macro _EXTRUDER_OFFSET_ACTION_EXIT",
+  "gcode_macro XYZ_OFFSET_CALIBRATE",
+  "gcode_macro XYZ_OFFSET_CALIBRATE_ALL",
+  "heaters",
+  "stepper_enable",
+  "tmc2240 stepper_x",
+  "tmc2240 stepper_y",
+  "tmc2209 stepper_z",
+  "heater_bed",
+  "temperature_sensor cavity",
+  "fan_generic cavity_fan",
+  "led cavity_led",
+  "purifier",
+  "bed_mesh",
+  "homing_precise_corexy",
+  "heater_fan power_fan",
+  "adc_current_sensor I_AD",
+  "power_loss_check",
+  "auto_screws_tilt_adjust",
+  "gcode_macro AUTO_BED_MESH_CALIBRATE",
+  "gcode_macro SHAKE_Z",
+  "gcode_macro SENSORLESS_HOME_X",
+  "gcode_macro SENSORLESS_HOME_Y",
+  "gcode_macro SENSORLESS_HOME_Z",
+  "gcode_macro _HOMING_PRECISE_COREXY_ADVANCED",
+  "gcode_macro _CLIENT_VARIABLE",
+  "tmc2209 extruder",
+  "fan",
+  "heater_fan e0_nozzle_fan",
+  "output_pin e0_heat_sw",
+  "filament_motion_sensor e0_filament",
+  "filament_entangle_detect e0_filament",
+  "extruder_offset_calibration",
+  "probe",
+  "sensor_accelerometer_identify e0_accelerometer",
+  "power_loss_check e0",
+  "tmc2209 extruder1",
+  "fan_generic e1_fan",
+  "heater_fan e1_nozzle_fan",
+  "output_pin e1_heat_sw",
+  "filament_motion_sensor e1_filament",
+  "filament_entangle_detect e1_filament",
+  "power_loss_check e1",
+  "tmc2209 extruder2",
+  "fan_generic e2_fan",
+  "heater_fan e2_nozzle_fan",
+  "output_pin e2_heat_sw",
+  "filament_motion_sensor e2_filament",
+  "filament_entangle_detect e2_filament",
+  "power_loss_check e2",
+  "tmc2209 extruder3",
+  "fan_generic e3_fan",
+  "heater_fan e3_nozzle_fan",
+  "output_pin e3_heat_sw",
+  "filament_motion_sensor e3_filament",
+  "filament_entangle_detect e3_filament",
+  "power_loss_check e3",
+  "filament_feed left",
+  "filament_feed right",
+  "gcode_macro _FILAMENT_FEED_VARIABLE",
+  "idle_timeout",
+  "filament_parameters",
+  "defect_detection",
+  "motion_report",
+  "query_endstops",
+  "system_stats",
+  "manual_probe",
+  "machine_state_manager",
+  "toolhead",
+  "extruder",
+  "extruder1",
+  "extruder2",
+  "extruder3"
+ ],
+ "exclude_query": {
+  "exclude_object": {
+   "objects": [
+    {
+     "name": "OWL_SWITCH_V3_ID_0_COPY_0",
+     "center": [
+      241.5,
+      40.5
+     ],
+     "polygon": [
+      [
+       226,
+       11
+      ],
+      [
+       228,
+       8
+      ],
+      [
+       231,
+       6
+      ],
+      [
+       252,
+       6
+      ],
+      [
+       255,
+       8
+      ],
+      [
+       256,
+       70
+      ],
+      [
+       255,
+       74
+      ],
+      [
+       251,
+       76
+      ],
+      [
+       230,
+       75
+      ],
+      [
+       227,
+       73
+      ],
+      [
+       226,
+       11
+      ]
+     ]
+    },
+    {
+     "name": "OWL_SWITCH_V3_ID_0_COPY_1",
+     "center": [
+      241.5,
+      114.5
+     ],
+     "polygon": [
+      [
+       226,
+       85
+      ],
+      [
+       228,
+       82
+      ],
+      [
+       231,
+       80
+      ],
+      [
+       252,
+       80
+      ],
+      [
+       255,
+       82
+      ],
+      [
+       256,
+       144
+      ],
+      [
+       255,
+       148
+      ],
+      [
+       251,
+       150
+      ],
+      [
+       230,
+       149
+      ],
+      [
+       227,
+       147
+      ],
+      [
+       226,
+       85
+      ]
+     ]
+    },
+    {
+     "name": "OWL_SWITCH_V3_ID_0_COPY_2",
+     "center": [
+      241.5,
+      188.5
+     ],
+     "polygon": [
+      [
+       226,
+       159
+      ],
+      [
+       228,
+       156
+      ],
+      [
+       231,
+       154
+      ],
+      [
+       252,
+       154
+      ],
+      [
+       255,
+       156
+      ],
+      [
+       256,
+       218
+      ],
+      [
+       255,
+       222
+      ],
+      [
+       251,
+       224
+      ],
+      [
+       230,
+       223
+      ],
+      [
+       227,
+       221
+      ],
+      [
+       226,
+       159
+      ]
+     ]
+    }
+   ],
+   "excluded_objects": [],
+   "current_object": "OWL_SWITCH_V3_ID_0_COPY_0",
+   "in_excluded_region": false
+  },
+  "toolhead": {
+   "homed_axes": "xyz",
+   "axis_minimum": [
+    0.0,
+    0.0,
+    -6.0,
+    0.0
+   ],
+   "axis_maximum": [
+    271.0,
+    335.0,
+    275.0,
+    0.0
+   ],
+   "print_time": 289584.635133847,
+   "stalls": 32,
+   "estimated_print_time": 289582.582302225,
+   "extruder": "extruder1",
+   "position": [
+    255.43284371623392,
+    18.70858490541241,
+    4.728846314438387,
+    132762.37097019973
+   ],
+   "max_velocity": 500.0,
+   "max_accel": 6000.0,
+   "minimum_cruise_ratio": 0.5,
+   "square_corner_velocity": 8.0
+  },
+  "motion_report": {
+   "live_position": [
+    244.68265601007437,
+    36.058397199252866,
+    4.730926402738745,
+    132753.19778259943
+   ],
+   "live_velocity": 150.39928333333333,
+   "live_extruder_velocity": 4.988908958593306,
+   "steppers": [
+    "extruder",
+    "extruder1",
+    "extruder2",
+    "extruder3",
+    "stepper_x",
+    "stepper_y",
+    "stepper_z"
+   ],
+   "trapq": [
+    "extruder",
+    "extruder1",
+    "extruder2",
+    "extruder3",
+    "toolhead"
+   ]
+  },
+  "gcode_move": {
+   "speed_factor": 1.0,
+   "speed": 9023.957,
+   "extrude_factor": 1.0,
+   "absolute_coordinates": true,
+   "absolute_extrude": false,
+   "homing_origin": [
+    -0.11715628376608755,
+    -0.06541509458759265,
+    -0.04159999999999986,
+    0.0
+   ],
+   "position": [
+    255.43284371623392,
+    18.70858490541241,
+    4.6084000000000005,
+    132762.37097019973
+   ],
+   "gcode_position": [
+    255.55,
+    18.774,
+    4.65,
+    488.63558000096236
+   ]
+  },
+  "fan": {
+   "speed": 1.0,
+   "rpm": 8218.577148608201
+  }
+ },
+ "sensors": {
+  "temperature_sensor cavity": {
+   "temperature": 41.0,
+   "measured_min_temp": 25.0,
+   "measured_max_temp": 47.0
+  },
+  "fan_generic cavity_fan": {
+   "speed": 0.6980392156862745,
+   "rpm": 2457.286432172304
+  },
+  "heater_fan power_fan": {
+   "speed": 0.6,
+   "rpm": null
+  },
+  "heater_fan e0_nozzle_fan": {
+   "speed": 0.75,
+   "rpm": 17751.30973571749
+  },
+  "fan_generic e1_fan": {
+   "speed": 1.0,
+   "rpm": 8218.577148608201
+  },
+  "heater_fan e1_nozzle_fan": {
+   "speed": 0.75,
+   "rpm": 16356.818556967479
+  },
+  "fan_generic e2_fan": {
+   "speed": 0.0,
+   "rpm": 0.0
+  },
+  "heater_fan e2_nozzle_fan": {
+   "speed": 0.75,
+   "rpm": 17601.35227810494
+  },
+  "fan_generic e3_fan": {
+   "speed": 0.0,
+   "rpm": 0.0
+  },
+  "heater_fan e3_nozzle_fan": {
+   "speed": 0.0,
+   "rpm": 0.0
+  }
+ },
+ "files_list": [
+  {
+   "path": "27x_Owl_Buckle_v3_tower_8h35m.gcode",
+   "modified": 1750797834.2780068,
+   "size": 20131209,
+   "permissions": "rw"
+  },
+  {
+   "path": "27x_Owl_Buckle_v2_016_ironed_interlock_19h.gcode",
+   "modified": 1750764121.0512357,
+   "size": 44520067,
+   "permissions": "rw"
+  },
+  {
+   "path": "27x_Owl_Buckle_v2_020_ironed_interlock_12h.gcode",
+   "modified": 1750764110.870407,
+   "size": 31419845,
+   "permissions": "rw"
+  },
+  {
+   "path": "27x_Owl_Buckle_4colour_U1_6h55m.gcode",
+   "modified": 1750732831.284762,
+   "size": 14468431,
+   "permissions": "rw"
+  },
+  {
+   "path": "34x_RodAndPeg_2colour_U1_3h44m.gcode",
+   "modified": 1750663092.4986668,
+   "size": 19003833,
+   "permissions": "rw"
+  },
+  {
+   "path": "2x_Wyverns_60pct_107mm_U1.gcode",
+   "modified": 1750609606.7052774,
+   "size": 48425682,
+   "permissions": "rw"
+  }
+ ],
+ "history": {
+  "count": 6,
+  "jobs": [
+   {
+    "job_id": "000196",
+    "user": "No User",
+    "filename": "27x_Owl_Buckle_v3_tower_8h35m.gcode",
+    "status": "in_progress",
+    "start_time": 1750798125.612815,
+    "end_time": null,
+    "print_duration": 0.0,
+    "total_duration": 0.02214945899322629,
+    "filament_used": 0.0,
+    "metadata": {
+     "size": 20131209,
+     "slicer": "OrcaSlicer",
+     "layer_count": 47,
+     "estimated_time": 35017
+    },
+    "auxiliary_data": [],
+    "exists": true
+   },
+   {
+    "job_id": "000195",
+    "user": "_TRUSTED_USER_",
+    "filename": "27x_Owl_Buckle_v2_020_ironed_interlock_12h.gcode",
+    "status": "completed",
+    "start_time": 1750764215.6309333,
+    "end_time": 1750797788.4981158,
+    "print_duration": 43945.331234247045,
+    "total_duration": 44146.76681863403,
+    "filament_used": 87556.18338011595,
+    "metadata": {
+     "size": 31419845,
+     "slicer": "OrcaSlicer",
+     "layer_count": 47,
+     "estimated_time": 43101
+    },
+    "auxiliary_data": [],
+    "exists": true
+   },
+   {
+    "job_id": "000194",
+    "user": "No User",
+    "filename": "27x_Owl_Buckle_4colour_U1_6h55m.gcode",
+    "status": "completed",
+    "start_time": 1750732911.1028612,
+    "end_time": 1750761717.6728895,
+    "print_duration": 26019.200408698,
+    "total_duration": 46824.67112736899,
+    "filament_used": 80471.1756035045,
+    "metadata": {
+     "size": 14468431,
+     "slicer": "OrcaSlicer",
+     "layer_count": 34,
+     "estimated_time": 25914
+    },
+    "auxiliary_data": [],
+    "exists": true
+   },
+   {
+    "job_id": "000193",
+    "user": "No User",
+    "filename": "34x_RodAndPeg_2colour_U1_3h44m.gcode",
+    "status": "completed",
+    "start_time": 1750719226.2008915,
+    "end_time": 1750728879.4799144,
+    "print_duration": 14086.994891382987,
+    "total_duration": 14521.536869215983,
+    "filament_used": 24652.08763005698,
+    "metadata": {
+     "size": 19003833,
+     "slicer": "OrcaSlicer",
+     "layer_count": 76,
+     "estimated_time": 15098
+    },
+    "auxiliary_data": [],
+    "exists": true
+   }
+  ]
+ },
+ "gcode_store": {
+  "gcode_store": [
+   {
+    "message": "// extruder -> extruder1",
+    "time": 1750807860.6059852,
+    "type": "response"
+   },
+   {
+    "message": "// park extruder !!!",
+    "time": 1750807860.606628,
+    "type": "response"
+   },
+   {
+    "message": "// pick extruder1 !!!",
+    "time": 1750807862.3607802,
+    "type": "response"
+   }
+  ]
+ },
+ "metadata": {
+  "size": 20131209,
+  "modified": 1750797834.2780068,
+  "uuid": "00000000-0000-4000-8000-000000000001",
+  "slicer": "OrcaSlicer",
+  "slicer_version": "2.4.2",
+  "gcode_start_byte": 39216,
+  "gcode_end_byte": 20103077,
+  "layer_count": 47,
+  "object_height": 9.45,
+  "estimated_time": 35017,
+  "nozzle_diameter": 0.4,
+  "layer_height": 0.2,
+  "first_layer_height": 0.25,
+  "first_layer_extr_temp": 220.0,
+  "first_layer_bed_temp": 65.0,
+  "chamber_temp": 0.0,
+  "filament_name": "Snapmaker PLA @U1\";\"Snapmaker PLA Eco @U1\";\"Snapmaker PLA @U1\";\"Snapmaker PLA Eco @U1",
+  "filament_type": "PLA;PLA;PLA;PLA",
+  "filament_weight": [
+   152.83,
+   34.11,
+   33.56,
+   19.62
+  ],
+  "filament_colour": "#161616;#8D5AFF;#FF0000;#898989",
+  "filament_total": 80507.04,
+  "filament_weight_total": 240.12,
+  "line_width": 0.42,
+  "outer_wall_speed": 120.0,
+  "outer_wall_acceleration": 5000.0,
+  "outer_wall_speed_list": [
+   120.0
+  ],
+  "outer_wall_acceleration_list": [
+   5000.0
+  ],
+  "filament_diameter": [
+   1.75,
+   1.75,
+   1.75,
+   1.75
+  ],
+  "filament_used_mm": [
+   51242.06,
+   11435.19,
+   11251.43,
+   6578.36
+  ],
+  "filament_max_volumetric_speed": [
+   12.0,
+   12.0,
+   12.0,
+   12.0
+  ],
+  "filament_flow_ratio": [
+   0.98,
+   0.98,
+   0.98,
+   0.98
+  ],
+  "nozzle_temp": [
+   220.0,
+   220.0,
+   220.0,
+   220.0
+  ],
+  "nozzle_diameter_list": [
+   0.4,
+   0.4,
+   0.4,
+   0.4
+  ],
+  "print_sequence": "by layer",
+  "print_start_time": 1750798125.612815,
+  "job_id": "000196",
+  "filename": "27x_Owl_Buckle_v3_tower_8h35m.gcode"
+ }
+}

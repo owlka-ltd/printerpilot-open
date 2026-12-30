@@ -1,0 +1,56 @@
+{
+ "curated": true,
+ "index": {
+  "items": 7,
+  "sources": [
+   "printables"
+  ],
+  "stale": false,
+  "updated_at": "2026-10-13T10:00:00+00:00"
+ },
+ "overview": "Two camps.",
+ "picks": [
+  {
+   "category": "Toys & Games / Other Toys & Games",
+   "designer": "alice",
+   "direction": "d",
+   "downloads": 16000,
+   "id": "printables:1",
+   "likes": 10,
+   "listed_for": "",
+   "listed_hours": null,
+   "profiles": [],
+   "reason": "r1",
+   "site": "printables",
+   "summary": "Print in place articulated dragon",
+   "thumb_url": "https://media.printables.com/1.jpg",
+   "time_note": "No print time listed. It is known once sliced for your printer.",
+   "title": "Flexi Dragon",
+   "url": "https://www.printables.com/model/1-x"
+  },
+  {
+   "category": "Art / Sculptures",
+   "designer": "cara",
+   "direction": "d",
+   "downloads": 100,
+   "id": "printables:4",
+   "likes": 10,
+   "listed_for": "",
+   "listed_hours": null,
+   "profiles": [],
+   "reason": "r4",
+   "site": "printables",
+   "summary": "Static low poly dragon head for the shelf",
+   "thumb_url": "https://media.printables.com/4.jpg",
+   "time_note": "No print time listed. It is known once sliced for your printer.",
+   "title": "Low Poly Dragon Bust",
+   "url": "https://www.printables.com/model/4-x"
+  }
+ ],
+ "question": "",
+ "reason": "",
+ "stage": 1,
+ "terms": [
+  "flexi dragon"
+ ]
+}

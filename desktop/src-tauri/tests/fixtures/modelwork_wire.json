@@ -1,0 +1,4391 @@
+{
+ "edit": {
+  "second_stretch_zone": {
+   "body": {
+    "frame": "plate",
+    "model": {
+     "detail": "3MF file, 3 MB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-d1ecff78bc1c",
+     "kind": "model",
+     "location": "folder",
+     "name": "Garden gnome (edited)",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/Garden gnome (edited) 2.3mf",
+     "source_site": "PrinterPilot",
+     "updated_at": "2025-07-25T20:16:43Z"
+    },
+    "notes": [],
+    "report": {
+     "all_watertight": true,
+     "bbox_plate_mm": {
+      "max": [
+       188.0,
+       209.324,
+       12.361
+      ],
+      "min": [
+       68.0,
+       46.676,
+       0.0
+      ],
+      "size": [
+       120.0,
+       162.648,
+       12.361
+      ]
+     },
+     "colours_used": {
+      "1": {
+       "area_plate_mm2": 15995.46,
+       "colour": "#FFFFFF",
+       "triangles": 131860
+      },
+      "2": {
+       "area_plate_mm2": 10563.6,
+       "colour": "#BDA071",
+       "triangles": 48121
+      },
+      "3": {
+       "area_plate_mm2": 504.83,
+       "colour": "#FF0000",
+       "triangles": 17202
+      },
+      "4": {
+       "area_plate_mm2": 316.56,
+       "colour": "#008000",
+       "triangles": 11253
+      }
+     },
+     "filament_colours": [
+      "#FFFFFF",
+      "#BDA071",
+      "#FF0000",
+      "#008000"
+     ],
+     "file": "Garden gnome (edited)",
+     "format": "3mf",
+     "frame": "plate",
+     "notes": [],
+     "part_count": 15,
+     "parts": [
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         188.0,
+         209.324,
+         6.94
+        ],
+        "min": [
+         68.0,
+         46.676,
+         0.0
+        ],
+        "size": [
+         120.0,
+         162.648,
+         6.94
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 13859.21,
+         "colour": "#FFFFFF",
+         "triangles": 63143
+        },
+        "2": {
+         "area_plate_mm2": 10563.6,
+         "colour": "#BDA071",
+         "triangles": 48121
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 1,
+       "name": "Lebkuchenmann v4-SOLID-1",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 24422.81,
+       "triangles": 111264,
+       "volume_plate_mm3": 67314.943,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         143.173,
+         183.302,
+         12.361
+        ],
+        "min": [
+         133.053,
+         173.182,
+         6.94
+        ],
+        "size": [
+         10.12,
+         10.12,
+         5.422
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 265.78,
+         "colour": "#FFFFFF",
+         "triangles": 11636
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 2,
+       "name": "Lebkuchenmann v4-SOLID-2",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 265.78,
+       "triangles": 11636,
+       "volume_plate_mm3": 331.54,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         122.932,
+         183.302,
+         10.554
+        ],
+        "min": [
+         112.812,
+         173.182,
+         6.94
+        ],
+        "size": [
+         10.12,
+         10.12,
+         3.614
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 223.0,
+         "colour": "#FFFFFF",
+         "triangles": 11632
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 3,
+       "name": "Lebkuchenmann v4-SOLID-3",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 223.0,
+       "triangles": 11632,
+       "volume_plate_mm3": 221.027,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         110.921,
+         75.95,
+         8.096
+        ],
+        "min": [
+         90.066,
+         62.278,
+         6.94
+        ],
+        "size": [
+         20.855,
+         13.672,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 191.21,
+         "colour": "#FFFFFF",
+         "triangles": 6168
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 4,
+       "name": "Lebkuchenmann v4-SOLID-4",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 191.21,
+       "triangles": 6168,
+       "volume_plate_mm3": 78.454,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         169.663,
+         70.449,
+         8.096
+        ],
+        "min": [
+         148.73,
+         56.401,
+         6.94
+        ],
+        "size": [
+         20.933,
+         14.048,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 194.03,
+         "colour": "#FFFFFF",
+         "triangles": 5638
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 5,
+       "name": "Lebkuchenmann v4-SOLID-5",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 194.03,
+       "triangles": 5638,
+       "volume_plate_mm3": 79.645,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         130.636,
+         136.314,
+         8.096
+        ],
+        "min": [
+         125.364,
+         129.085,
+         6.94
+        ],
+        "size": [
+         5.271,
+         7.229,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 29.9,
+         "colour": "#FFFFFF",
+         "triangles": 93
+        },
+        "4": {
+         "area_plate_mm2": 47.68,
+         "colour": "#008000",
+         "triangles": 5797
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 6,
+       "name": "Lebkuchenmann v4-SOLID-6",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 77.58,
+       "triangles": 5890,
+       "volume_plate_mm3": 33.212,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         143.679,
+         164.851,
+         8.096
+        ],
+        "min": [
+         112.163,
+         152.22,
+         6.94
+        ],
+        "size": [
+         31.516,
+         12.632,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 160.8,
+         "colour": "#FFFFFF",
+         "triangles": 200
+        },
+        "3": {
+         "area_plate_mm2": 233.63,
+         "colour": "#FF0000",
+         "triangles": 5174
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 7,
+       "name": "Lebkuchenmann v4-SOLID-7",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 394.43,
+       "triangles": 5374,
+       "volume_plate_mm3": 180.062,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         90.077,
+         140.088,
+         8.096
+        ],
+        "min": [
+         81.934,
+         121.713,
+         6.94
+        ],
+        "size": [
+         8.143,
+         18.375,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 154.13,
+         "colour": "#FFFFFF",
+         "triangles": 9856
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 8,
+       "name": "Lebkuchenmann v4-SOLID-8",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 154.13,
+       "triangles": 9856,
+       "volume_plate_mm3": 62.934,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         165.934,
+         75.95,
+         8.096
+        ],
+        "min": [
+         145.079,
+         62.278,
+         6.94
+        ],
+        "size": [
+         20.855,
+         13.672,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 191.23,
+         "colour": "#FFFFFF",
+         "triangles": 7072
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 9,
+       "name": "Lebkuchenmann v4-SOLID-9",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 191.23,
+       "triangles": 7072,
+       "volume_plate_mm3": 78.468,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         107.27,
+         70.449,
+         8.096
+        ],
+        "min": [
+         86.337,
+         56.401,
+         6.94
+        ],
+        "size": [
+         20.933,
+         14.048,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 194.02,
+         "colour": "#FFFFFF",
+         "triangles": 6756
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 10,
+       "name": "Lebkuchenmann v4-SOLID-10",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 194.02,
+       "triangles": 6756,
+       "volume_plate_mm3": 79.639,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         133.783,
+         123.302,
+         8.096
+        ],
+        "min": [
+         122.217,
+         111.736,
+         6.94
+        ],
+        "size": [
+         11.566,
+         11.566,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 90.26,
+         "colour": "#FFFFFF",
+         "triangles": 186
+        },
+        "3": {
+         "area_plate_mm2": 135.6,
+         "colour": "#FF0000",
+         "triangles": 6014
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 11,
+       "name": "Lebkuchenmann v4-SOLID-11",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 225.86,
+       "triangles": 6200,
+       "volume_plate_mm3": 100.769,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         125.782,
+         138.845,
+         8.096
+        ],
+        "min": [
+         115.566,
+         126.556,
+         6.94
+        ],
+        "size": [
+         10.216,
+         12.289,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 98.01,
+         "colour": "#FFFFFF",
+         "triangles": 83
+        },
+        "4": {
+         "area_plate_mm2": 134.44,
+         "colour": "#008000",
+         "triangles": 2723
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 12,
+       "name": "Lebkuchenmann v4-SOLID-12",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 232.45,
+       "triangles": 2806,
+       "volume_plate_mm3": 110.502,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         133.783,
+         105.953,
+         8.096
+        ],
+        "min": [
+         122.217,
+         94.387,
+         6.94
+        ],
+        "size": [
+         11.566,
+         11.566,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 90.26,
+         "colour": "#FFFFFF",
+         "triangles": 186
+        },
+        "3": {
+         "area_plate_mm2": 135.6,
+         "colour": "#FF0000",
+         "triangles": 6014
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 13,
+       "name": "Lebkuchenmann v4-SOLID-13",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 225.86,
+       "triangles": 6200,
+       "volume_plate_mm3": 100.769,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         174.062,
+         140.088,
+         8.096
+        ],
+        "min": [
+         165.923,
+         121.713,
+         6.94
+        ],
+        "size": [
+         8.139,
+         18.375,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 155.61,
+         "colour": "#FFFFFF",
+         "triangles": 9134
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 14,
+       "name": "Lebkuchenmann v4-SOLID-14",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 155.61,
+       "triangles": 9134,
+       "volume_plate_mm3": 63.686,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         140.434,
+         138.845,
+         8.096
+        ],
+        "min": [
+         130.218,
+         126.556,
+         6.94
+        ],
+        "size": [
+         10.216,
+         12.289,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 98.01,
+         "colour": "#FFFFFF",
+         "triangles": 77
+        },
+        "4": {
+         "area_plate_mm2": 134.44,
+         "colour": "#008000",
+         "triangles": 2733
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 15,
+       "name": "Lebkuchenmann v4-SOLID-15",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 232.45,
+       "triangles": 2810,
+       "volume_plate_mm3": 110.502,
+       "watertight": true
+      }
+     ],
+     "printing_part_count": 15,
+     "saved_by": "BambuStudio-02.08.03.66",
+     "size_looks_wrong": false,
+     "slicer_cli_would_refuse": true,
+     "slicer_version": "2.8.3.66",
+     "source_in_inches": false,
+     "surface_area_plate_mm2": 27380.45,
+     "title": "Baumschmuck Lebkuchenmann Ornament",
+     "triangles": 208436,
+     "unit": "millimeter",
+     "volume_plate_mm3": 68946.152,
+     "warnings": []
+    },
+    "steps": [
+     {
+      "axis": "z",
+      "dragged_triangles": 0,
+      "factor": 1.5,
+      "moved": [],
+      "op": "scale",
+      "part": 2,
+      "region_triangles": 11636,
+      "warnings": [],
+      "zone_plate_mm": [
+       6.93976059457834,
+       10.55421909457834
+      ]
+     }
+    ],
+    "summary": "I changed Garden gnome and saved the result as a new model in your Library; the original is untouched. out.3mf (as it sits on the plate): 15 parts, 120.0 x 162.6 x 12.4 mm, 208,436 faces. Every part is watertight. Colours: extruder 1 #FFFFFF, extruder 2 #BDA071, extruder 3 #FF0000, extruder 4 #008000. Saved by a newer Bambu Studio (2.8.3.66) than Orca's command line accepts; it needs a version stamp before slicing.",
+    "warnings": []
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "steps": [
+     {
+      "axis": "z",
+      "factor": 1.5,
+      "op": "scale",
+      "part": 2,
+      "zone": "uniform"
+     }
+    ]
+   },
+   "status": 201
+  },
+  "stretch_only": {
+   "body": {
+    "frame": "plate",
+    "model": {
+     "detail": "3MF file, 3 MB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-ee387a791abd",
+     "kind": "model",
+     "location": "folder",
+     "name": "Garden gnome (edited)",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/Garden gnome (edited).3mf",
+     "source_site": "PrinterPilot",
+     "updated_at": "2025-07-25T20:16:36Z"
+    },
+    "notes": [],
+    "report": {
+     "all_watertight": true,
+     "bbox_plate_mm": {
+      "max": [
+       188.0,
+       209.324,
+       21.614
+      ],
+      "min": [
+       68.0,
+       46.676,
+       0.0
+      ],
+      "size": [
+       120.0,
+       162.648,
+       21.614
+      ]
+     },
+     "colours_used": {
+      "1": {
+       "area_plate_mm2": 15952.68,
+       "colour": "#FFFFFF",
+       "triangles": 131860
+      },
+      "2": {
+       "area_plate_mm2": 17068.08,
+       "colour": "#BDA071",
+       "triangles": 48121
+      },
+      "3": {
+       "area_plate_mm2": 504.83,
+       "colour": "#FF0000",
+       "triangles": 17202
+      },
+      "4": {
+       "area_plate_mm2": 316.56,
+       "colour": "#008000",
+       "triangles": 11253
+      }
+     },
+     "filament_colours": [
+      "#FFFFFF",
+      "#BDA071",
+      "#FF0000",
+      "#008000"
+     ],
+     "file": "Garden gnome (edited)",
+     "format": "3mf",
+     "frame": "plate",
+     "notes": [],
+     "part_count": 15,
+     "parts": [
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         188.0,
+         209.324,
+         18.0
+        ],
+        "min": [
+         68.0,
+         46.676,
+         0.0
+        ],
+        "size": [
+         120.0,
+         162.648,
+         18.0
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 13859.21,
+         "colour": "#FFFFFF",
+         "triangles": 63143
+        },
+        "2": {
+         "area_plate_mm2": 17068.08,
+         "colour": "#BDA071",
+         "triangles": 48121
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 1,
+       "name": "Lebkuchenmann v4-SOLID-1",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 30927.29,
+       "triangles": 111264,
+       "volume_plate_mm3": 167664.424,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         143.173,
+         183.302,
+         21.614
+        ],
+        "min": [
+         133.053,
+         173.182,
+         18.0
+        ],
+        "size": [
+         10.12,
+         10.12,
+         3.614
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 223.0,
+         "colour": "#FFFFFF",
+         "triangles": 11636
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 2,
+       "name": "Lebkuchenmann v4-SOLID-2",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 223.0,
+       "triangles": 11636,
+       "volume_plate_mm3": 221.027,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         122.932,
+         183.302,
+         21.614
+        ],
+        "min": [
+         112.812,
+         173.182,
+         18.0
+        ],
+        "size": [
+         10.12,
+         10.12,
+         3.614
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 223.0,
+         "colour": "#FFFFFF",
+         "triangles": 11632
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 3,
+       "name": "Lebkuchenmann v4-SOLID-3",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 223.0,
+       "triangles": 11632,
+       "volume_plate_mm3": 221.027,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         110.921,
+         75.95,
+         19.157
+        ],
+        "min": [
+         90.066,
+         62.278,
+         18.0
+        ],
+        "size": [
+         20.855,
+         13.672,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 191.21,
+         "colour": "#FFFFFF",
+         "triangles": 6168
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 4,
+       "name": "Lebkuchenmann v4-SOLID-4",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 191.21,
+       "triangles": 6168,
+       "volume_plate_mm3": 78.454,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         169.663,
+         70.449,
+         19.157
+        ],
+        "min": [
+         148.73,
+         56.401,
+         18.0
+        ],
+        "size": [
+         20.933,
+         14.048,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 194.03,
+         "colour": "#FFFFFF",
+         "triangles": 5638
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 5,
+       "name": "Lebkuchenmann v4-SOLID-5",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 194.03,
+       "triangles": 5638,
+       "volume_plate_mm3": 79.645,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         130.636,
+         136.314,
+         19.157
+        ],
+        "min": [
+         125.364,
+         129.085,
+         18.0
+        ],
+        "size": [
+         5.271,
+         7.229,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 29.9,
+         "colour": "#FFFFFF",
+         "triangles": 93
+        },
+        "4": {
+         "area_plate_mm2": 47.68,
+         "colour": "#008000",
+         "triangles": 5797
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 6,
+       "name": "Lebkuchenmann v4-SOLID-6",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 77.58,
+       "triangles": 5890,
+       "volume_plate_mm3": 33.212,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         143.679,
+         164.851,
+         19.157
+        ],
+        "min": [
+         112.163,
+         152.22,
+         18.0
+        ],
+        "size": [
+         31.516,
+         12.632,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 160.8,
+         "colour": "#FFFFFF",
+         "triangles": 200
+        },
+        "3": {
+         "area_plate_mm2": 233.63,
+         "colour": "#FF0000",
+         "triangles": 5174
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 7,
+       "name": "Lebkuchenmann v4-SOLID-7",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 394.43,
+       "triangles": 5374,
+       "volume_plate_mm3": 180.062,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         90.077,
+         140.088,
+         19.157
+        ],
+        "min": [
+         81.934,
+         121.713,
+         18.0
+        ],
+        "size": [
+         8.143,
+         18.375,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 154.13,
+         "colour": "#FFFFFF",
+         "triangles": 9856
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 8,
+       "name": "Lebkuchenmann v4-SOLID-8",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 154.13,
+       "triangles": 9856,
+       "volume_plate_mm3": 62.934,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         165.934,
+         75.95,
+         19.157
+        ],
+        "min": [
+         145.079,
+         62.278,
+         18.0
+        ],
+        "size": [
+         20.855,
+         13.672,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 191.23,
+         "colour": "#FFFFFF",
+         "triangles": 7072
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 9,
+       "name": "Lebkuchenmann v4-SOLID-9",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 191.23,
+       "triangles": 7072,
+       "volume_plate_mm3": 78.468,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         107.27,
+         70.449,
+         19.157
+        ],
+        "min": [
+         86.337,
+         56.401,
+         18.0
+        ],
+        "size": [
+         20.933,
+         14.048,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 194.02,
+         "colour": "#FFFFFF",
+         "triangles": 6756
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 10,
+       "name": "Lebkuchenmann v4-SOLID-10",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 194.02,
+       "triangles": 6756,
+       "volume_plate_mm3": 79.639,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         133.783,
+         123.302,
+         19.157
+        ],
+        "min": [
+         122.217,
+         111.736,
+         18.0
+        ],
+        "size": [
+         11.566,
+         11.566,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 90.26,
+         "colour": "#FFFFFF",
+         "triangles": 186
+        },
+        "3": {
+         "area_plate_mm2": 135.6,
+         "colour": "#FF0000",
+         "triangles": 6014
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 11,
+       "name": "Lebkuchenmann v4-SOLID-11",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 225.86,
+       "triangles": 6200,
+       "volume_plate_mm3": 100.769,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         125.782,
+         138.845,
+         19.157
+        ],
+        "min": [
+         115.566,
+         126.556,
+         18.0
+        ],
+        "size": [
+         10.216,
+         12.289,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 98.01,
+         "colour": "#FFFFFF",
+         "triangles": 83
+        },
+        "4": {
+         "area_plate_mm2": 134.44,
+         "colour": "#008000",
+         "triangles": 2723
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 12,
+       "name": "Lebkuchenmann v4-SOLID-12",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 232.45,
+       "triangles": 2806,
+       "volume_plate_mm3": 110.502,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         133.783,
+         105.953,
+         19.157
+        ],
+        "min": [
+         122.217,
+         94.387,
+         18.0
+        ],
+        "size": [
+         11.566,
+         11.566,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 90.26,
+         "colour": "#FFFFFF",
+         "triangles": 186
+        },
+        "3": {
+         "area_plate_mm2": 135.6,
+         "colour": "#FF0000",
+         "triangles": 6014
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 13,
+       "name": "Lebkuchenmann v4-SOLID-13",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 225.86,
+       "triangles": 6200,
+       "volume_plate_mm3": 100.769,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         174.062,
+         140.088,
+         19.157
+        ],
+        "min": [
+         165.923,
+         121.713,
+         18.0
+        ],
+        "size": [
+         8.139,
+         18.375,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 155.61,
+         "colour": "#FFFFFF",
+         "triangles": 9134
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 14,
+       "name": "Lebkuchenmann v4-SOLID-14",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 155.61,
+       "triangles": 9134,
+       "volume_plate_mm3": 63.686,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         140.434,
+         138.845,
+         19.157
+        ],
+        "min": [
+         130.218,
+         126.556,
+         18.0
+        ],
+        "size": [
+         10.216,
+         12.289,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 98.01,
+         "colour": "#FFFFFF",
+         "triangles": 77
+        },
+        "4": {
+         "area_plate_mm2": 134.44,
+         "colour": "#008000",
+         "triangles": 2733
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 15,
+       "name": "Lebkuchenmann v4-SOLID-15",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 232.45,
+       "triangles": 2810,
+       "volume_plate_mm3": 110.502,
+       "watertight": true
+      }
+     ],
+     "printing_part_count": 15,
+     "saved_by": "BambuStudio-02.08.03.66",
+     "size_looks_wrong": false,
+     "slicer_cli_would_refuse": true,
+     "slicer_version": "2.8.3.66",
+     "source_in_inches": false,
+     "surface_area_plate_mm2": 33842.15,
+     "title": "Baumschmuck Lebkuchenmann Ornament",
+     "triangles": 208436,
+     "unit": "millimeter",
+     "volume_plate_mm3": 169185.12,
+     "warnings": []
+    },
+    "steps": [
+     {
+      "axis": "z",
+      "dragged_triangles": 1,
+      "factor": 9.499997218611584,
+      "moved": [
+       {
+        "index": 2,
+        "name": "Lebkuchenmann v4-SOLID-2",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 3,
+        "name": "Lebkuchenmann v4-SOLID-3",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 4,
+        "name": "Lebkuchenmann v4-SOLID-4",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 5,
+        "name": "Lebkuchenmann v4-SOLID-5",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 6,
+        "name": "Lebkuchenmann v4-SOLID-6",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 7,
+        "name": "Lebkuchenmann v4-SOLID-7",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 8,
+        "name": "Lebkuchenmann v4-SOLID-8",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 9,
+        "name": "Lebkuchenmann v4-SOLID-9",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 10,
+        "name": "Lebkuchenmann v4-SOLID-10",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 11,
+        "name": "Lebkuchenmann v4-SOLID-11",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 12,
+        "name": "Lebkuchenmann v4-SOLID-12",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 13,
+        "name": "Lebkuchenmann v4-SOLID-13",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 14,
+        "name": "Lebkuchenmann v4-SOLID-14",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 15,
+        "name": "Lebkuchenmann v4-SOLID-15",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       }
+      ],
+      "op": "scale",
+      "part": 1,
+      "region_triangles": 48121,
+      "warnings": [
+       "1 triangles of the held colours touch the stretched colour where it moved and were moved with it; the colour boundary is not level."
+      ],
+      "zone_plate_mm": [
+       3.46988029,
+       4.77108535
+      ]
+     }
+    ],
+    "summary": "I changed Garden gnome and saved the result as a new model in your Library; the original is untouched. out.3mf (as it sits on the plate): 15 parts, 120.0 x 162.6 x 21.6 mm, 208,436 faces. Every part is watertight. Colours: extruder 1 #FFFFFF, extruder 2 #BDA071, extruder 3 #FF0000, extruder 4 #008000. Saved by a newer Bambu Studio (2.8.3.66) than Orca's command line accepts; it needs a version stamp before slicing.",
+    "warnings": []
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "steps": [
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     }
+    ]
+   },
+   "status": 201
+  },
+  "topper": {
+   "body": {
+    "frame": "plate",
+    "model": {
+     "detail": "3MF file, 3 MB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-ece9afa317ca",
+     "kind": "model",
+     "location": "folder",
+     "name": "Pencil topper",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/Pencil topper.3mf",
+     "source_site": "PrinterPilot",
+     "updated_at": "2025-07-25T20:16:22Z"
+    },
+    "notes": [],
+    "report": {
+     "all_watertight": true,
+     "bbox_plate_mm": {
+      "max": [
+       188.0,
+       209.324,
+       21.614
+      ],
+      "min": [
+       68.0,
+       46.676,
+       0.0
+      ],
+      "size": [
+       120.0,
+       162.648,
+       21.614
+      ]
+     },
+     "colours_used": {
+      "1": {
+       "area_plate_mm2": 15952.68,
+       "colour": "#FFFFFF",
+       "triangles": 131862
+      },
+      "2": {
+       "area_plate_mm2": 18439.75,
+       "colour": "#BDA071",
+       "triangles": 48899
+      },
+      "3": {
+       "area_plate_mm2": 504.83,
+       "colour": "#FF0000",
+       "triangles": 17202
+      },
+      "4": {
+       "area_plate_mm2": 316.56,
+       "colour": "#008000",
+       "triangles": 11253
+      }
+     },
+     "filament_colours": [
+      "#FFFFFF",
+      "#BDA071",
+      "#FF0000",
+      "#008000"
+     ],
+     "file": "Pencil topper",
+     "format": "3mf",
+     "frame": "plate",
+     "notes": [],
+     "part_count": 15,
+     "parts": [
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         188.0,
+         209.324,
+         18.0
+        ],
+        "min": [
+         68.0,
+         46.676,
+         0.0
+        ],
+        "size": [
+         120.0,
+         162.648,
+         18.0
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 13859.21,
+         "colour": "#FFFFFF",
+         "triangles": 63145
+        },
+        "2": {
+         "area_plate_mm2": 18439.75,
+         "colour": "#BDA071",
+         "triangles": 48899
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 1,
+       "name": "Lebkuchenmann v4-SOLID-1",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 32298.96,
+       "triangles": 112044,
+       "volume_plate_mm3": 165002.584,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         143.173,
+         183.302,
+         21.614
+        ],
+        "min": [
+         133.053,
+         173.182,
+         18.0
+        ],
+        "size": [
+         10.12,
+         10.12,
+         3.614
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 223.0,
+         "colour": "#FFFFFF",
+         "triangles": 11636
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 2,
+       "name": "Lebkuchenmann v4-SOLID-2",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 223.0,
+       "triangles": 11636,
+       "volume_plate_mm3": 221.027,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         122.932,
+         183.302,
+         21.614
+        ],
+        "min": [
+         112.812,
+         173.182,
+         18.0
+        ],
+        "size": [
+         10.12,
+         10.12,
+         3.614
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 223.0,
+         "colour": "#FFFFFF",
+         "triangles": 11632
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 3,
+       "name": "Lebkuchenmann v4-SOLID-3",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 223.0,
+       "triangles": 11632,
+       "volume_plate_mm3": 221.027,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         110.921,
+         75.95,
+         19.157
+        ],
+        "min": [
+         90.066,
+         62.278,
+         18.0
+        ],
+        "size": [
+         20.855,
+         13.672,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 191.21,
+         "colour": "#FFFFFF",
+         "triangles": 6168
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 4,
+       "name": "Lebkuchenmann v4-SOLID-4",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 191.21,
+       "triangles": 6168,
+       "volume_plate_mm3": 78.454,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         169.663,
+         70.449,
+         19.157
+        ],
+        "min": [
+         148.73,
+         56.401,
+         18.0
+        ],
+        "size": [
+         20.933,
+         14.048,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 194.03,
+         "colour": "#FFFFFF",
+         "triangles": 5638
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 5,
+       "name": "Lebkuchenmann v4-SOLID-5",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 194.03,
+       "triangles": 5638,
+       "volume_plate_mm3": 79.645,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         130.636,
+         136.314,
+         19.157
+        ],
+        "min": [
+         125.364,
+         129.085,
+         18.0
+        ],
+        "size": [
+         5.271,
+         7.229,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 29.9,
+         "colour": "#FFFFFF",
+         "triangles": 93
+        },
+        "4": {
+         "area_plate_mm2": 47.68,
+         "colour": "#008000",
+         "triangles": 5797
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 6,
+       "name": "Lebkuchenmann v4-SOLID-6",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 77.58,
+       "triangles": 5890,
+       "volume_plate_mm3": 33.212,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         143.679,
+         164.851,
+         19.157
+        ],
+        "min": [
+         112.163,
+         152.22,
+         18.0
+        ],
+        "size": [
+         31.516,
+         12.632,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 160.8,
+         "colour": "#FFFFFF",
+         "triangles": 200
+        },
+        "3": {
+         "area_plate_mm2": 233.63,
+         "colour": "#FF0000",
+         "triangles": 5174
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 7,
+       "name": "Lebkuchenmann v4-SOLID-7",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 394.43,
+       "triangles": 5374,
+       "volume_plate_mm3": 180.062,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         90.077,
+         140.088,
+         19.157
+        ],
+        "min": [
+         81.934,
+         121.713,
+         18.0
+        ],
+        "size": [
+         8.143,
+         18.375,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 154.13,
+         "colour": "#FFFFFF",
+         "triangles": 9856
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 8,
+       "name": "Lebkuchenmann v4-SOLID-8",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 154.13,
+       "triangles": 9856,
+       "volume_plate_mm3": 62.934,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         165.934,
+         75.95,
+         19.157
+        ],
+        "min": [
+         145.079,
+         62.278,
+         18.0
+        ],
+        "size": [
+         20.855,
+         13.672,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 191.23,
+         "colour": "#FFFFFF",
+         "triangles": 7072
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 9,
+       "name": "Lebkuchenmann v4-SOLID-9",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 191.23,
+       "triangles": 7072,
+       "volume_plate_mm3": 78.468,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         107.27,
+         70.449,
+         19.157
+        ],
+        "min": [
+         86.337,
+         56.401,
+         18.0
+        ],
+        "size": [
+         20.933,
+         14.048,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 194.02,
+         "colour": "#FFFFFF",
+         "triangles": 6756
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 10,
+       "name": "Lebkuchenmann v4-SOLID-10",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 194.02,
+       "triangles": 6756,
+       "volume_plate_mm3": 79.639,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         133.783,
+         123.302,
+         19.157
+        ],
+        "min": [
+         122.217,
+         111.736,
+         18.0
+        ],
+        "size": [
+         11.566,
+         11.566,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 90.26,
+         "colour": "#FFFFFF",
+         "triangles": 186
+        },
+        "3": {
+         "area_plate_mm2": 135.6,
+         "colour": "#FF0000",
+         "triangles": 6014
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 11,
+       "name": "Lebkuchenmann v4-SOLID-11",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 225.86,
+       "triangles": 6200,
+       "volume_plate_mm3": 100.769,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         125.782,
+         138.845,
+         19.157
+        ],
+        "min": [
+         115.566,
+         126.556,
+         18.0
+        ],
+        "size": [
+         10.216,
+         12.289,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 98.01,
+         "colour": "#FFFFFF",
+         "triangles": 83
+        },
+        "4": {
+         "area_plate_mm2": 134.44,
+         "colour": "#008000",
+         "triangles": 2723
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 12,
+       "name": "Lebkuchenmann v4-SOLID-12",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 232.45,
+       "triangles": 2806,
+       "volume_plate_mm3": 110.502,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         133.783,
+         105.953,
+         19.157
+        ],
+        "min": [
+         122.217,
+         94.387,
+         18.0
+        ],
+        "size": [
+         11.566,
+         11.566,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 90.26,
+         "colour": "#FFFFFF",
+         "triangles": 186
+        },
+        "3": {
+         "area_plate_mm2": 135.6,
+         "colour": "#FF0000",
+         "triangles": 6014
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 13,
+       "name": "Lebkuchenmann v4-SOLID-13",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 225.86,
+       "triangles": 6200,
+       "volume_plate_mm3": 100.769,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         174.062,
+         140.088,
+         19.157
+        ],
+        "min": [
+         165.923,
+         121.713,
+         18.0
+        ],
+        "size": [
+         8.139,
+         18.375,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 155.61,
+         "colour": "#FFFFFF",
+         "triangles": 9134
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 14,
+       "name": "Lebkuchenmann v4-SOLID-14",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 155.61,
+       "triangles": 9134,
+       "volume_plate_mm3": 63.686,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         140.434,
+         138.845,
+         19.157
+        ],
+        "min": [
+         130.218,
+         126.556,
+         18.0
+        ],
+        "size": [
+         10.216,
+         12.289,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 98.01,
+         "colour": "#FFFFFF",
+         "triangles": 77
+        },
+        "4": {
+         "area_plate_mm2": 134.44,
+         "colour": "#008000",
+         "triangles": 2733
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 15,
+       "name": "Lebkuchenmann v4-SOLID-15",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 232.45,
+       "triangles": 2810,
+       "volume_plate_mm3": 110.502,
+       "watertight": true
+      }
+     ],
+     "printing_part_count": 15,
+     "saved_by": "BambuStudio-02.08.03.66",
+     "size_looks_wrong": false,
+     "slicer_cli_would_refuse": true,
+     "slicer_version": "2.8.3.66",
+     "source_in_inches": false,
+     "surface_area_plate_mm2": 35213.82,
+     "title": "Baumschmuck Lebkuchenmann Ornament",
+     "triangles": 209216,
+     "unit": "millimeter",
+     "volume_plate_mm3": 166523.28,
+     "warnings": []
+    },
+    "steps": [
+     {
+      "axis": "z",
+      "dragged_triangles": 1,
+      "factor": 9.499997218611584,
+      "moved": [
+       {
+        "index": 2,
+        "name": "Lebkuchenmann v4-SOLID-2",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 3,
+        "name": "Lebkuchenmann v4-SOLID-3",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 4,
+        "name": "Lebkuchenmann v4-SOLID-4",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 5,
+        "name": "Lebkuchenmann v4-SOLID-5",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 6,
+        "name": "Lebkuchenmann v4-SOLID-6",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 7,
+        "name": "Lebkuchenmann v4-SOLID-7",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 8,
+        "name": "Lebkuchenmann v4-SOLID-8",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 9,
+        "name": "Lebkuchenmann v4-SOLID-9",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 10,
+        "name": "Lebkuchenmann v4-SOLID-10",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 11,
+        "name": "Lebkuchenmann v4-SOLID-11",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 12,
+        "name": "Lebkuchenmann v4-SOLID-12",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 13,
+        "name": "Lebkuchenmann v4-SOLID-13",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 14,
+        "name": "Lebkuchenmann v4-SOLID-14",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       },
+       {
+        "index": 15,
+        "name": "Lebkuchenmann v4-SOLID-15",
+        "shift_object_mm": 7.6499974967504265,
+        "shift_plate_mm": 11.060239390843321
+       }
+      ],
+      "op": "scale",
+      "part": 1,
+      "region_triangles": 48121,
+      "warnings": [
+       "1 triangles of the held colours touch the stretched colour where it moved and were moved with it; the colour boundary is not level."
+      ],
+      "zone_plate_mm": [
+       3.46988029,
+       4.77108535
+      ]
+     },
+     {
+      "added_triangles": 222,
+      "axis": "y",
+      "centre_plate_mm": [
+       128.0,
+       9.0
+      ],
+      "depth_plate_mm": 50.183471080954654,
+      "end_plate_mm": 133.8709,
+      "entry_plate_mm": 83.68742891904536,
+      "op": "hole",
+      "part": 1,
+      "removed_triangles": 208,
+      "shape": "hex",
+      "size_mm": 7.8,
+      "volume_removed_plate_mm3": 2661.839288425793,
+      "warnings": []
+     }
+    ],
+    "summary": "I changed Garden gnome and saved the result as a new model in your Library; the original is untouched. out.3mf (as it sits on the plate): 15 parts, 120.0 x 162.6 x 21.6 mm, 209,216 faces. Every part is watertight. Colours: extruder 1 #FFFFFF, extruder 2 #BDA071, extruder 3 #FF0000, extruder 4 #008000. Saved by a newer Bambu Studio (2.8.3.66) than Orca's command line accepts; it needs a version stamp before slicing.",
+    "warnings": []
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "name": "Pencil topper",
+    "steps": [
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     },
+     {
+      "at": [
+       128.0,
+       9.0
+      ],
+      "axis": "y",
+      "end_mm": 133.8709,
+      "op": "hole",
+      "part": 1,
+      "shape": "hex",
+      "size_mm": 7.8
+     }
+    ]
+   },
+   "status": 201
+  }
+ },
+ "edit_refused": {
+  "band_through_hole": {
+   "body": {
+    "fix": "Nothing was saved and your original model is untouched.",
+    "kind": "refused",
+    "reason": "There is no plain, straight stretch of Lebkuchenmann v4-SOLID-1 along z to lengthen: its widest piece with no detail in it is only 0.22 mm of its 4.44 mm. A hole cut into it counts as detail, because a band through the hole would stretch the hole's shape too. Give the band to stretch as zone=(low, high), or zone='uniform' to scale the whole thing evenly."
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "steps": [
+     {
+      "at": [
+       128.0,
+       4.0
+      ],
+      "axis": "y",
+      "end_mm": 120.0,
+      "op": "hole",
+      "part": 1,
+      "shape": "hex",
+      "size_mm": 3.0,
+      "wall_extruder": 2
+     },
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     }
+    ]
+   },
+   "status": 422
+  },
+  "both_depth_and_end": {
+   "body": {
+    "fix": "Nothing was saved and your original model is untouched.",
+    "kind": "refused",
+    "reason": "Give either how deep the hole goes or where it ends, not both and not neither."
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "steps": [
+     {
+      "at": [
+       128.0,
+       9.0
+      ],
+      "axis": "y",
+      "depth_mm": 3,
+      "end_mm": 133.8709,
+      "op": "hole",
+      "part": 1,
+      "shape": "hex",
+      "size_mm": 7.8
+     }
+    ]
+   },
+   "status": 422
+  },
+  "centre_off_part": {
+   "body": {
+    "fix": "Nothing was saved and your original model is untouched.",
+    "kind": "refused",
+    "reason": "That hole is wider than Lebkuchenmann v4-SOLID-1 itself is in that direction, so it cannot be cut into it."
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "steps": [
+     {
+      "at": [
+       900.0,
+       900.0
+      ],
+      "axis": "y",
+      "depth_mm": 5,
+      "op": "hole",
+      "part": 1,
+      "size_mm": 7.8
+     }
+    ]
+   },
+   "status": 422
+  },
+  "empty_steps": {
+   "body": {
+    "fix": "Send \"steps\": a list with one or more of {\"op\": \"scale\", ...} and {\"op\": \"hole\", ...}.",
+    "kind": "bad_request",
+    "reason": "Say what to change."
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "steps": []
+   },
+   "status": 422
+  },
+  "hole_wider_than_part": {
+   "body": {
+    "fix": "Nothing was saved and your original model is untouched.",
+    "kind": "refused",
+    "reason": "That hole is wider than Lebkuchenmann v4-SOLID-1 itself is in that direction, so it cannot be cut into it."
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "steps": [
+     {
+      "at": [
+       128.0,
+       9.0
+      ],
+      "axis": "y",
+      "end_mm": 133.8709,
+      "op": "hole",
+      "part": 1,
+      "shape": "hex",
+      "size_mm": 7.8
+     }
+    ]
+   },
+   "status": 422
+  },
+  "no_such_part": {
+   "body": {
+    "fix": "Nothing was saved and your original model is untouched.",
+    "kind": "refused",
+    "reason": "There is no part called 'nope'. Parts are: Lebkuchenmann v4-SOLID-1, Lebkuchenmann v4-SOLID-2, Lebkuchenmann v4-SOLID-3, Lebkuchenmann v4-SOLID-4, Lebkuchenmann v4-SOLID-5, Lebkuchenmann v4-SOLID-6, Lebkuchenmann v4-SOLID-7, Lebkuchenmann v4-SOLID-8, Lebkuchenmann v4-SOLID-9, Lebkuchenmann v4-SOLID-10, Lebkuchenmann v4-SOLID-11, Lebkuchenmann v4-SOLID-12, Lebkuchenmann v4-SOLID-13, Lebkuchenmann v4-SOLID-14, Lebkuchenmann v4-SOLID-15."
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "steps": [
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": "nope",
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     }
+    ]
+   },
+   "status": 422
+  },
+  "stl": {
+   "body": {
+    "fix": "Use the 3MF copy of the model.",
+    "kind": "bad_request",
+    "reason": "Only a 3MF model can be changed this way, because an STL has no separate parts or colours to keep."
+   },
+   "request": {
+    "base": {
+     "model": "m-8b74afa57151"
+    },
+    "steps": [
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     }
+    ]
+   },
+   "status": 422
+  },
+  "too_many_steps": {
+   "body": {
+    "fix": "Send fewer steps.",
+    "kind": "bad_request",
+    "reason": "That is more than 8 changes at once."
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    },
+    "steps": [
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     },
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     },
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     },
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     },
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     },
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     },
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     },
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     },
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     }
+    ]
+   },
+   "status": 422
+  },
+  "unknown_model": {
+   "body": {
+    "fix": "It may have been removed. Choose it again.",
+    "kind": "not_found",
+    "reason": "I cannot find the model to change in your Library."
+   },
+   "request": {
+    "base": {
+     "model": "m-nope"
+    },
+    "steps": [
+     {
+      "axis": "z",
+      "op": "scale",
+      "part": 1,
+      "stretch_extruder": 2,
+      "to_size_mm": 18.0
+     }
+    ]
+   },
+   "status": 404
+  }
+ },
+ "ids": {
+  "gcode": "m-e41db3b89412",
+  "ginger": "m-94dd13f6c4c7",
+  "gone": "m-4a0e77e1b60a",
+  "kitty": "m-1efad5c83c23",
+  "open": "m-34ce573d7209",
+  "stl": "m-8b74afa57151"
+ },
+ "inspect": {
+  "ginger": {
+   "body": {
+    "frame": "plate",
+    "report": {
+     "all_watertight": true,
+     "bbox_plate_mm": {
+      "max": [
+       188.0,
+       209.324,
+       10.554
+      ],
+      "min": [
+       68.0,
+       46.676,
+       0.0
+      ],
+      "size": [
+       120.0,
+       162.648,
+       10.554
+      ]
+     },
+     "colours_used": {
+      "1": {
+       "area_plate_mm2": 15952.68,
+       "colour": "#FFFFFF",
+       "triangles": 131860
+      },
+      "2": {
+       "area_plate_mm2": 10563.6,
+       "colour": "#BDA071",
+       "triangles": 48121
+      },
+      "3": {
+       "area_plate_mm2": 504.83,
+       "colour": "#FF0000",
+       "triangles": 17202
+      },
+      "4": {
+       "area_plate_mm2": 316.56,
+       "colour": "#008000",
+       "triangles": 11253
+      }
+     },
+     "filament_colours": [
+      "#FFFFFF",
+      "#BDA071",
+      "#FF0000",
+      "#008000"
+     ],
+     "file": "Garden gnome",
+     "format": "3mf",
+     "frame": "plate",
+     "notes": [],
+     "part_count": 15,
+     "parts": [
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         188.0,
+         209.324,
+         6.94
+        ],
+        "min": [
+         68.0,
+         46.676,
+         0.0
+        ],
+        "size": [
+         120.0,
+         162.648,
+         6.94
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 13859.21,
+         "colour": "#FFFFFF",
+         "triangles": 63143
+        },
+        "2": {
+         "area_plate_mm2": 10563.6,
+         "colour": "#BDA071",
+         "triangles": 48121
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 1,
+       "name": "Lebkuchenmann v4-SOLID-1",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 24422.81,
+       "triangles": 111264,
+       "volume_plate_mm3": 67314.943,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         143.173,
+         183.302,
+         10.554
+        ],
+        "min": [
+         133.053,
+         173.182,
+         6.94
+        ],
+        "size": [
+         10.12,
+         10.12,
+         3.614
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 223.0,
+         "colour": "#FFFFFF",
+         "triangles": 11636
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 2,
+       "name": "Lebkuchenmann v4-SOLID-2",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 223.0,
+       "triangles": 11636,
+       "volume_plate_mm3": 221.027,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         122.932,
+         183.302,
+         10.554
+        ],
+        "min": [
+         112.812,
+         173.182,
+         6.94
+        ],
+        "size": [
+         10.12,
+         10.12,
+         3.614
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 223.0,
+         "colour": "#FFFFFF",
+         "triangles": 11632
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 3,
+       "name": "Lebkuchenmann v4-SOLID-3",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 223.0,
+       "triangles": 11632,
+       "volume_plate_mm3": 221.027,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         110.921,
+         75.95,
+         8.096
+        ],
+        "min": [
+         90.066,
+         62.278,
+         6.94
+        ],
+        "size": [
+         20.855,
+         13.672,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 191.21,
+         "colour": "#FFFFFF",
+         "triangles": 6168
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 4,
+       "name": "Lebkuchenmann v4-SOLID-4",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 191.21,
+       "triangles": 6168,
+       "volume_plate_mm3": 78.454,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         169.663,
+         70.449,
+         8.096
+        ],
+        "min": [
+         148.73,
+         56.401,
+         6.94
+        ],
+        "size": [
+         20.933,
+         14.048,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 194.03,
+         "colour": "#FFFFFF",
+         "triangles": 5638
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 5,
+       "name": "Lebkuchenmann v4-SOLID-5",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 194.03,
+       "triangles": 5638,
+       "volume_plate_mm3": 79.645,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         130.636,
+         136.314,
+         8.096
+        ],
+        "min": [
+         125.364,
+         129.085,
+         6.94
+        ],
+        "size": [
+         5.271,
+         7.229,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 29.9,
+         "colour": "#FFFFFF",
+         "triangles": 93
+        },
+        "4": {
+         "area_plate_mm2": 47.68,
+         "colour": "#008000",
+         "triangles": 5797
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 6,
+       "name": "Lebkuchenmann v4-SOLID-6",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 77.58,
+       "triangles": 5890,
+       "volume_plate_mm3": 33.212,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         143.679,
+         164.851,
+         8.096
+        ],
+        "min": [
+         112.163,
+         152.22,
+         6.94
+        ],
+        "size": [
+         31.516,
+         12.632,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 160.8,
+         "colour": "#FFFFFF",
+         "triangles": 200
+        },
+        "3": {
+         "area_plate_mm2": 233.63,
+         "colour": "#FF0000",
+         "triangles": 5174
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 7,
+       "name": "Lebkuchenmann v4-SOLID-7",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 394.43,
+       "triangles": 5374,
+       "volume_plate_mm3": 180.062,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         90.077,
+         140.088,
+         8.096
+        ],
+        "min": [
+         81.934,
+         121.713,
+         6.94
+        ],
+        "size": [
+         8.143,
+         18.375,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 154.13,
+         "colour": "#FFFFFF",
+         "triangles": 9856
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 8,
+       "name": "Lebkuchenmann v4-SOLID-8",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 154.13,
+       "triangles": 9856,
+       "volume_plate_mm3": 62.934,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         165.934,
+         75.95,
+         8.096
+        ],
+        "min": [
+         145.079,
+         62.278,
+         6.94
+        ],
+        "size": [
+         20.855,
+         13.672,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 191.23,
+         "colour": "#FFFFFF",
+         "triangles": 7072
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 9,
+       "name": "Lebkuchenmann v4-SOLID-9",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 191.23,
+       "triangles": 7072,
+       "volume_plate_mm3": 78.468,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         107.27,
+         70.449,
+         8.096
+        ],
+        "min": [
+         86.337,
+         56.401,
+         6.94
+        ],
+        "size": [
+         20.933,
+         14.048,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 194.02,
+         "colour": "#FFFFFF",
+         "triangles": 6756
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 10,
+       "name": "Lebkuchenmann v4-SOLID-10",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 194.02,
+       "triangles": 6756,
+       "volume_plate_mm3": 79.639,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         133.783,
+         123.302,
+         8.096
+        ],
+        "min": [
+         122.217,
+         111.736,
+         6.94
+        ],
+        "size": [
+         11.566,
+         11.566,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 90.26,
+         "colour": "#FFFFFF",
+         "triangles": 186
+        },
+        "3": {
+         "area_plate_mm2": 135.6,
+         "colour": "#FF0000",
+         "triangles": 6014
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 11,
+       "name": "Lebkuchenmann v4-SOLID-11",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 225.86,
+       "triangles": 6200,
+       "volume_plate_mm3": 100.769,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         125.782,
+         138.845,
+         8.096
+        ],
+        "min": [
+         115.566,
+         126.556,
+         6.94
+        ],
+        "size": [
+         10.216,
+         12.289,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 98.01,
+         "colour": "#FFFFFF",
+         "triangles": 83
+        },
+        "4": {
+         "area_plate_mm2": 134.44,
+         "colour": "#008000",
+         "triangles": 2723
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 12,
+       "name": "Lebkuchenmann v4-SOLID-12",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 232.45,
+       "triangles": 2806,
+       "volume_plate_mm3": 110.502,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         133.783,
+         105.953,
+         8.096
+        ],
+        "min": [
+         122.217,
+         94.387,
+         6.94
+        ],
+        "size": [
+         11.566,
+         11.566,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 90.26,
+         "colour": "#FFFFFF",
+         "triangles": 186
+        },
+        "3": {
+         "area_plate_mm2": 135.6,
+         "colour": "#FF0000",
+         "triangles": 6014
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 13,
+       "name": "Lebkuchenmann v4-SOLID-13",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 225.86,
+       "triangles": 6200,
+       "volume_plate_mm3": 100.769,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         174.062,
+         140.088,
+         8.096
+        ],
+        "min": [
+         165.923,
+         121.713,
+         6.94
+        ],
+        "size": [
+         8.139,
+         18.375,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 155.61,
+         "colour": "#FFFFFF",
+         "triangles": 9134
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 14,
+       "name": "Lebkuchenmann v4-SOLID-14",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 155.61,
+       "triangles": 9134,
+       "volume_plate_mm3": 63.686,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         140.434,
+         138.845,
+         8.096
+        ],
+        "min": [
+         130.218,
+         126.556,
+         6.94
+        ],
+        "size": [
+         10.216,
+         12.289,
+         1.157
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 98.01,
+         "colour": "#FFFFFF",
+         "triangles": 77
+        },
+        "4": {
+         "area_plate_mm2": 134.44,
+         "colour": "#008000",
+         "triangles": 2733
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 15,
+       "name": "Lebkuchenmann v4-SOLID-15",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 232.45,
+       "triangles": 2810,
+       "volume_plate_mm3": 110.502,
+       "watertight": true
+      }
+     ],
+     "printing_part_count": 15,
+     "saved_by": "BambuStudio-02.08.03.66",
+     "size_looks_wrong": false,
+     "slicer_cli_would_refuse": true,
+     "slicer_version": "2.8.3.66",
+     "source_in_inches": false,
+     "surface_area_plate_mm2": 27337.67,
+     "title": "Baumschmuck Lebkuchenmann Ornament",
+     "triangles": 208436,
+     "unit": "millimeter",
+     "volume_plate_mm3": 68835.639,
+     "warnings": []
+    },
+    "summary": "base.3mf (as it sits on the plate): 15 parts, 120.0 x 162.6 x 10.6 mm, 208,436 faces. Every part is watertight. Colours: extruder 1 #FFFFFF, extruder 2 #BDA071, extruder 3 #FF0000, extruder 4 #008000. Saved by a newer Bambu Studio (2.8.3.66) than Orca's command line accepts; it needs a version stamp before slicing."
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    }
+   },
+   "status": 200
+  },
+  "kitty": {
+   "body": {
+    "frame": "plate",
+    "report": {
+     "all_watertight": true,
+     "bbox_plate_mm": {
+      "max": [
+       135.355,
+       135.355,
+       46.01
+      ],
+      "min": [
+       120.645,
+       120.645,
+       27.645
+      ],
+      "size": [
+       14.711,
+       14.711,
+       18.366
+      ]
+     },
+     "colours_used": {
+      "1": {
+       "area_plate_mm2": 170.5,
+       "colour": "#FFFFFF",
+       "triangles": 665
+      },
+      "2": {
+       "area_plate_mm2": 220.5,
+       "colour": "#F7D959",
+       "triangles": 90
+      },
+      "3": {
+       "area_plate_mm2": 216.16,
+       "colour": "#000000",
+       "triangles": 87
+      },
+      "4": {
+       "area_plate_mm2": 113.89,
+       "colour": "#FA7EC2",
+       "triangles": 88
+      }
+     },
+     "filament_colours": [
+      "#FFFFFF",
+      "#F7D959",
+      "#000000",
+      "#FA7EC2"
+     ],
+     "file": "Kitty key ring",
+     "format": "3mf",
+     "frame": "plate",
+     "notes": [
+      "Bambu Studio recorded part of this model as imported from inches (source_in_inches). The file's own placements already include that, so it was not applied a second time; the size above is the size the slicer would print."
+     ],
+     "part_count": 2,
+     "parts": [
+      {
+       "area_is_approximate": true,
+       "bbox_plate_mm": {
+        "max": [
+         135.355,
+         135.355,
+         42.355
+        ],
+        "min": [
+         120.645,
+         120.645,
+         27.645
+        ],
+        "size": [
+         14.711,
+         14.711,
+         14.711
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 114.87,
+         "colour": "#FFFFFF",
+         "triangles": 89
+        },
+        "2": {
+         "area_plate_mm2": 220.5,
+         "colour": "#F7D959",
+         "triangles": 90
+        },
+        "3": {
+         "area_plate_mm2": 216.16,
+         "colour": "#000000",
+         "triangles": 87
+        },
+        "4": {
+         "area_plate_mm2": 113.89,
+         "colour": "#FA7EC2",
+         "triangles": 88
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 1,
+       "name": "cat_like.stl",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": true,
+       "split_painted_triangles": 2,
+       "surface_area_plate_mm2": 665.4,
+       "triangles": 352,
+       "volume_plate_mm3": 1596.621,
+       "watertight": true
+      },
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         129.385,
+         128.656,
+         46.01
+        ],
+        "min": [
+         123.698,
+         127.344,
+         40.323
+        ],
+        "size": [
+         5.688,
+         1.313,
+         5.688
+        ]
+       },
+       "colour": "#FFFFFF",
+       "colours_used": {
+        "1": {
+         "area_plate_mm2": 55.63,
+         "colour": "#FFFFFF",
+         "triangles": 576
+        }
+       },
+       "extruder": 1,
+       "inconsistent_edges": 0,
+       "index": 2,
+       "name": "Generic-Torus",
+       "non_manifold_edges": 0,
+       "open_edges": 0,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 55.63,
+       "triangles": 576,
+       "volume_plate_mm3": 17.556,
+       "watertight": true
+      }
+     ],
+     "printing_part_count": 2,
+     "saved_by": "BambuStudio-02.08.03.66",
+     "size_looks_wrong": false,
+     "slicer_cli_would_refuse": true,
+     "slicer_version": "2.8.3.66",
+     "source_in_inches": true,
+     "surface_area_plate_mm2": 721.03,
+     "title": "KITTY-LIKE FIXTURE",
+     "triangles": 928,
+     "unit": "millimeter",
+     "volume_plate_mm3": 1614.177,
+     "warnings": []
+    },
+    "summary": "base.3mf (as it sits on the plate): 2 parts, 14.7 x 14.7 x 18.4 mm, 928 faces. Every part is watertight. Colours: extruder 1 #FFFFFF, extruder 2 #F7D959, extruder 3 #000000, extruder 4 #FA7EC2. Saved by a newer Bambu Studio (2.8.3.66) than Orca's command line accepts; it needs a version stamp before slicing."
+   },
+   "request": {
+    "base": {
+     "model": "m-1efad5c83c23"
+    }
+   },
+   "status": 200
+  },
+  "open": {
+   "body": {
+    "frame": "plate",
+    "report": {
+     "all_watertight": false,
+     "bbox_plate_mm": {
+      "max": [
+       10.0,
+       10.0,
+       10.0
+      ],
+      "min": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "size": [
+       10.0,
+       10.0,
+       10.0
+      ]
+     },
+     "colours_used": {
+      "unassigned": {
+       "area_plate_mm2": 500.0,
+       "colour": null,
+       "triangles": 10
+      }
+     },
+     "filament_colours": [],
+     "file": "Cube with a hole in its lid",
+     "format": "3mf",
+     "frame": "plate",
+     "notes": [],
+     "part_count": 1,
+     "parts": [
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         10.0,
+         10.0,
+         10.0
+        ],
+        "min": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "size": [
+         10.0,
+         10.0,
+         10.0
+        ]
+       },
+       "colour": null,
+       "colours_used": {
+        "unassigned": {
+         "area_plate_mm2": 500.0,
+         "colour": null,
+         "triangles": 10
+        }
+       },
+       "extruder": null,
+       "inconsistent_edges": 0,
+       "index": 1,
+       "name": "Object 1",
+       "non_manifold_edges": 0,
+       "open_edges": 4,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 500.0,
+       "triangles": 10,
+       "volume_plate_mm3": null,
+       "watertight": false
+      }
+     ],
+     "printing_part_count": 1,
+     "saved_by": null,
+     "size_looks_wrong": false,
+     "slicer_cli_would_refuse": false,
+     "slicer_version": null,
+     "source_in_inches": false,
+     "surface_area_plate_mm2": 500.0,
+     "title": null,
+     "triangles": 10,
+     "unit": "millimeter",
+     "volume_plate_mm3": null,
+     "warnings": [
+      "Object 1 is not watertight (4 open edges), so its volume is not given."
+     ]
+    },
+    "summary": "base.3mf (as it sits on the plate): 1 part, 10.0 x 10.0 x 10.0 mm, 10 faces. Some parts are not watertight. Colours: extruder unassigned (unknown colour). Object 1 is not watertight (4 open edges), so its volume is not given."
+   },
+   "request": {
+    "base": {
+     "model": "m-34ce573d7209"
+    }
+   },
+   "status": 200
+  },
+  "stl": {
+   "body": {
+    "frame": "plate",
+    "report": {
+     "all_watertight": false,
+     "bbox_plate_mm": {
+      "max": [
+       10.0,
+       10.0,
+       0.0
+      ],
+      "min": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "size": [
+       10.0,
+       10.0,
+       0.0
+      ]
+     },
+     "colours_used": {
+      "unassigned": {
+       "area_plate_mm2": 50.0,
+       "colour": null,
+       "triangles": 1
+      }
+     },
+     "filament_colours": [],
+     "file": "Little cube",
+     "format": "stl",
+     "frame": "plate",
+     "notes": [
+      "An STL file carries no unit; its numbers are taken to be millimetres."
+     ],
+     "part_count": 1,
+     "parts": [
+      {
+       "area_is_approximate": false,
+       "bbox_plate_mm": {
+        "max": [
+         10.0,
+         10.0,
+         0.0
+        ],
+        "min": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "size": [
+         10.0,
+         10.0,
+         0.0
+        ]
+       },
+       "colour": null,
+       "colours_used": {
+        "unassigned": {
+         "area_plate_mm2": 50.0,
+         "colour": null,
+         "triangles": 1
+        }
+       },
+       "extruder": null,
+       "inconsistent_edges": 0,
+       "index": 1,
+       "name": "base",
+       "non_manifold_edges": 0,
+       "open_edges": 3,
+       "printable": true,
+       "role": "normal_part",
+       "source_in_inches": false,
+       "split_painted_triangles": 0,
+       "surface_area_plate_mm2": 50.0,
+       "triangles": 1,
+       "volume_plate_mm3": null,
+       "watertight": false
+      }
+     ],
+     "printing_part_count": 1,
+     "saved_by": null,
+     "size_looks_wrong": false,
+     "slicer_cli_would_refuse": false,
+     "slicer_version": null,
+     "source_in_inches": false,
+     "surface_area_plate_mm2": 50.0,
+     "title": null,
+     "triangles": 1,
+     "unit": "millimeter",
+     "volume_plate_mm3": null,
+     "warnings": [
+      "base is not watertight (3 open edges), so its volume is not given."
+     ]
+    },
+    "summary": "base.stl (as it sits on the plate): 1 part, 10.0 x 10.0 x 0.0 mm, 1 faces. Some parts are not watertight. Colours: extruder unassigned (unknown colour). base is not watertight (3 open edges), so its volume is not given."
+   },
+   "request": {
+    "base": {
+     "model": "m-8b74afa57151"
+    }
+   },
+   "status": 200
+  }
+ },
+ "inspect_object_frame": {
+  "body": {
+   "frame": "object",
+   "report": {
+    "all_watertight": true,
+    "bbox_object_mm": {
+     "max": [
+      12.609,
+      12.609,
+      18.875
+     ],
+     "min": [
+      -12.609,
+      -12.609,
+      -12.609
+     ],
+     "size": [
+      25.218,
+      25.218,
+      31.484
+     ]
+    },
+    "colours_used": {
+     "1": {
+      "area_object_mm2": 501.05,
+      "colour": "#FFFFFF",
+      "triangles": 665
+     },
+     "2": {
+      "area_object_mm2": 647.99,
+      "colour": "#F7D959",
+      "triangles": 90
+     },
+     "3": {
+      "area_object_mm2": 635.23,
+      "colour": "#000000",
+      "triangles": 87
+     },
+     "4": {
+      "area_object_mm2": 334.69,
+      "colour": "#FA7EC2",
+      "triangles": 88
+     }
+    },
+    "filament_colours": [
+     "#FFFFFF",
+     "#F7D959",
+     "#000000",
+     "#FA7EC2"
+    ],
+    "file": "Kitty key ring",
+    "format": "3mf",
+    "frame": "object",
+    "notes": [
+     "Bambu Studio recorded part of this model as imported from inches (source_in_inches). The file's own placements already include that, so it was not applied a second time; the size above is the size the slicer would print."
+    ],
+    "part_count": 2,
+    "parts": [
+     {
+      "area_is_approximate": true,
+      "bbox_object_mm": {
+       "max": [
+        12.609,
+        12.609,
+        12.609
+       ],
+       "min": [
+        -12.609,
+        -12.609,
+        -12.609
+       ],
+       "size": [
+        25.218,
+        25.218,
+        25.218
+       ]
+      },
+      "colour": "#FFFFFF",
+      "colours_used": {
+       "1": {
+        "area_object_mm2": 337.57,
+        "colour": "#FFFFFF",
+        "triangles": 89
+       },
+       "2": {
+        "area_object_mm2": 647.99,
+        "colour": "#F7D959",
+        "triangles": 90
+       },
+       "3": {
+        "area_object_mm2": 635.23,
+        "colour": "#000000",
+        "triangles": 87
+       },
+       "4": {
+        "area_object_mm2": 334.69,
+        "colour": "#FA7EC2",
+        "triangles": 88
+       }
+      },
+      "extruder": 1,
+      "inconsistent_edges": 0,
+      "index": 1,
+      "name": "cat_like.stl",
+      "non_manifold_edges": 0,
+      "open_edges": 0,
+      "printable": true,
+      "role": "normal_part",
+      "source_in_inches": true,
+      "split_painted_triangles": 2,
+      "surface_area_object_mm2": 1955.47,
+      "triangles": 352,
+      "volume_object_mm3": 8043.62,
+      "watertight": true
+     },
+     {
+      "area_is_approximate": false,
+      "bbox_object_mm": {
+       "max": [
+        7.375,
+        1.125,
+        18.875
+       ],
+       "min": [
+        -2.375,
+        -1.125,
+        9.125
+       ],
+       "size": [
+        9.75,
+        2.25,
+        9.75
+       ]
+      },
+      "colour": "#FFFFFF",
+      "colours_used": {
+       "1": {
+        "area_object_mm2": 163.48,
+        "colour": "#FFFFFF",
+        "triangles": 576
+       }
+      },
+      "extruder": 1,
+      "inconsistent_edges": 0,
+      "index": 2,
+      "name": "Generic-Torus",
+      "non_manifold_edges": 0,
+      "open_edges": 0,
+      "printable": true,
+      "role": "normal_part",
+      "source_in_inches": false,
+      "split_painted_triangles": 0,
+      "surface_area_object_mm2": 163.48,
+      "triangles": 576,
+      "volume_object_mm3": 88.443,
+      "watertight": true
+     }
+    ],
+    "printing_part_count": 2,
+    "saved_by": "BambuStudio-02.08.03.66",
+    "size_looks_wrong": false,
+    "slicer_cli_would_refuse": true,
+    "slicer_version": "2.8.3.66",
+    "source_in_inches": true,
+    "surface_area_object_mm2": 2118.95,
+    "title": "KITTY-LIKE FIXTURE",
+    "triangles": 928,
+    "unit": "millimeter",
+    "volume_object_mm3": 8132.063,
+    "warnings": []
+   },
+   "summary": "base.3mf (as it sits on the plate): 2 parts, 14.7 x 14.7 x 18.4 mm, 928 faces. Every part is watertight. Colours: extruder 1 #FFFFFF, extruder 2 #F7D959, extruder 3 #000000, extruder 4 #FA7EC2. Saved by a newer Bambu Studio (2.8.3.66) than Orca's command line accepts; it needs a version stamp before slicing."
+  },
+  "request": {
+   "base": {
+    "model": "m-1efad5c83c23"
+   },
+   "frame": "object"
+  },
+  "status": 200
+ },
+ "inspect_refused": {
+  "file_gone": {
+   "body": {
+    "fix": "It may have been moved or deleted on your Mac. Add it to your Library again.",
+    "kind": "bad_request",
+    "reason": "The file for the model to look at is no longer there."
+   },
+   "request": {
+    "base": {
+     "model": "m-4a0e77e1b60a"
+    }
+   },
+   "status": 422
+  },
+  "no_model_named": {
+   "body": {
+    "fix": "Send {\"model\": <id from your Library>}.",
+    "kind": "bad_request",
+    "reason": "Say which model the model to look at is."
+   },
+   "request": {
+    "base": {}
+   },
+   "status": 422
+  },
+  "no_token": {
+   "body": {
+    "fix": "Pair the app with the hub again.",
+    "reason": "Not signed in."
+   },
+   "request": {
+    "base": {
+     "model": "m-1efad5c83c23"
+    }
+   },
+   "status": 401
+  },
+  "not_a_mesh": {
+   "body": {
+    "fix": "Use an STL or 3MF copy of it.",
+    "kind": "bad_request",
+    "reason": "The model to look at is a GCODE file, and I can only cut and join STL and 3MF models."
+   },
+   "request": {
+    "base": {
+     "model": "m-e41db3b89412"
+    }
+   },
+   "status": 422
+  },
+  "timeout": {
+   "body": {
+    "fix": "Use a lower-detail copy of the model.",
+    "kind": "timeout",
+    "reason": "This model was still being worked on after 0.05 seconds, so I stopped it."
+   },
+   "request": {
+    "base": {
+     "model": "m-94dd13f6c4c7"
+    }
+   },
+   "status": 422
+  },
+  "unavailable": {
+   "body": {
+    "fix": "",
+    "kind": "unavailable",
+    "reason": "Mesh work needs the macOS sandbox, which is not available on this machine, so nothing was run."
+   },
+   "request": {
+    "base": {
+     "model": "m-1efad5c83c23"
+    }
+   },
+   "status": 503
+  },
+  "unknown_model": {
+   "body": {
+    "fix": "It may have been removed. Choose it again.",
+    "kind": "not_found",
+    "reason": "I cannot find the model to look at in your Library."
+   },
+   "request": {
+    "base": {
+     "model": "m-nope"
+    }
+   },
+   "status": 404
+  }
+ },
+ "library": {
+  "body": {
+   "items": [
+    {
+     "detail": "3MF file, 4 MB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-94dd13f6c4c7",
+     "kind": "model",
+     "location": "folder",
+     "name": "Garden gnome",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/gardengnome.3mf",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "3MF file, 10 KB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-1efad5c83c23",
+     "kind": "model",
+     "location": "folder",
+     "name": "Kitty key ring",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/cat_like.3mf",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "STL file, 134 bytes. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-8b74afa57151",
+     "kind": "model",
+     "location": "folder",
+     "name": "Little cube",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/cube.stl",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "3MF file, 1 KB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-34ce573d7209",
+     "kind": "model",
+     "location": "folder",
+     "name": "Cube with a hole in its lid",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/open-top.3mf",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "G-code file, 34 bytes. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-e41db3b89412",
+     "kind": "model",
+     "location": "folder",
+     "name": "Sliced plate",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/plate.gcode",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "The file is no longer where it was kept. It may have been moved or deleted on your Mac. Removing it here does not touch any file.",
+     "id": "m-4a0e77e1b60a",
+     "kind": "model",
+     "location": "folder",
+     "name": "Model whose file is gone",
+     "updated_at": "2025-07-25T20:16:09Z"
+    }
+   ]
+  },
+  "status": 200
+ },
+ "library_after": {
+  "body": {
+   "items": [
+    {
+     "detail": "3MF file, 3 MB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-d1ecff78bc1c",
+     "kind": "model",
+     "location": "folder",
+     "name": "Garden gnome (edited)",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/Garden gnome (edited) 2.3mf",
+     "source_site": "PrinterPilot",
+     "updated_at": "2025-07-25T20:16:43Z"
+    },
+    {
+     "detail": "3MF file, 3 MB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-ee387a791abd",
+     "kind": "model",
+     "location": "folder",
+     "name": "Garden gnome (edited)",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/Garden gnome (edited).3mf",
+     "source_site": "PrinterPilot",
+     "updated_at": "2025-07-25T20:16:36Z"
+    },
+    {
+     "detail": "3MF file, 3 MB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-ece9afa317ca",
+     "kind": "model",
+     "location": "folder",
+     "name": "Pencil topper",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/Pencil topper.3mf",
+     "source_site": "PrinterPilot",
+     "updated_at": "2025-07-25T20:16:22Z"
+    },
+    {
+     "detail": "3MF file, 4 MB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-94dd13f6c4c7",
+     "kind": "model",
+     "location": "folder",
+     "name": "Garden gnome",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/gardengnome.3mf",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "3MF file, 10 KB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-1efad5c83c23",
+     "kind": "model",
+     "location": "folder",
+     "name": "Kitty key ring",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/cat_like.3mf",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "STL file, 134 bytes. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-8b74afa57151",
+     "kind": "model",
+     "location": "folder",
+     "name": "Little cube",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/cube.stl",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "3MF file, 1 KB. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-34ce573d7209",
+     "kind": "model",
+     "location": "folder",
+     "name": "Cube with a hole in its lid",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/open-top.3mf",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "G-code file, 34 bytes. In your PrinterPilot folder; removing it here does not delete the file.",
+     "id": "m-e41db3b89412",
+     "kind": "model",
+     "location": "folder",
+     "name": "Sliced plate",
+     "path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-modelwork-fixture-vke7vj0g/PrinterPilot/plate.gcode",
+     "updated_at": "2025-07-25T20:16:09Z"
+    },
+    {
+     "detail": "The file is no longer where it was kept. It may have been moved or deleted on your Mac. Removing it here does not touch any file.",
+     "id": "m-4a0e77e1b60a",
+     "kind": "model",
+     "location": "folder",
+     "name": "Model whose file is gone",
+     "updated_at": "2025-07-25T20:16:09Z"
+    }
+   ]
+  },
+  "status": 200
+ }
+}

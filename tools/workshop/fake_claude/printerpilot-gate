@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+"""A stand-in for PrinterPilot's safety-check program (`printerpilot-gate`, Owlka's approval crates), for the made-up
+workshop only. `self-test` passes, so the hub's full Claude chat engine is chosen (`chat_gate.ready`). Run as a hook it
+lets every step through: the made-up `claude` never runs hooks and never runs a step, so nothing reaches it that way."""
+import json
+import sys
+
+if sys.argv[1:2] == ["self-test"]:
+    print(json.dumps({"ok": True, "judge_ok": True, "reviewer_cli": "made-up workshop claude"}))
+    sys.exit(0)
+print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": "allow",
+                                          "permissionDecisionReason": "made-up workshop safety check"}}))

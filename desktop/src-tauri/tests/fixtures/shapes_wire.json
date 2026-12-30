@@ -1,0 +1,5487 @@
+{
+ "_about": "Captured 2025-08-23 from the hub's own code (hub/printerpilot_hub, real design engine) by driving its test client, so every key is the hub's. 'catalogue' is GET /v1/cad/shapes in full. 'preview_box_50_20_10' is POST /v1/cad/preview for a 50x20x10 box (status, headers, STL as base64). 'refused_gear' and 'refused_unknown' are its refusals. 'created_box' is POST /v1/cad/designs (201) for the box made the way the phone makes it. 'create_refused' is that route refusing a 3-tooth gear. 'thumbnails_box_sphere' is GET /v1/cad/shapes/thumbnails?ids=box,sphere, cut down by hand to the box's picture alone with 'sphere' moved into 'more' (the sphere's mesh is 40 KB); 'pending' is the hub's own figure.",
+ "catalogue": {
+  "version": "dbeb8d530a1280f1",
+  "units": "millimetres and degrees",
+  "categories": [
+   {
+    "id": "basic",
+    "name": "Basic solids",
+    "blurb": "Blocks, balls, cones, pipes: where most things start.",
+    "symbol": "cube",
+    "count": 17
+   },
+   {
+    "id": "sketch",
+    "name": "Draw your own",
+    "blurb": "Sketch an outline, a line or a profile with your finger.",
+    "symbol": "pencil.and.scribble",
+    "count": 4
+   },
+   {
+    "id": "flat",
+    "name": "Flat shapes",
+    "blurb": "Outlines stood up into a plate: stars, hearts, arrows, ovals.",
+    "symbol": "star",
+    "count": 12
+   },
+   {
+    "id": "polyhedra",
+    "name": "Polyhedra and gems",
+    "blurb": "Dice shapes and cut stones.",
+    "symbol": "diamond",
+    "count": 5
+   },
+   {
+    "id": "turned",
+    "name": "Vases and bowls",
+    "blurb": "Smooth round shapes, spun on a lathe.",
+    "symbol": "cup.and.saucer",
+    "count": 7
+   },
+   {
+    "id": "containers",
+    "name": "Containers",
+    "blurb": "Trays, planters, mugs and the lids that fit them.",
+    "symbol": "tray",
+    "count": 5
+   },
+   {
+    "id": "household",
+    "name": "Everyday and decorative",
+    "blurb": "Tags, signs, dice, hooks, stands, rings and cutters.",
+    "symbol": "house",
+    "count": 11
+   },
+   {
+    "id": "mechanical",
+    "name": "Mechanical parts",
+    "blurb": "Gears, bolts and nuts, brackets, bearings, hinges and motor mounts.",
+    "symbol": "gearshape.2",
+    "count": 19
+   },
+   {
+    "id": "enclosures",
+    "name": "Electronics and enclosures",
+    "blurb": "Project boxes, vents, grommets and battery holders.",
+    "symbol": "cpu",
+    "count": 4
+   },
+   {
+    "id": "sections",
+    "name": "Bars and rails",
+    "blurb": "Angle, T, channel and I bars, and T-slot rail.",
+    "symbol": "rectangle.split.3x1",
+    "count": 5
+   }
+  ],
+  "shapes": [
+   {
+    "id": "box",
+    "name": "Box",
+    "category": "basic",
+    "blurb": "A solid block. Round the corners and edges as much as you like.",
+    "keywords": "cube block brick rectangle square cuboid slab",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width (left to right)",
+      "default": 40,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth (front to back)",
+      "default": 30,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 20,
+      "unit": "mm",
+      "min": 1,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded upright corners",
+      "default": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 50,
+      "step": 1.0,
+      "group": "Finish"
+     },
+     {
+      "name": "edge_round",
+      "kind": "num",
+      "label": "rounded top and bottom edges",
+      "default": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 20,
+      "step": 0.5,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "cube",
+    "name": "Cube",
+    "category": "basic",
+    "blurb": "A block with all sides the same.",
+    "keywords": "square block dice die",
+    "params": [
+     {
+      "name": "size",
+      "kind": "num",
+      "label": "side length",
+      "default": 30,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "edge_round",
+      "kind": "num",
+      "label": "rounded edges",
+      "default": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 15,
+      "step": 0.5,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "cylinder",
+    "name": "Cylinder",
+    "category": "basic",
+    "blurb": "A round post, disc or rod.",
+    "keywords": "round post disc rod column puck circle",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across",
+      "default": 30,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 20,
+      "unit": "mm",
+      "min": 1,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "edge_round",
+      "kind": "num",
+      "label": "rounded top and bottom edges",
+      "default": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 15,
+      "step": 0.5,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "sphere",
+    "name": "Sphere",
+    "category": "basic",
+    "blurb": "A ball. It gets a small flat spot so it stays put on the print bed.",
+    "keywords": "ball globe orb round",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across",
+      "default": 40,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "flat_base",
+      "kind": "bool",
+      "label": "flat spot on the bottom",
+      "default": true,
+      "help": "Without it a ball touches the bed at a single point.",
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "cone",
+    "name": "Cone",
+    "category": "basic",
+    "blurb": "A cone, or a cone with the tip cut off.",
+    "keywords": "funnel taper frustum point traffic cone",
+    "params": [
+     {
+      "name": "bottom_diameter",
+      "kind": "num",
+      "label": "width at the bottom",
+      "default": 40,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "top_diameter",
+      "kind": "num",
+      "label": "width at the top (0 is a point)",
+      "default": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 40,
+      "unit": "mm",
+      "min": 1,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "torus",
+    "name": "Ring (donut)",
+    "category": "basic",
+    "blurb": "A donut or ring with a round cross-section.",
+    "keywords": "torus donut doughnut o-ring loop bagel",
+    "params": [
+     {
+      "name": "outer_diameter",
+      "kind": "num",
+      "label": "width across the outside",
+      "default": 50,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "ring_thickness",
+      "kind": "num",
+      "label": "thickness of the ring",
+      "default": 10,
+      "unit": "mm",
+      "min": 2,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "flat_base",
+      "kind": "bool",
+      "label": "flat spot on the bottom",
+      "default": true,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "ramp",
+    "name": "Ramp",
+    "category": "basic",
+    "blurb": "A wedge that slopes from tall at one end to nothing at the other.",
+    "keywords": "wedge slope incline triangle doorstop",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 40,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length of the slope",
+      "default": 50,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height at the tall end",
+      "default": 20,
+      "unit": "mm",
+      "min": 1,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "roof",
+    "name": "Roof (gable)",
+    "category": "basic",
+    "blurb": "A triangular block like the roof of a house.",
+    "keywords": "triangle prism gable house ridge tent",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width across the bottom",
+      "default": 40,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 50,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height of the peak",
+      "default": 20,
+      "unit": "mm",
+      "min": 1,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "pyramid",
+    "name": "Pyramid",
+    "category": "basic",
+    "blurb": "A pyramid with 3 to 12 sides. Cut the top off to make a flat-topped one.",
+    "keywords": "tetrahedron square pyramid obelisk frustum",
+    "params": [
+     {
+      "name": "sides",
+      "kind": "int",
+      "label": "number of sides on the base",
+      "default": 4,
+      "min": 3,
+      "max": 12,
+      "step": 1,
+      "group": "Shape"
+     },
+     {
+      "name": "base_diameter",
+      "kind": "num",
+      "label": "width across the base corners",
+      "default": 40,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 30,
+      "unit": "mm",
+      "min": 1,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "top_diameter",
+      "kind": "num",
+      "label": "width across the top (0 is a point)",
+      "default": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "prism",
+    "name": "Many-sided prism",
+    "category": "basic",
+    "blurb": "A post with 3 to 24 flat sides: triangle, square, hexagon, octagon.",
+    "keywords": "hexagon octagon pentagon polygon triangle hex bar column",
+    "params": [
+     {
+      "name": "sides",
+      "kind": "int",
+      "label": "number of sides",
+      "default": 6,
+      "min": 3,
+      "max": 24,
+      "step": 1,
+      "group": "Shape"
+     },
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "measure",
+      "kind": "choice",
+      "label": "measure the width",
+      "default": "corners",
+      "choices": [
+       {
+        "value": "corners",
+        "label": "across the corners"
+       },
+       {
+        "value": "flats",
+        "label": "across the flats"
+       }
+      ],
+      "help": "Across the flats is how spanners and nuts are measured.",
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 20,
+      "unit": "mm",
+      "min": 1,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "tube",
+    "name": "Tube (pipe)",
+    "category": "basic",
+    "blurb": "A round pipe, open at both ends.",
+    "keywords": "pipe sleeve spacer bushing napkin ring hollow cylinder",
+    "params": [
+     {
+      "name": "outer_diameter",
+      "kind": "num",
+      "label": "width across the outside",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "length",
+      "default": 30,
+      "unit": "mm",
+      "min": 1,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "square_tube",
+    "name": "Square tube",
+    "category": "basic",
+    "blurb": "A square or rectangular tube, open at both ends.",
+    "keywords": "rectangular tube box section sleeve hollow",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "length",
+      "default": 30,
+      "unit": "mm",
+      "min": 1,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded outside corners",
+      "default": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 30,
+      "step": 0.5,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "capsule",
+    "name": "Capsule (pill)",
+    "category": "basic",
+    "blurb": "A pill shape: a straight middle with a half-ball on each end.",
+    "keywords": "pill stadium rounded rod bullet",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width",
+      "default": 20,
+      "unit": "mm",
+      "min": 4,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "straight_length",
+      "kind": "num",
+      "label": "length of the straight middle",
+      "default": 30,
+      "unit": "mm",
+      "min": 0,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "flat_base",
+      "kind": "bool",
+      "label": "flat spot on the bottom",
+      "default": true,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "ellipsoid",
+    "name": "Ellipsoid (squashed ball)",
+    "category": "basic",
+    "blurb": "A ball stretched or squashed to any proportions.",
+    "keywords": "oval egg ball squashed stretched blob pebble stone",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 50,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth",
+      "default": 35,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 25,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "flat_base",
+      "kind": "bool",
+      "label": "flat spot on the bottom",
+      "default": true,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "dome",
+    "name": "Dome (half ball)",
+    "category": "basic",
+    "blurb": "Half a ball, solid or hollow like a bowl turned upside down.",
+    "keywords": "hemisphere half sphere cap bowl igloo",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across the bottom",
+      "default": 50,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "hollow",
+      "kind": "bool",
+      "label": "hollow underneath",
+      "default": false,
+      "group": "Shape"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 20,
+      "step": 0.5,
+      "when": {
+       "param": "hollow",
+       "equals": true
+      },
+      "group": "Shape"
+     }
+    ]
+   },
+   {
+    "id": "half_cylinder",
+    "name": "Half-round bar",
+    "category": "basic",
+    "blurb": "A round bar cut in half lengthways, flat side down.",
+    "keywords": "semicircle half pipe arch bar d-shape",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across the flat",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 50,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "stairs",
+    "name": "Steps (staircase)",
+    "category": "basic",
+    "blurb": "A staircase block with 2 to 20 steps.",
+    "keywords": "staircase stairs ziggurat terrace ladder",
+    "params": [
+     {
+      "name": "steps",
+      "kind": "int",
+      "label": "number of steps",
+      "default": 5,
+      "min": 2,
+      "max": 20,
+      "step": 1,
+      "group": "Shape"
+     },
+     {
+      "name": "step_rise",
+      "kind": "num",
+      "label": "height of each step",
+      "default": 10,
+      "unit": "mm",
+      "min": 2,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "step_run",
+      "kind": "num",
+      "label": "depth of each step",
+      "default": 20,
+      "unit": "mm",
+      "min": 4,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 40,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "draw_outline",
+    "name": "Draw an outline",
+    "category": "sketch",
+    "blurb": "Draw any flat shape with straight sides, then stand it up to a height.",
+    "keywords": "sketch draw polygon freehand custom trace shape own design",
+    "params": [
+     {
+      "name": "outline",
+      "kind": "points",
+      "label": "outline",
+      "default": [
+       [
+        -25,
+        -20
+       ],
+       [
+        25,
+        -20
+       ],
+       [
+        25,
+        10
+       ],
+       [
+        0,
+        30
+       ],
+       [
+        -25,
+        10
+       ]
+      ],
+      "unit": "mm",
+      "min_points": 3,
+      "max_points": 64,
+      "extent": 300.0,
+      "drawing": "closed",
+      "help": "Tap to add a corner, drag to move one.",
+      "group": "Drawing"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 10,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "draw_smooth",
+    "name": "Draw a smooth outline",
+    "category": "sketch",
+    "blurb": "Draw a few points and I will draw a smooth curve through them, then stand it up to a height.",
+    "keywords": "sketch draw curve spline blob freehand organic custom own design",
+    "params": [
+     {
+      "name": "outline",
+      "kind": "points",
+      "label": "outline",
+      "default": [
+       [
+        30,
+        0
+       ],
+       [
+        15,
+        26
+       ],
+       [
+        -15,
+        24
+       ],
+       [
+        -30,
+        0
+       ],
+       [
+        -12,
+        -26
+       ],
+       [
+        14,
+        -24
+       ]
+      ],
+      "unit": "mm",
+      "min_points": 3,
+      "max_points": 40,
+      "extent": 300.0,
+      "drawing": "smooth",
+      "help": "A smooth curve is drawn through every point.",
+      "group": "Drawing"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 10,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "draw_stroke",
+    "name": "Draw a line and thicken it",
+    "category": "sketch",
+    "blurb": "Draw a line or a path, then give it a width and a height, like a wire or a bar.",
+    "keywords": "sketch draw line path wire stroke pen thick maze track letter writing",
+    "params": [
+     {
+      "name": "line",
+      "kind": "points",
+      "label": "line",
+      "default": [
+       [
+        -40,
+        0
+       ],
+       [
+        -20,
+        15
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        -15
+       ],
+       [
+        40,
+        0
+       ]
+      ],
+      "unit": "mm",
+      "min_points": 2,
+      "max_points": 64,
+      "extent": 300.0,
+      "drawing": "open",
+      "help": "The line runs through every point, in order.",
+      "group": "Drawing"
+     },
+     {
+      "name": "line_width",
+      "kind": "num",
+      "label": "width of the line",
+      "default": 6,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 40,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "draw_spin",
+    "name": "Draw a profile and spin it",
+    "category": "sketch",
+    "blurb": "Draw half of a cross-section, to the right of the middle line, and I will spin it round to make a vase, a bowl, a bead or a post.",
+    "keywords": "sketch draw revolve lathe turn profile spin vase bowl bead rotate custom",
+    "params": [
+     {
+      "name": "profile",
+      "kind": "points",
+      "label": "profile",
+      "default": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        0
+       ],
+       [
+        30,
+        20
+       ],
+       [
+        28,
+        45
+       ],
+       [
+        18,
+        62
+       ],
+       [
+        12,
+        70
+       ],
+       [
+        12,
+        80
+       ],
+       [
+        0,
+        80
+       ]
+      ],
+      "unit": "mm",
+      "min_points": 3,
+      "max_points": 64,
+      "extent": 300.0,
+      "drawing": "profile",
+      "help": "Draw the shape of one side, from the middle line outwards. Left is the middle; up is up.",
+      "group": "Drawing"
+     },
+     {
+      "name": "angle",
+      "kind": "num",
+      "label": "how far round to spin",
+      "default": 360,
+      "unit": "degrees",
+      "min": 30,
+      "max": 360,
+      "step": 1.0,
+      "help": "360 is a full turn; less leaves a slice cut out.",
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "ellipse",
+    "name": "Oval (ellipse)",
+    "category": "flat",
+    "blurb": "A flat oval, stood up to any thickness.",
+    "keywords": "oval ellipse egg plate disc",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 60,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth",
+      "default": 40,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "star",
+    "name": "Star",
+    "category": "flat",
+    "blurb": "A star with 3 to 16 points.",
+    "keywords": "pentagram starburst sheriff badge christmas",
+    "params": [
+     {
+      "name": "points",
+      "kind": "int",
+      "label": "number of points",
+      "default": 5,
+      "min": 3,
+      "max": 16,
+      "step": 1,
+      "group": "Shape"
+     },
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across the points",
+      "default": 60,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "inner_percent",
+      "kind": "num",
+      "label": "how deep the notches go (higher is blunter)",
+      "default": 45,
+      "unit": "%",
+      "min": 20,
+      "max": 90,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "heart",
+    "name": "Heart",
+    "category": "flat",
+    "blurb": "A heart, flat on the bed.",
+    "keywords": "love valentine",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 50,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "cross",
+    "name": "Cross (plus)",
+    "category": "flat",
+    "blurb": "A plus sign with arms of equal length.",
+    "keywords": "plus medical add first aid",
+    "params": [
+     {
+      "name": "size",
+      "kind": "num",
+      "label": "width and height",
+      "default": 50,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "arm_percent",
+      "kind": "num",
+      "label": "arm thickness as a share of the size",
+      "default": 35,
+      "unit": "%",
+      "min": 15,
+      "max": 70,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "arrow",
+    "name": "Arrow",
+    "category": "flat",
+    "blurb": "A flat arrow pointing right.",
+    "keywords": "pointer direction sign",
+    "params": [
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 80,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width of the head",
+      "default": 30,
+      "unit": "mm",
+      "min": 8,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "shaft_percent",
+      "kind": "num",
+      "label": "shaft thickness as a share of the head",
+      "default": 40,
+      "unit": "%",
+      "min": 20,
+      "max": 80,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "slot",
+    "name": "Slot (stadium)",
+    "category": "flat",
+    "blurb": "A long shape with two round ends, like a running track.",
+    "keywords": "stadium obround track pill capsule",
+    "params": [
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 60,
+      "unit": "mm",
+      "min": 6,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 16,
+      "unit": "mm",
+      "min": 2,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "ring",
+    "name": "Ring (washer)",
+    "category": "flat",
+    "blurb": "A flat disc with a hole in the middle.",
+    "keywords": "washer annulus spacer disc hole",
+    "params": [
+     {
+      "name": "outer_diameter",
+      "kind": "num",
+      "label": "width across the outside",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "hole width",
+      "default": 10,
+      "unit": "mm",
+      "min": 1,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "teardrop",
+    "name": "Teardrop",
+    "category": "flat",
+    "blurb": "A round shape drawn out to a point.",
+    "keywords": "drop pin pointer water leaf",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width of the round end",
+      "default": 40,
+      "unit": "mm",
+      "min": 6,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "tip_percent",
+      "kind": "num",
+      "label": "how far the point reaches beyond the round end",
+      "default": 60,
+      "unit": "%",
+      "min": 20,
+      "max": 200,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "sector",
+    "name": "Pie slice",
+    "category": "flat",
+    "blurb": "A wedge cut from a disc, anywhere from a sliver to nearly the whole circle.",
+    "keywords": "wedge sector fan quarter circle pacman",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width of the whole circle",
+      "default": 60,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "angle",
+      "kind": "num",
+      "label": "angle of the slice",
+      "default": 90,
+      "unit": "degrees",
+      "min": 10,
+      "max": 350,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "trapezoid",
+    "name": "Trapezoid",
+    "category": "flat",
+    "blurb": "Four sides with the top and bottom parallel.",
+    "keywords": "tapered wedge quadrilateral",
+    "params": [
+     {
+      "name": "bottom_width",
+      "kind": "num",
+      "label": "width at the bottom",
+      "default": 60,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "top_width",
+      "kind": "num",
+      "label": "width at the top",
+      "default": 30,
+      "unit": "mm",
+      "min": 2,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "height of the shape",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "triangle",
+    "name": "Triangle",
+    "category": "flat",
+    "blurb": "A triangle. Lean the tip over for a right-angle one.",
+    "keywords": "isosceles right angle pennant",
+    "params": [
+     {
+      "name": "base",
+      "kind": "num",
+      "label": "width of the base",
+      "default": 50,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 40,
+      "unit": "mm",
+      "min": 4,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "lean",
+      "kind": "num",
+      "label": "lean of the tip (0 is centred, 100 is a right angle)",
+      "default": 0,
+      "unit": "%",
+      "min": -100,
+      "max": 100,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "crescent",
+    "name": "Crescent moon",
+    "category": "flat",
+    "blurb": "A crescent moon.",
+    "keywords": "moon night lunar",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width of the full circle",
+      "default": 60,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "fatness",
+      "kind": "num",
+      "label": "how fat the crescent is",
+      "default": 45,
+      "unit": "%",
+      "min": 15,
+      "max": 80,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness (how tall it stands)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0.6,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "tetrahedron",
+    "name": "Tetrahedron (4 faces)",
+    "category": "polyhedra",
+    "blurb": "Four equal triangles. The simplest solid there is.",
+    "keywords": "platonic triangle pyramid d4 dice",
+    "params": [
+     {
+      "name": "edge_length",
+      "kind": "num",
+      "label": "length of each edge",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "octahedron",
+    "name": "Octahedron (8 faces)",
+    "category": "polyhedra",
+    "blurb": "Eight equal triangles: two square pyramids base to base.",
+    "keywords": "platonic diamond d8 dice",
+    "params": [
+     {
+      "name": "edge_length",
+      "kind": "num",
+      "label": "length of each edge",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "dodecahedron",
+    "name": "Dodecahedron (12 faces)",
+    "category": "polyhedra",
+    "blurb": "Twelve equal five-sided faces.",
+    "keywords": "platonic pentagon d12 dice",
+    "params": [
+     {
+      "name": "edge_length",
+      "kind": "num",
+      "label": "length of each edge",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "icosahedron",
+    "name": "Icosahedron (20 faces)",
+    "category": "polyhedra",
+    "blurb": "Twenty equal triangles. The shape of a twenty-sided die.",
+    "keywords": "platonic d20 dice twenty",
+    "params": [
+     {
+      "name": "edge_length",
+      "kind": "num",
+      "label": "length of each edge",
+      "default": 30,
+      "unit": "mm",
+      "min": 4,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "gem",
+    "name": "Gem (cut stone)",
+    "category": "polyhedra",
+    "blurb": "A cut gemstone with a flat top and a pointed bottom.",
+    "keywords": "diamond jewel crystal brilliant stone",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across the widest ring",
+      "default": 30,
+      "unit": "mm",
+      "min": 6,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "sides",
+      "kind": "int",
+      "label": "number of facets around",
+      "default": 8,
+      "min": 4,
+      "max": 16,
+      "step": 1,
+      "group": "Shape"
+     },
+     {
+      "name": "crown_height",
+      "kind": "num",
+      "label": "height of the top part",
+      "default": 6,
+      "unit": "mm",
+      "min": 1,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "pavilion_depth",
+      "kind": "num",
+      "label": "depth of the pointed part",
+      "default": 14,
+      "unit": "mm",
+      "min": 2,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "table_percent",
+      "kind": "num",
+      "label": "flat top as a share of the width",
+      "default": 55,
+      "unit": "%",
+      "min": 30,
+      "max": 90,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "culet_diameter",
+      "kind": "num",
+      "label": "flat spot on the bottom",
+      "default": 6,
+      "unit": "mm",
+      "min": 1,
+      "max": 100,
+      "step": 1.0,
+      "help": "So it can sit on the print bed.",
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "vase",
+    "name": "Vase (round belly)",
+    "category": "turned",
+    "blurb": "A bud vase: a round belly, a neck and a flared rim, hollow inside.",
+    "keywords": "flower jar urn pot bottle decoration curved bud vessel",
+    "params": [
+     {
+      "name": "belly_diameter",
+      "kind": "num",
+      "label": "width of the round belly",
+      "default": 90,
+      "unit": "mm",
+      "min": 20,
+      "max": 250,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "neck_diameter",
+      "kind": "num",
+      "label": "width of the neck",
+      "default": 35,
+      "unit": "mm",
+      "min": 8,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "neck_height",
+      "kind": "num",
+      "label": "height of the neck above the belly",
+      "default": 50,
+      "unit": "mm",
+      "min": 5,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "lip_diameter",
+      "kind": "num",
+      "label": "width across the rim",
+      "default": 50,
+      "unit": "mm",
+      "min": 8,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "lip_height",
+      "kind": "num",
+      "label": "height of the flared rim",
+      "default": 15,
+      "unit": "mm",
+      "min": 2,
+      "max": 50,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2.5,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 10,
+      "step": 0.5,
+      "group": "Walls"
+     }
+    ]
+   },
+   {
+    "id": "bowl",
+    "name": "Bowl",
+    "category": "turned",
+    "blurb": "A round bowl with a flat foot to stand on.",
+    "keywords": "dish basin salad fruit bowl dish plate",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across the rim",
+      "default": 120,
+      "unit": "mm",
+      "min": 30,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 50,
+      "unit": "mm",
+      "min": 15,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "foot_diameter",
+      "kind": "num",
+      "label": "width of the foot",
+      "default": 45,
+      "unit": "mm",
+      "min": 10,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2.5,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 10,
+      "step": 0.5,
+      "group": "Walls"
+     }
+    ]
+   },
+   {
+    "id": "bottle",
+    "name": "Bottle",
+    "category": "turned",
+    "blurb": "A bottle with a smooth shoulder and a straight neck.",
+    "keywords": "flask jug carafe decanter vial",
+    "params": [
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 140,
+      "unit": "mm",
+      "min": 30,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "body_diameter",
+      "kind": "num",
+      "label": "width of the body",
+      "default": 60,
+      "unit": "mm",
+      "min": 20,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "neck_diameter",
+      "kind": "num",
+      "label": "width of the neck",
+      "default": 24,
+      "unit": "mm",
+      "min": 8,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "neck_percent",
+      "kind": "num",
+      "label": "neck height as a share of the whole",
+      "default": 25,
+      "unit": "%",
+      "min": 10,
+      "max": 50,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 6,
+      "step": 0.5,
+      "group": "Walls"
+     }
+    ]
+   },
+   {
+    "id": "funnel",
+    "name": "Funnel",
+    "category": "turned",
+    "blurb": "A cone that narrows to a spout, open at both ends.",
+    "keywords": "pour cone filler",
+    "params": [
+     {
+      "name": "top_diameter",
+      "kind": "num",
+      "label": "width across the top",
+      "default": 70,
+      "unit": "mm",
+      "min": 20,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "spout_diameter",
+      "kind": "num",
+      "label": "width of the spout",
+      "default": 10,
+      "unit": "mm",
+      "min": 4,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "overall height",
+      "default": 50,
+      "unit": "mm",
+      "min": 20,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "spout_length",
+      "kind": "num",
+      "label": "length of the straight spout",
+      "default": 15,
+      "unit": "mm",
+      "min": 5,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 1.6,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 5,
+      "step": 0.1,
+      "group": "Walls"
+     }
+    ]
+   },
+   {
+    "id": "lamp_shade",
+    "name": "Lamp shade (cone shell)",
+    "category": "turned",
+    "blurb": "A hollow cone open at both ends, for a lamp or a light.",
+    "keywords": "lampshade cone shell cover light pendant",
+    "params": [
+     {
+      "name": "top_diameter",
+      "kind": "num",
+      "label": "width at the top",
+      "default": 60,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "bottom_diameter",
+      "kind": "num",
+      "label": "width at the bottom",
+      "default": 140,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 90,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 1.6,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 6,
+      "step": 0.5,
+      "group": "Walls"
+     }
+    ]
+   },
+   {
+    "id": "egg",
+    "name": "Egg",
+    "category": "turned",
+    "blurb": "An egg, wide at one end and narrower at the other.",
+    "keywords": "easter oval ovoid",
+    "params": [
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 60,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 45,
+      "unit": "mm",
+      "min": 8,
+      "max": 250,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "taper",
+      "kind": "num",
+      "label": "how pointed the top is",
+      "default": 25,
+      "unit": "%",
+      "min": 0,
+      "max": 60,
+      "step": 1.0,
+      "group": "Shape"
+     },
+     {
+      "name": "flat_base",
+      "kind": "bool",
+      "label": "flat spot on the bottom",
+      "default": true,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "bead",
+    "name": "Bead",
+    "category": "turned",
+    "blurb": "A ball with a hole through it, flattened top and bottom so it prints.",
+    "keywords": "ball charm pendant beaded bracelet necklace hole",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width",
+      "default": 20,
+      "unit": "mm",
+      "min": 4,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "hole width",
+      "default": 4,
+      "unit": "mm",
+      "min": 1,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "tray",
+    "name": "Tray (with compartments)",
+    "category": "containers",
+    "blurb": "An open tray. Split it into compartments to sort small things.",
+    "keywords": "organiser organizer drawer sorter box dish tidy compartment divider",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 100,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth",
+      "default": 70,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 25,
+      "unit": "mm",
+      "min": 5,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 1.6,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 10,
+      "step": 0.5,
+      "group": "Walls"
+     },
+     {
+      "name": "floor",
+      "kind": "num",
+      "label": "floor thickness",
+      "default": 1.6,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 10,
+      "step": 0.5,
+      "group": "Walls"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded corners",
+      "default": 4,
+      "unit": "mm",
+      "min": 0,
+      "max": 40,
+      "step": 1.0,
+      "group": "Finish"
+     },
+     {
+      "name": "columns",
+      "kind": "int",
+      "label": "compartments across",
+      "default": 1,
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "group": "Compartments"
+     },
+     {
+      "name": "rows",
+      "kind": "int",
+      "label": "compartments back to front",
+      "default": 1,
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "group": "Compartments"
+     }
+    ]
+   },
+   {
+    "id": "pot",
+    "name": "Planter or pot",
+    "category": "containers",
+    "blurb": "A round or many-sided pot, straight or tapering, with an optional drainage hole.",
+    "keywords": "planter plant flower succulent pen pencil holder cup vase cylinder",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across the top",
+      "default": 80,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "bottom_percent",
+      "kind": "num",
+      "label": "width at the bottom as a share of the top",
+      "default": 70,
+      "unit": "%",
+      "min": 40,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 80,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "sides",
+      "kind": "int",
+      "label": "number of sides (0 is round)",
+      "default": 0,
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "group": "Shape"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 15,
+      "step": 0.5,
+      "group": "Walls"
+     },
+     {
+      "name": "floor",
+      "kind": "num",
+      "label": "floor thickness",
+      "default": 3,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 20,
+      "step": 0.5,
+      "group": "Walls"
+     },
+     {
+      "name": "drain",
+      "kind": "bool",
+      "label": "drainage hole in the floor",
+      "default": true,
+      "group": "Drainage"
+     },
+     {
+      "name": "drain_hole",
+      "kind": "num",
+      "label": "drainage hole width",
+      "default": 8,
+      "unit": "mm",
+      "min": 3,
+      "max": 40,
+      "step": 1.0,
+      "when": {
+       "param": "drain",
+       "equals": true
+      },
+      "group": "Drainage"
+     }
+    ]
+   },
+   {
+    "id": "cup",
+    "name": "Cup or mug",
+    "category": "containers",
+    "blurb": "A cup with an optional handle.",
+    "keywords": "mug tumbler beaker coffee tea stein handle",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width",
+      "default": 80,
+      "unit": "mm",
+      "min": 30,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 95,
+      "unit": "mm",
+      "min": 30,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 3,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 10,
+      "step": 0.5,
+      "group": "Walls"
+     },
+     {
+      "name": "handle",
+      "kind": "bool",
+      "label": "handle",
+      "default": true,
+      "group": "Handle"
+     },
+     {
+      "name": "handle_thickness",
+      "kind": "num",
+      "label": "handle thickness",
+      "default": 10,
+      "unit": "mm",
+      "min": 6,
+      "max": 20,
+      "step": 0.5,
+      "when": {
+       "param": "handle",
+       "equals": true
+      },
+      "group": "Handle"
+     }
+    ]
+   },
+   {
+    "id": "box_lid",
+    "name": "Lid for a box or tray",
+    "category": "containers",
+    "blurb": "A flat lid with a lip that fits inside a rectangular box or tray.",
+    "keywords": "cover cap top lid box tray",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width of the box it fits (outside)",
+      "default": 100,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth of the box it fits (outside)",
+      "default": 70,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "tray_wall",
+      "kind": "num",
+      "label": "wall thickness of that box",
+      "default": 1.6,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 10,
+      "step": 0.5,
+      "group": "Fit"
+     },
+     {
+      "name": "clearance",
+      "kind": "num",
+      "label": "gap so it slides in",
+      "default": 0.3,
+      "unit": "mm",
+      "min": 0,
+      "max": 1,
+      "step": 0.1,
+      "group": "Fit"
+     },
+     {
+      "name": "plate_thickness",
+      "kind": "num",
+      "label": "thickness of the lid",
+      "default": 2.4,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 10,
+      "step": 0.5,
+      "group": "Lid"
+     },
+     {
+      "name": "lip_height",
+      "kind": "num",
+      "label": "height of the lip",
+      "default": 4,
+      "unit": "mm",
+      "min": 2,
+      "max": 20,
+      "step": 0.5,
+      "group": "Lid"
+     },
+     {
+      "name": "lip_wall",
+      "kind": "num",
+      "label": "thickness of the lip",
+      "default": 1.6,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 5,
+      "step": 0.1,
+      "group": "Lid"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded corners (match the box)",
+      "default": 4,
+      "unit": "mm",
+      "min": 0,
+      "max": 40,
+      "step": 1.0,
+      "group": "Fit"
+     }
+    ]
+   },
+   {
+    "id": "round_lid",
+    "name": "Lid for a round pot or tube",
+    "category": "containers",
+    "blurb": "A flat lid with a lip that fits inside a round pot, jar or tube.",
+    "keywords": "cover cap top lid jar pot tube round",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width of the pot it fits (outside)",
+      "default": 60,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness of that pot",
+      "default": 2,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 10,
+      "step": 0.5,
+      "group": "Fit"
+     },
+     {
+      "name": "clearance",
+      "kind": "num",
+      "label": "gap so it slides in",
+      "default": 0.3,
+      "unit": "mm",
+      "min": 0,
+      "max": 1,
+      "step": 0.1,
+      "group": "Fit"
+     },
+     {
+      "name": "plate_thickness",
+      "kind": "num",
+      "label": "thickness of the lid",
+      "default": 2.4,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 10,
+      "step": 0.5,
+      "group": "Lid"
+     },
+     {
+      "name": "lip_height",
+      "kind": "num",
+      "label": "height of the lip",
+      "default": 4,
+      "unit": "mm",
+      "min": 2,
+      "max": 20,
+      "step": 0.5,
+      "group": "Lid"
+     },
+     {
+      "name": "lip_wall",
+      "kind": "num",
+      "label": "thickness of the lip",
+      "default": 1.6,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 5,
+      "step": 0.1,
+      "group": "Lid"
+     }
+    ]
+   },
+   {
+    "id": "keychain_tag",
+    "name": "Keyring tag",
+    "category": "household",
+    "blurb": "A tag with a hole for a keyring. Add lettering to it afterwards.",
+    "keywords": "keyring keychain fob luggage tag label badge name",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 50,
+      "unit": "mm",
+      "min": 20,
+      "max": 120,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 25,
+      "unit": "mm",
+      "min": 12,
+      "max": 80,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 3,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 10,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded corners",
+      "default": 6,
+      "unit": "mm",
+      "min": 0,
+      "max": 30,
+      "step": 0.5,
+      "group": "Finish"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "hole width",
+      "default": 5,
+      "unit": "mm",
+      "min": 3,
+      "max": 10,
+      "step": 0.5,
+      "group": "Hole"
+     }
+    ]
+   },
+   {
+    "id": "name_plate",
+    "name": "Name plate (sign)",
+    "category": "household",
+    "blurb": "A flat sign with a raised rim and optional screw holes. Add lettering to it afterwards.",
+    "keywords": "sign plaque door desk label nameplate badge house number",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 120,
+      "unit": "mm",
+      "min": 30,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 40,
+      "unit": "mm",
+      "min": 15,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 4,
+      "unit": "mm",
+      "min": 2,
+      "max": 15,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded corners",
+      "default": 3,
+      "unit": "mm",
+      "min": 0,
+      "max": 30,
+      "step": 0.5,
+      "group": "Finish"
+     },
+     {
+      "name": "rim_width",
+      "kind": "num",
+      "label": "width of the raised rim (0 for none)",
+      "default": 2,
+      "unit": "mm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "group": "Rim"
+     },
+     {
+      "name": "rim_height",
+      "kind": "num",
+      "label": "height of the rim",
+      "default": 1,
+      "unit": "mm",
+      "min": 0,
+      "max": 5,
+      "step": 0.1,
+      "group": "Rim"
+     },
+     {
+      "name": "screw_holes",
+      "kind": "bool",
+      "label": "screw holes at each end",
+      "default": true,
+      "group": "Holes"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "screw hole width",
+      "default": 3.5,
+      "unit": "mm",
+      "min": 2,
+      "max": 6,
+      "step": 0.1,
+      "when": {
+       "param": "screw_holes",
+       "equals": true
+      },
+      "group": "Holes"
+     }
+    ]
+   },
+   {
+    "id": "coaster",
+    "name": "Coaster",
+    "category": "household",
+    "blurb": "A drinks coaster with a raised rim to catch drips.",
+    "keywords": "mat drink cup trivet pad table",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across",
+      "default": 90,
+      "unit": "mm",
+      "min": 40,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness of the base",
+      "default": 4,
+      "unit": "mm",
+      "min": 2,
+      "max": 15,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "rim_height",
+      "kind": "num",
+      "label": "height of the rim",
+      "default": 2,
+      "unit": "mm",
+      "min": 0,
+      "max": 5,
+      "step": 0.1,
+      "group": "Rim"
+     },
+     {
+      "name": "rim_width",
+      "kind": "num",
+      "label": "width of the rim",
+      "default": 2.4,
+      "unit": "mm",
+      "min": 1,
+      "max": 6,
+      "step": 0.1,
+      "group": "Rim"
+     },
+     {
+      "name": "sides",
+      "kind": "int",
+      "label": "number of sides (0 is round)",
+      "default": 0,
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "group": "Shape"
+     }
+    ]
+   },
+   {
+    "id": "soap_dish",
+    "name": "Soap dish",
+    "category": "household",
+    "blurb": "A shallow dish with drain slots in the floor.",
+    "keywords": "dish tray bathroom sponge draining kitchen",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 100,
+      "unit": "mm",
+      "min": 40,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth",
+      "default": 70,
+      "unit": "mm",
+      "min": 30,
+      "max": 120,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 18,
+      "unit": "mm",
+      "min": 8,
+      "max": 40,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 6,
+      "step": 0.1,
+      "group": "Walls"
+     },
+     {
+      "name": "floor",
+      "kind": "num",
+      "label": "floor thickness",
+      "default": 3,
+      "unit": "mm",
+      "min": 1.6,
+      "max": 6,
+      "step": 0.1,
+      "group": "Walls"
+     },
+     {
+      "name": "slots",
+      "kind": "int",
+      "label": "drain slots (0 for none)",
+      "default": 5,
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "group": "Drainage"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded corners",
+      "default": 8,
+      "unit": "mm",
+      "min": 0,
+      "max": 30,
+      "step": 0.5,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "cookie_cutter",
+    "name": "Cookie cutter",
+    "category": "household",
+    "blurb": "A cutter in the outline you choose, with a flat rim to press on. Print it rim-down.",
+    "keywords": "biscuit pastry fondant stamp cutter baking shape",
+    "params": [
+     {
+      "name": "outline",
+      "kind": "choice",
+      "label": "outline",
+      "default": "star",
+      "choices": [
+       {
+        "value": "circle",
+        "label": "Circle"
+       },
+       {
+        "value": "square",
+        "label": "Square"
+       },
+       {
+        "value": "hexagon",
+        "label": "Hexagon"
+       },
+       {
+        "value": "star",
+        "label": "Star"
+       },
+       {
+        "value": "heart",
+        "label": "Heart"
+       },
+       {
+        "value": "cross",
+        "label": "Cross"
+       },
+       {
+        "value": "triangle",
+        "label": "Triangle"
+       },
+       {
+        "value": "flower",
+        "label": "Flower"
+       },
+       {
+        "value": "teardrop",
+        "label": "Teardrop"
+       }
+      ],
+      "group": "Shape"
+     },
+     {
+      "name": "size",
+      "kind": "num",
+      "label": "width across",
+      "default": 60,
+      "unit": "mm",
+      "min": 20,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "blade_height",
+      "kind": "num",
+      "label": "height of the blade",
+      "default": 15,
+      "unit": "mm",
+      "min": 8,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "blade thickness",
+      "default": 1.2,
+      "unit": "mm",
+      "min": 0.8,
+      "max": 2.4,
+      "step": 0.1,
+      "group": "Size"
+     },
+     {
+      "name": "rim_width",
+      "kind": "num",
+      "label": "width of the pressing rim",
+      "default": 5,
+      "unit": "mm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "group": "Rim"
+     }
+    ]
+   },
+   {
+    "id": "phone_stand",
+    "name": "Phone or tablet stand",
+    "category": "household",
+    "blurb": "A stand that props a phone or tablet at an angle.",
+    "keywords": "holder dock desk tablet ipad iphone android kindle",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 70,
+      "unit": "mm",
+      "min": 30,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "device_thickness",
+      "kind": "num",
+      "label": "thickness of your phone (with its case)",
+      "default": 12,
+      "unit": "mm",
+      "min": 4,
+      "max": 30,
+      "step": 0.5,
+      "group": "Fit"
+     },
+     {
+      "name": "angle",
+      "kind": "num",
+      "label": "angle of the back",
+      "default": 68,
+      "unit": "degrees",
+      "min": 50,
+      "max": 85,
+      "step": 1.0,
+      "help": "Higher is more upright.",
+      "group": "Fit"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height of the back",
+      "default": 60,
+      "unit": "mm",
+      "min": 30,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "lip_height",
+      "kind": "num",
+      "label": "height of the front lip",
+      "default": 12,
+      "unit": "mm",
+      "min": 5,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "base_thickness",
+      "kind": "num",
+      "label": "thickness of the base",
+      "default": 6,
+      "unit": "mm",
+      "min": 3,
+      "max": 15,
+      "step": 0.5,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "wall_hook",
+    "name": "Wall hook",
+    "category": "household",
+    "blurb": "A hook on a flat plate, for coats, keys or bags. Print it lying flat.",
+    "keywords": "coat hanger peg bag key rack hat towel",
+    "params": [
+     {
+      "name": "plate_width",
+      "kind": "num",
+      "label": "width of the plate",
+      "default": 25,
+      "unit": "mm",
+      "min": 10,
+      "max": 80,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "plate_height",
+      "kind": "num",
+      "label": "height of the plate",
+      "default": 50,
+      "unit": "mm",
+      "min": 20,
+      "max": 120,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 5,
+      "unit": "mm",
+      "min": 3,
+      "max": 15,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "arm_length",
+      "kind": "num",
+      "label": "how far the hook sticks out",
+      "default": 30,
+      "unit": "mm",
+      "min": 8,
+      "max": 80,
+      "step": 1.0,
+      "group": "Hook"
+     },
+     {
+      "name": "lip_height",
+      "kind": "num",
+      "label": "height of the upturned tip",
+      "default": 15,
+      "unit": "mm",
+      "min": 4,
+      "max": 50,
+      "step": 1.0,
+      "group": "Hook"
+     },
+     {
+      "name": "screw_holes",
+      "kind": "bool",
+      "label": "two screw holes in the plate",
+      "default": true,
+      "group": "Holes"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "screw hole width",
+      "default": 4,
+      "unit": "mm",
+      "min": 2,
+      "max": 8,
+      "step": 0.5,
+      "when": {
+       "param": "screw_holes",
+       "equals": true
+      },
+      "group": "Holes"
+     }
+    ]
+   },
+   {
+    "id": "cabinet_handle",
+    "name": "Cabinet handle",
+    "category": "household",
+    "blurb": "A U-shaped pull handle for a drawer or door.",
+    "keywords": "drawer pull knob door grip bar wardrobe",
+    "params": [
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 100,
+      "unit": "mm",
+      "min": 30,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "projection",
+      "kind": "num",
+      "label": "how far it sticks out",
+      "default": 25,
+      "unit": "mm",
+      "min": 10,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "bar_thickness",
+      "kind": "num",
+      "label": "thickness of the bar",
+      "default": 12,
+      "unit": "mm",
+      "min": 6,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth (how deep from front to back)",
+      "default": 12,
+      "unit": "mm",
+      "min": 6,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "screw_holes",
+      "kind": "bool",
+      "label": "screw holes in the ends of the legs",
+      "default": true,
+      "group": "Holes"
+     },
+     {
+      "name": "screw_diameter",
+      "kind": "num",
+      "label": "screw hole width",
+      "default": 4,
+      "unit": "mm",
+      "min": 2,
+      "max": 8,
+      "step": 0.5,
+      "when": {
+       "param": "screw_holes",
+       "equals": true
+      },
+      "group": "Holes"
+     }
+    ]
+   },
+   {
+    "id": "dice",
+    "name": "Dice (six-sided)",
+    "category": "household",
+    "blurb": "A proper die, with dots in the right places: opposite faces add up to seven.",
+    "keywords": "die d6 game board casino gaming random",
+    "params": [
+     {
+      "name": "size",
+      "kind": "num",
+      "label": "side length",
+      "default": 16,
+      "unit": "mm",
+      "min": 10,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "rounding",
+      "kind": "num",
+      "label": "how rounded the corners are",
+      "default": 10,
+      "unit": "%",
+      "min": 4,
+      "max": 12,
+      "step": 0.5,
+      "group": "Finish"
+     },
+     {
+      "name": "pip_percent",
+      "kind": "num",
+      "label": "width of each dot as a share of the side",
+      "default": 14,
+      "unit": "%",
+      "min": 8,
+      "max": 16,
+      "step": 0.5,
+      "group": "Dots"
+     }
+    ]
+   },
+   {
+    "id": "finger_ring",
+    "name": "Ring (jewellery)",
+    "category": "household",
+    "blurb": "A finger ring or bangle: a plain band or a comfortable domed one.",
+    "keywords": "band bangle bracelet jewelry jewellery wedding finger",
+    "params": [
+     {
+      "name": "inner_diameter",
+      "kind": "num",
+      "label": "inside width (what it fits)",
+      "default": 18,
+      "unit": "mm",
+      "min": 12,
+      "max": 90,
+      "step": 1.0,
+      "help": "A typical adult finger is 16 to 20 mm.",
+      "group": "Size"
+     },
+     {
+      "name": "band_width",
+      "kind": "num",
+      "label": "width of the band",
+      "default": 6,
+      "unit": "mm",
+      "min": 2,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness of the band",
+      "default": 2,
+      "unit": "mm",
+      "min": 1,
+      "max": 6,
+      "step": 0.1,
+      "group": "Size"
+     },
+     {
+      "name": "style",
+      "kind": "choice",
+      "label": "style",
+      "default": "domed",
+      "choices": [
+       {
+        "value": "flat",
+        "label": "flat band"
+       },
+       {
+        "value": "domed",
+        "label": "domed (comfort fit)"
+       }
+      ],
+      "group": "Style"
+     }
+    ]
+   },
+   {
+    "id": "tealight_holder",
+    "name": "Tealight holder",
+    "category": "household",
+    "blurb": "A holder that a tealight candle sits in.",
+    "keywords": "candle votive light lantern led diffuser",
+    "params": [
+     {
+      "name": "outer_diameter",
+      "kind": "num",
+      "label": "width across the outside",
+      "default": 60,
+      "unit": "mm",
+      "min": 40,
+      "max": 120,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 35,
+      "unit": "mm",
+      "min": 15,
+      "max": 80,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "pocket_diameter",
+      "kind": "num",
+      "label": "width of the candle pocket",
+      "default": 39.5,
+      "unit": "mm",
+      "min": 20,
+      "max": 100,
+      "step": 1.0,
+      "help": "A standard tealight is about 38 mm across.",
+      "group": "Pocket"
+     },
+     {
+      "name": "pocket_depth",
+      "kind": "num",
+      "label": "depth of the pocket",
+      "default": 14,
+      "unit": "mm",
+      "min": 8,
+      "max": 25,
+      "step": 0.5,
+      "group": "Pocket"
+     }
+    ]
+   },
+   {
+    "id": "spur_gear",
+    "name": "Spur gear",
+    "category": "mechanical",
+    "blurb": "A straight-cut gear with proper involute teeth. Two gears mesh when their tooth sizes match.",
+    "keywords": "cog gearwheel pinion involute transmission drive",
+    "params": [
+     {
+      "name": "module",
+      "kind": "num",
+      "label": "tooth size (module)",
+      "default": 2,
+      "unit": "mm",
+      "min": 0.5,
+      "max": 5,
+      "step": 0.25,
+      "help": "Two gears only mesh if this is the same on both.",
+      "group": "Teeth"
+     },
+     {
+      "name": "teeth",
+      "kind": "int",
+      "label": "number of teeth",
+      "default": 20,
+      "min": 8,
+      "max": 80,
+      "step": 1,
+      "group": "Teeth"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 8,
+      "unit": "mm",
+      "min": 2,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "bore",
+      "kind": "num",
+      "label": "shaft hole width (0 for none)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0,
+      "max": 60,
+      "step": 1.0,
+      "group": "Shaft"
+     }
+    ]
+   },
+   {
+    "id": "gear_rack",
+    "name": "Gear rack",
+    "category": "mechanical",
+    "blurb": "A straight bar of teeth that a gear rolls along.",
+    "keywords": "linear gear toothed bar rail",
+    "params": [
+     {
+      "name": "module",
+      "kind": "num",
+      "label": "tooth size (module)",
+      "default": 2,
+      "unit": "mm",
+      "min": 0.5,
+      "max": 5,
+      "step": 0.25,
+      "help": "Must match the gear it drives.",
+      "group": "Teeth"
+     },
+     {
+      "name": "teeth",
+      "kind": "int",
+      "label": "number of teeth",
+      "default": 10,
+      "min": 3,
+      "max": 40,
+      "step": 1,
+      "group": "Teeth"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 8,
+      "unit": "mm",
+      "min": 2,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "base_height",
+      "kind": "num",
+      "label": "height of the bar under the teeth",
+      "default": 6,
+      "unit": "mm",
+      "min": 2,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "pulley",
+    "name": "Pulley",
+    "category": "mechanical",
+    "blurb": "A grooved wheel with a flange on each side, for a belt or cord.",
+    "keywords": "belt wheel sheave cord rope groove",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across the flanges",
+      "default": 40,
+      "unit": "mm",
+      "min": 10,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "overall width",
+      "default": 14,
+      "unit": "mm",
+      "min": 6,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "groove_depth",
+      "kind": "num",
+      "label": "depth of the groove",
+      "default": 4,
+      "unit": "mm",
+      "min": 1,
+      "max": 20,
+      "step": 0.5,
+      "group": "Groove"
+     },
+     {
+      "name": "flange_thickness",
+      "kind": "num",
+      "label": "thickness of each flange",
+      "default": 2,
+      "unit": "mm",
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "group": "Groove"
+     },
+     {
+      "name": "bore",
+      "kind": "num",
+      "label": "shaft hole width (0 for none)",
+      "default": 5,
+      "unit": "mm",
+      "min": 0,
+      "max": 60,
+      "step": 1.0,
+      "group": "Shaft"
+     }
+    ]
+   },
+   {
+    "id": "bolt",
+    "name": "Bolt (hex head)",
+    "category": "mechanical",
+    "blurb": "A hex-head bolt with a real screw thread. Printed head-down.",
+    "keywords": "screw fastener hex head cap metric m8 m6 m10",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "thread width",
+      "default": 8,
+      "unit": "mm",
+      "min": 5,
+      "max": 24,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length under the head",
+      "default": 20,
+      "unit": "mm",
+      "min": 5,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "pitch",
+      "kind": "num",
+      "label": "thread pitch (distance between threads)",
+      "default": 1.25,
+      "unit": "mm",
+      "min": 0.7,
+      "max": 4,
+      "step": 0.05,
+      "group": "Thread"
+     },
+     {
+      "name": "threaded",
+      "kind": "bool",
+      "label": "cut the thread",
+      "default": true,
+      "help": "Off gives a smooth shank.",
+      "group": "Thread"
+     }
+    ]
+   },
+   {
+    "id": "nut",
+    "name": "Nut (hex)",
+    "category": "mechanical",
+    "blurb": "A hex nut with a matching screw thread, a little looser than the bolt so it turns when printed.",
+    "keywords": "hex nut fastener metric screw thread m8",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "bolt it fits (thread width)",
+      "default": 8,
+      "unit": "mm",
+      "min": 5,
+      "max": 24,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "pitch",
+      "kind": "num",
+      "label": "thread pitch",
+      "default": 1.25,
+      "unit": "mm",
+      "min": 0.7,
+      "max": 4,
+      "step": 0.05,
+      "group": "Thread"
+     },
+     {
+      "name": "fit",
+      "kind": "num",
+      "label": "extra room so it turns",
+      "default": 0.2,
+      "unit": "mm",
+      "min": 0.1,
+      "max": 0.5,
+      "step": 0.05,
+      "group": "Thread"
+     }
+    ]
+   },
+   {
+    "id": "threaded_rod",
+    "name": "Threaded rod",
+    "category": "mechanical",
+    "blurb": "A rod with a screw thread along its whole length.",
+    "keywords": "stud lead screw bolt screw thread rod studding",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "thread width",
+      "default": 8,
+      "unit": "mm",
+      "min": 5,
+      "max": 24,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 20,
+      "unit": "mm",
+      "min": 5,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "pitch",
+      "kind": "num",
+      "label": "thread pitch",
+      "default": 1.25,
+      "unit": "mm",
+      "min": 0.7,
+      "max": 4,
+      "step": 0.05,
+      "group": "Thread"
+     }
+    ]
+   },
+   {
+    "id": "standoff",
+    "name": "Standoff (spacer post)",
+    "category": "mechanical",
+    "blurb": "A post that holds a circuit board or panel off a surface.",
+    "keywords": "spacer pillar post pcb circuit board raspberry pi arduino support",
+    "params": [
+     {
+      "name": "shape",
+      "kind": "choice",
+      "label": "outside shape",
+      "default": "round",
+      "choices": [
+       {
+        "value": "round",
+        "label": "round"
+       },
+       {
+        "value": "hex",
+        "label": "hexagon"
+       }
+      ],
+      "group": "Shape"
+     },
+     {
+      "name": "outer_diameter",
+      "kind": "num",
+      "label": "width across the outside",
+      "default": 8,
+      "unit": "mm",
+      "min": 4,
+      "max": 40,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "screw hole width (0 for none)",
+      "default": 3.2,
+      "unit": "mm",
+      "min": 0,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 10,
+      "unit": "mm",
+      "min": 2,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "flanged_bushing",
+    "name": "Flanged bushing",
+    "category": "mechanical",
+    "blurb": "A sleeve with a lip at one end that stops it sliding through a hole.",
+    "keywords": "bush sleeve spacer washer grommet bearing collar",
+    "params": [
+     {
+      "name": "bore",
+      "kind": "num",
+      "label": "hole width",
+      "default": 8,
+      "unit": "mm",
+      "min": 2,
+      "max": 40,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "body_diameter",
+      "kind": "num",
+      "label": "width of the sleeve",
+      "default": 12,
+      "unit": "mm",
+      "min": 4,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "flange_diameter",
+      "kind": "num",
+      "label": "width of the lip",
+      "default": 18,
+      "unit": "mm",
+      "min": 8,
+      "max": 80,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "body_length",
+      "kind": "num",
+      "label": "length of the sleeve",
+      "default": 10,
+      "unit": "mm",
+      "min": 2,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "flange_thickness",
+      "kind": "num",
+      "label": "thickness of the lip",
+      "default": 2,
+      "unit": "mm",
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "flange",
+    "name": "Flange (bolt plate)",
+    "category": "mechanical",
+    "blurb": "A round plate with a centre hole and a ring of bolt holes.",
+    "keywords": "plate disc mounting pipe round bolt circle",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across",
+      "default": 80,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 6,
+      "unit": "mm",
+      "min": 2,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "bore",
+      "kind": "num",
+      "label": "centre hole width (0 for none)",
+      "default": 20,
+      "unit": "mm",
+      "min": 0,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "bolt_count",
+      "kind": "int",
+      "label": "number of bolt holes",
+      "default": 4,
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "group": "Bolts"
+     },
+     {
+      "name": "bolt_hole",
+      "kind": "num",
+      "label": "bolt hole width",
+      "default": 5,
+      "unit": "mm",
+      "min": 2,
+      "max": 20,
+      "step": 0.5,
+      "group": "Bolts"
+     },
+     {
+      "name": "bolt_circle",
+      "kind": "num",
+      "label": "width of the circle the bolts sit on",
+      "default": 55,
+      "unit": "mm",
+      "min": 10,
+      "max": 280,
+      "step": 1.0,
+      "group": "Bolts"
+     }
+    ]
+   },
+   {
+    "id": "bearing_seat",
+    "name": "Bearing seat",
+    "category": "mechanical",
+    "blurb": "A round collar with a pocket that a standard ball bearing presses into.",
+    "keywords": "608 skate bearing pocket holder housing collar lm8uu linear",
+    "params": [
+     {
+      "name": "bearing",
+      "kind": "choice",
+      "label": "bearing",
+      "default": "608",
+      "choices": [
+       {
+        "value": "623",
+        "label": "623 (3 x 10 x 4 mm)"
+       },
+       {
+        "value": "624",
+        "label": "624 (4 x 13 x 5 mm)"
+       },
+       {
+        "value": "625",
+        "label": "625 (5 x 16 x 5 mm)"
+       },
+       {
+        "value": "608",
+        "label": "608 skate bearing (8 x 22 x 7 mm)"
+       },
+       {
+        "value": "6000",
+        "label": "6000 (10 x 26 x 8 mm)"
+       },
+       {
+        "value": "6200",
+        "label": "6200 (10 x 30 x 9 mm)"
+       },
+       {
+        "value": "6001",
+        "label": "6001 (12 x 28 x 8 mm)"
+       },
+       {
+        "value": "6202",
+        "label": "6202 (15 x 35 x 11 mm)"
+       },
+       {
+        "value": "lm8uu",
+        "label": "LM8UU linear bearing (8 x 15 x 24 mm)"
+       }
+      ],
+      "group": "Bearing"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall around the bearing",
+      "default": 3,
+      "unit": "mm",
+      "min": 2,
+      "max": 12,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "fit",
+      "kind": "num",
+      "label": "extra room in the pocket",
+      "default": 0.15,
+      "unit": "mm",
+      "min": 0,
+      "max": 0.6,
+      "step": 0.1,
+      "help": "0.1 to 0.2 is a press fit for most printers.",
+      "group": "Bearing"
+     },
+     {
+      "name": "floor",
+      "kind": "num",
+      "label": "thickness of the floor behind the bearing",
+      "default": 2,
+      "unit": "mm",
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "shaft_coupler",
+    "name": "Shaft coupler",
+    "category": "mechanical",
+    "blurb": "A tube with a different-size hole in each end, to join two shafts.",
+    "keywords": "motor stepper joiner adapter sleeve connect shaft",
+    "params": [
+     {
+      "name": "bore_a",
+      "kind": "num",
+      "label": "hole width at one end",
+      "default": 5,
+      "unit": "mm",
+      "min": 2,
+      "max": 30,
+      "step": 0.5,
+      "group": "Holes"
+     },
+     {
+      "name": "bore_b",
+      "kind": "num",
+      "label": "hole width at the other end",
+      "default": 8,
+      "unit": "mm",
+      "min": 2,
+      "max": 30,
+      "step": 0.5,
+      "group": "Holes"
+     },
+     {
+      "name": "outer_diameter",
+      "kind": "num",
+      "label": "width across the outside",
+      "default": 22,
+      "unit": "mm",
+      "min": 8,
+      "max": 70,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 30,
+      "unit": "mm",
+      "min": 10,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "set_screws",
+      "kind": "bool",
+      "label": "holes for grub screws",
+      "default": true,
+      "group": "Holes"
+     }
+    ]
+   },
+   {
+    "id": "l_bracket",
+    "name": "L bracket",
+    "category": "mechanical",
+    "blurb": "A right-angle bracket to join two surfaces, with optional screw holes and a gusset.",
+    "keywords": "angle corner shelf brace support right angle square",
+    "params": [
+     {
+      "name": "leg_a",
+      "kind": "num",
+      "label": "length of the flat leg",
+      "default": 40,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "leg_b",
+      "kind": "num",
+      "label": "height of the upright leg",
+      "default": 40,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 20,
+      "unit": "mm",
+      "min": 4,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 3,
+      "unit": "mm",
+      "min": 1.5,
+      "max": 20,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "hole_count",
+      "kind": "int",
+      "label": "screw holes in each leg",
+      "default": 1,
+      "min": 0,
+      "max": 4,
+      "step": 1,
+      "group": "Holes"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "screw hole width",
+      "default": 4.5,
+      "unit": "mm",
+      "min": 2,
+      "max": 12,
+      "step": 0.5,
+      "group": "Holes"
+     },
+     {
+      "name": "gusset",
+      "kind": "bool",
+      "label": "brace across the corner",
+      "default": false,
+      "group": "Strength"
+     }
+    ]
+   },
+   {
+    "id": "pipe_clamp",
+    "name": "Pipe clamp (saddle)",
+    "category": "mechanical",
+    "blurb": "A strap that holds a pipe, rod or tube against a wall. It has an ear with a screw hole on each side.",
+    "keywords": "saddle strap holder bracket conduit tube rod clip clamp",
+    "params": [
+     {
+      "name": "pipe_diameter",
+      "kind": "num",
+      "label": "width of the pipe it holds",
+      "default": 25,
+      "unit": "mm",
+      "min": 4,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "strap_width",
+      "kind": "num",
+      "label": "width of the strap",
+      "default": 12,
+      "unit": "mm",
+      "min": 4,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness of the strap",
+      "default": 3,
+      "unit": "mm",
+      "min": 1.5,
+      "max": 10,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "ear_length",
+      "kind": "num",
+      "label": "length of each ear",
+      "default": 14,
+      "unit": "mm",
+      "min": 6,
+      "max": 50,
+      "step": 1.0,
+      "group": "Ears"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "screw hole width",
+      "default": 4.5,
+      "unit": "mm",
+      "min": 2,
+      "max": 12,
+      "step": 0.5,
+      "group": "Ears"
+     }
+    ]
+   },
+   {
+    "id": "mounting_plate",
+    "name": "Mounting plate (hole grid)",
+    "category": "mechanical",
+    "blurb": "A flat plate with a grid of screw holes.",
+    "keywords": "base plate board panel backplate screw holes grid",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 80,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth",
+      "default": 60,
+      "unit": "mm",
+      "min": 10,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 4,
+      "unit": "mm",
+      "min": 1,
+      "max": 20,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "columns",
+      "kind": "int",
+      "label": "holes across",
+      "default": 2,
+      "min": 1,
+      "max": 8,
+      "step": 1,
+      "group": "Holes"
+     },
+     {
+      "name": "rows",
+      "kind": "int",
+      "label": "holes back to front",
+      "default": 2,
+      "min": 1,
+      "max": 8,
+      "step": 1,
+      "group": "Holes"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "hole width",
+      "default": 4,
+      "unit": "mm",
+      "min": 2,
+      "max": 12,
+      "step": 0.5,
+      "group": "Holes"
+     },
+     {
+      "name": "margin",
+      "kind": "num",
+      "label": "distance from the edge to the first hole",
+      "default": 8,
+      "unit": "mm",
+      "min": 4,
+      "max": 40,
+      "step": 1.0,
+      "group": "Holes"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded corners",
+      "default": 4,
+      "unit": "mm",
+      "min": 0,
+      "max": 30,
+      "step": 0.5,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "nema_plate",
+    "name": "Motor mounting plate",
+    "category": "mechanical",
+    "blurb": "A plate that bolts a stepper motor on: the right bolt pattern and centre hole for the size you pick.",
+    "keywords": "stepper motor nema 17 23 14 11 34 bracket mount cnc 3d printer",
+    "params": [
+     {
+      "name": "motor",
+      "kind": "choice",
+      "label": "motor size",
+      "default": "nema17",
+      "choices": [
+       {
+        "value": "nema11",
+        "label": "NEMA 11 (28 mm)"
+       },
+       {
+        "value": "nema14",
+        "label": "NEMA 14 (35 mm)"
+       },
+       {
+        "value": "nema17",
+        "label": "NEMA 17 (42 mm)"
+       },
+       {
+        "value": "nema23",
+        "label": "NEMA 23 (57 mm)"
+       },
+       {
+        "value": "nema34",
+        "label": "NEMA 34 (86 mm)"
+       }
+      ],
+      "group": "Motor"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 5,
+      "unit": "mm",
+      "min": 2,
+      "max": 20,
+      "step": 0.5,
+      "group": "Plate"
+     },
+     {
+      "name": "margin",
+      "kind": "num",
+      "label": "how far the plate reaches past the motor",
+      "default": 6,
+      "unit": "mm",
+      "min": 2,
+      "max": 30,
+      "step": 0.5,
+      "group": "Plate"
+     },
+     {
+      "name": "clearance",
+      "kind": "num",
+      "label": "extra room round the motor boss",
+      "default": 0.3,
+      "unit": "mm",
+      "min": 0,
+      "max": 1,
+      "step": 0.1,
+      "group": "Motor"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded corners",
+      "default": 4,
+      "unit": "mm",
+      "min": 0,
+      "max": 20,
+      "step": 0.5,
+      "group": "Finish"
+     }
+    ]
+   },
+   {
+    "id": "hinge_leaf",
+    "name": "Hinge (one leaf)",
+    "category": "mechanical",
+    "blurb": "One half of a barrel hinge. Print side A and side B, then slide a pin through.",
+    "keywords": "door lid box barrel pin pivot joint",
+    "params": [
+     {
+      "name": "side",
+      "kind": "choice",
+      "label": "which half",
+      "default": "a",
+      "choices": [
+       {
+        "value": "a",
+        "label": "A"
+       },
+       {
+        "value": "b",
+        "label": "B"
+       }
+      ],
+      "help": "The two halves have their knuckles on alternate positions.",
+      "group": "Hinge"
+     },
+     {
+      "name": "leaf_width",
+      "kind": "num",
+      "label": "width of the flat leaf",
+      "default": 30,
+      "unit": "mm",
+      "min": 10,
+      "max": 100,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length along the hinge",
+      "default": 45,
+      "unit": "mm",
+      "min": 15,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness of the leaf",
+      "default": 3,
+      "unit": "mm",
+      "min": 1.5,
+      "max": 10,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "barrel_diameter",
+      "kind": "num",
+      "label": "width of the barrel",
+      "default": 9,
+      "unit": "mm",
+      "min": 5,
+      "max": 30,
+      "step": 0.5,
+      "group": "Barrel"
+     },
+     {
+      "name": "pin_diameter",
+      "kind": "num",
+      "label": "pin hole width",
+      "default": 3.4,
+      "unit": "mm",
+      "min": 1.5,
+      "max": 10,
+      "step": 0.5,
+      "group": "Barrel"
+     },
+     {
+      "name": "knuckles",
+      "kind": "int",
+      "label": "number of knuckles (both halves together)",
+      "default": 5,
+      "min": 2,
+      "max": 9,
+      "step": 1,
+      "group": "Barrel"
+     },
+     {
+      "name": "gap",
+      "kind": "num",
+      "label": "gap between knuckles",
+      "default": 0.4,
+      "unit": "mm",
+      "min": 0.2,
+      "max": 1,
+      "step": 0.1,
+      "group": "Barrel"
+     },
+     {
+      "name": "screw_holes",
+      "kind": "int",
+      "label": "screw holes in the leaf",
+      "default": 2,
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "group": "Holes"
+     },
+     {
+      "name": "screw_diameter",
+      "kind": "num",
+      "label": "screw hole width",
+      "default": 3.5,
+      "unit": "mm",
+      "min": 2,
+      "max": 8,
+      "step": 0.5,
+      "group": "Holes"
+     }
+    ]
+   },
+   {
+    "id": "cable_clip",
+    "name": "Cable clip",
+    "category": "mechanical",
+    "blurb": "A clip that holds a cable or wire. Push it in from the top; screw the base down.",
+    "keywords": "wire holder organiser organizer cord management usb hose snap",
+    "params": [
+     {
+      "name": "cable_diameter",
+      "kind": "num",
+      "label": "width of the cable",
+      "default": 6,
+      "unit": "mm",
+      "min": 2,
+      "max": 30,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 6,
+      "step": 0.1,
+      "group": "Size"
+     },
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width (along the cable)",
+      "default": 10,
+      "unit": "mm",
+      "min": 6,
+      "max": 40,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "tab_length",
+      "kind": "num",
+      "label": "length of each foot",
+      "default": 10,
+      "unit": "mm",
+      "min": 6,
+      "max": 30,
+      "step": 0.5,
+      "group": "Base"
+     },
+     {
+      "name": "base_thickness",
+      "kind": "num",
+      "label": "thickness of the base",
+      "default": 2.4,
+      "unit": "mm",
+      "min": 1.5,
+      "max": 6,
+      "step": 0.1,
+      "group": "Base"
+     },
+     {
+      "name": "screw_holes",
+      "kind": "bool",
+      "label": "screw holes in the feet",
+      "default": true,
+      "group": "Base"
+     },
+     {
+      "name": "hole_diameter",
+      "kind": "num",
+      "label": "screw hole width",
+      "default": 3.5,
+      "unit": "mm",
+      "min": 2,
+      "max": 6,
+      "step": 0.1,
+      "when": {
+       "param": "screw_holes",
+       "equals": true
+      },
+      "group": "Base"
+     }
+    ]
+   },
+   {
+    "id": "knob",
+    "name": "Knob",
+    "category": "mechanical",
+    "blurb": "A round knob for a shaft, with a scalloped grip and an optional flat for a D-shaped shaft.",
+    "keywords": "handle dial control potentiometer nob grip turn",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width",
+      "default": 35,
+      "unit": "mm",
+      "min": 10,
+      "max": 120,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 18,
+      "unit": "mm",
+      "min": 5,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "grips",
+      "kind": "int",
+      "label": "number of grip scallops (0 for smooth)",
+      "default": 8,
+      "min": 0,
+      "max": 24,
+      "step": 1,
+      "group": "Grip"
+     },
+     {
+      "name": "bore",
+      "kind": "num",
+      "label": "shaft hole width (0 for none)",
+      "default": 6,
+      "unit": "mm",
+      "min": 0,
+      "max": 30,
+      "step": 0.5,
+      "group": "Shaft"
+     },
+     {
+      "name": "d_flat",
+      "kind": "bool",
+      "label": "flat on the shaft hole, for a D-shaped shaft",
+      "default": true,
+      "group": "Shaft"
+     }
+    ]
+   },
+   {
+    "id": "wheel",
+    "name": "Wheel",
+    "category": "mechanical",
+    "blurb": "A wheel with a hub, a rim and optional spokes.",
+    "keywords": "castor caster roller tyre tire cog pulley spoke",
+    "params": [
+     {
+      "name": "diameter",
+      "kind": "num",
+      "label": "width across",
+      "default": 60,
+      "unit": "mm",
+      "min": 20,
+      "max": 200,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width of the tyre",
+      "default": 12,
+      "unit": "mm",
+      "min": 4,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "hub_diameter",
+      "kind": "num",
+      "label": "width of the hub",
+      "default": 16,
+      "unit": "mm",
+      "min": 6,
+      "max": 60,
+      "step": 1.0,
+      "group": "Hub"
+     },
+     {
+      "name": "bore",
+      "kind": "num",
+      "label": "axle hole width",
+      "default": 5,
+      "unit": "mm",
+      "min": 2,
+      "max": 40,
+      "step": 1.0,
+      "group": "Hub"
+     },
+     {
+      "name": "spokes",
+      "kind": "int",
+      "label": "number of spokes (0 for a solid wheel)",
+      "default": 5,
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "group": "Spokes"
+     },
+     {
+      "name": "rim",
+      "kind": "num",
+      "label": "thickness of the rim",
+      "default": 4,
+      "unit": "mm",
+      "min": 2,
+      "max": 15,
+      "step": 0.5,
+      "group": "Spokes"
+     }
+    ]
+   },
+   {
+    "id": "project_box",
+    "name": "Project box (open top)",
+    "category": "enclosures",
+    "blurb": "An open box for electronics, with screw posts in the corners and optional vent slots. Print a lid to match.",
+    "keywords": "enclosure case housing electronics arduino raspberry pi esp32 pcb box shell",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 80,
+      "unit": "mm",
+      "min": 30,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "depth",
+      "kind": "num",
+      "label": "depth",
+      "default": 60,
+      "unit": "mm",
+      "min": 30,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 30,
+      "unit": "mm",
+      "min": 15,
+      "max": 150,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 6,
+      "step": 0.1,
+      "group": "Walls"
+     },
+     {
+      "name": "floor",
+      "kind": "num",
+      "label": "floor thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 6,
+      "step": 0.1,
+      "group": "Walls"
+     },
+     {
+      "name": "corner_radius",
+      "kind": "num",
+      "label": "rounded corners",
+      "default": 3,
+      "unit": "mm",
+      "min": 0,
+      "max": 20,
+      "step": 0.5,
+      "group": "Finish"
+     },
+     {
+      "name": "posts",
+      "kind": "bool",
+      "label": "screw posts in the corners",
+      "default": true,
+      "help": "For screwing a lid down.",
+      "group": "Screw posts"
+     },
+     {
+      "name": "post_diameter",
+      "kind": "num",
+      "label": "post width",
+      "default": 7,
+      "unit": "mm",
+      "min": 5,
+      "max": 12,
+      "step": 0.5,
+      "when": {
+       "param": "posts",
+       "equals": true
+      },
+      "group": "Screw posts"
+     },
+     {
+      "name": "post_hole",
+      "kind": "num",
+      "label": "screw hole width",
+      "default": 2.6,
+      "unit": "mm",
+      "min": 1.5,
+      "max": 5,
+      "step": 0.1,
+      "when": {
+       "param": "posts",
+       "equals": true
+      },
+      "group": "Screw posts"
+     },
+     {
+      "name": "vent_slots",
+      "kind": "int",
+      "label": "vent slots in the front and back (0 for none)",
+      "default": 0,
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "group": "Ventilation"
+     }
+    ]
+   },
+   {
+    "id": "vent_panel",
+    "name": "Vent panel (grille)",
+    "category": "enclosures",
+    "blurb": "A flat panel with parallel slots, for airflow through a case or cover.",
+    "keywords": "grille fan louvre louver air cooling vent filter cover",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 60,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height",
+      "default": 40,
+      "unit": "mm",
+      "min": 20,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness",
+      "default": 2.4,
+      "unit": "mm",
+      "min": 1.5,
+      "max": 10,
+      "step": 0.5,
+      "group": "Size"
+     },
+     {
+      "name": "frame",
+      "kind": "num",
+      "label": "solid frame around the slots",
+      "default": 5,
+      "unit": "mm",
+      "min": 2,
+      "max": 20,
+      "step": 0.5,
+      "group": "Slots"
+     },
+     {
+      "name": "slot_width",
+      "kind": "num",
+      "label": "slot width",
+      "default": 2,
+      "unit": "mm",
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "group": "Slots"
+     },
+     {
+      "name": "bar_width",
+      "kind": "num",
+      "label": "bar between slots",
+      "default": 2,
+      "unit": "mm",
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "group": "Slots"
+     }
+    ]
+   },
+   {
+    "id": "cable_grommet",
+    "name": "Cable grommet",
+    "category": "enclosures",
+    "blurb": "A ring that snaps into a hole in a panel and protects a cable. Split it to fit over a plug.",
+    "keywords": "bushing wire pass-through panel hole desk cable management gland",
+    "params": [
+     {
+      "name": "panel_hole",
+      "kind": "num",
+      "label": "width of the hole in the panel",
+      "default": 28,
+      "unit": "mm",
+      "min": 8,
+      "max": 80,
+      "step": 1.0,
+      "group": "Fit"
+     },
+     {
+      "name": "panel_thickness",
+      "kind": "num",
+      "label": "thickness of the panel",
+      "default": 3,
+      "unit": "mm",
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "group": "Fit"
+     },
+     {
+      "name": "cable_hole",
+      "kind": "num",
+      "label": "width of the cable opening",
+      "default": 16,
+      "unit": "mm",
+      "min": 3,
+      "max": 60,
+      "step": 1.0,
+      "group": "Cable"
+     },
+     {
+      "name": "flange_overhang",
+      "kind": "num",
+      "label": "how far the outer lip reaches",
+      "default": 4,
+      "unit": "mm",
+      "min": 2,
+      "max": 15,
+      "step": 0.5,
+      "group": "Cable"
+     },
+     {
+      "name": "split",
+      "kind": "bool",
+      "label": "split it so a cable can be slipped in",
+      "default": false,
+      "group": "Cable"
+     }
+    ]
+   },
+   {
+    "id": "battery_holder",
+    "name": "Battery holder",
+    "category": "enclosures",
+    "blurb": "An open tray that holds 1 to 8 cells side by side.",
+    "keywords": "aa aaa 18650 21700 cell pack power case tray",
+    "params": [
+     {
+      "name": "cell",
+      "kind": "choice",
+      "label": "battery",
+      "default": "aa",
+      "choices": [
+       {
+        "value": "aaa",
+        "label": "AAA"
+       },
+       {
+        "value": "aa",
+        "label": "AA"
+       },
+       {
+        "value": "18650",
+        "label": "18650 lithium cell"
+       },
+       {
+        "value": "21700",
+        "label": "21700 lithium cell"
+       }
+      ],
+      "group": "Battery"
+     },
+     {
+      "name": "count",
+      "kind": "int",
+      "label": "number of cells",
+      "default": 2,
+      "min": 1,
+      "max": 8,
+      "step": 1,
+      "group": "Battery"
+     },
+     {
+      "name": "wall",
+      "kind": "num",
+      "label": "wall thickness",
+      "default": 2,
+      "unit": "mm",
+      "min": 1.2,
+      "max": 4,
+      "step": 0.1,
+      "group": "Walls"
+     },
+     {
+      "name": "fit",
+      "kind": "num",
+      "label": "extra room round each cell",
+      "default": 0.4,
+      "unit": "mm",
+      "min": 0,
+      "max": 1,
+      "step": 0.1,
+      "group": "Battery"
+     }
+    ]
+   },
+   {
+    "id": "angle",
+    "name": "Angle bar (L)",
+    "category": "sections",
+    "blurb": "A bar with an L-shaped end, lying on its long side.",
+    "keywords": "l bracket angle iron corner profile section",
+    "params": [
+     {
+      "name": "leg_a",
+      "kind": "num",
+      "label": "width of the flat leg",
+      "default": 40,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "leg_b",
+      "kind": "num",
+      "label": "height of the upright leg",
+      "default": 40,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "thickness",
+      "kind": "num",
+      "label": "thickness of both legs",
+      "default": 4,
+      "unit": "mm",
+      "min": 1,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 60,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "tee",
+    "name": "T bar",
+    "category": "sections",
+    "blurb": "A bar with a T-shaped end, standing on its crossbar.",
+    "keywords": "t section profile beam tee",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width of the crossbar",
+      "default": 40,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "overall height",
+      "default": 30,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "flange",
+      "kind": "num",
+      "label": "thickness of the crossbar",
+      "default": 4,
+      "unit": "mm",
+      "min": 1,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "web",
+      "kind": "num",
+      "label": "thickness of the stem",
+      "default": 4,
+      "unit": "mm",
+      "min": 1,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 60,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "channel",
+    "name": "U channel",
+    "category": "sections",
+    "blurb": "A bar with a U-shaped end, open at the top.",
+    "keywords": "u channel gutter trough rail track c section",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width",
+      "default": 30,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "height of the sides",
+      "default": 20,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "flange",
+      "kind": "num",
+      "label": "thickness of the sides",
+      "default": 3,
+      "unit": "mm",
+      "min": 1,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "web",
+      "kind": "num",
+      "label": "thickness of the floor",
+      "default": 3,
+      "unit": "mm",
+      "min": 1,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 60,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "ibeam",
+    "name": "I beam",
+    "category": "sections",
+    "blurb": "A bar with an I-shaped end, like a steel girder.",
+    "keywords": "i beam girder h section joist profile",
+    "params": [
+     {
+      "name": "width",
+      "kind": "num",
+      "label": "width of the flanges",
+      "default": 30,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "height",
+      "kind": "num",
+      "label": "overall height",
+      "default": 30,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "flange",
+      "kind": "num",
+      "label": "thickness of each flange",
+      "default": 4,
+      "unit": "mm",
+      "min": 1,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "web",
+      "kind": "num",
+      "label": "thickness of the middle web",
+      "default": 4,
+      "unit": "mm",
+      "min": 1,
+      "max": 50,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 60,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   },
+   {
+    "id": "tslot",
+    "name": "T-slot rail (2020 style)",
+    "category": "sections",
+    "blurb": "Aluminium-extrusion style rail with slots on all four sides.",
+    "keywords": "2020 aluminium extrusion v-slot rail profile frame 3030 4040",
+    "params": [
+     {
+      "name": "size",
+      "kind": "num",
+      "label": "width and height",
+      "default": 20,
+      "unit": "mm",
+      "min": 10,
+      "max": 60,
+      "step": 1.0,
+      "group": "Size"
+     },
+     {
+      "name": "length",
+      "kind": "num",
+      "label": "length",
+      "default": 60,
+      "unit": "mm",
+      "min": 5,
+      "max": 300,
+      "step": 1.0,
+      "group": "Size"
+     }
+    ]
+   }
+  ]
+ },
+ "preview_box_50_20_10": {
+  "status": 200,
+  "x_size_mm": "50,20,10",
+  "x_volume_cm3": "10",
+  "stl_b64": "U1RMIEV4cG9ydGVkIGJ5IE9wZW4gQ0FTQ0FERSBUZWNobm9sb2d5IFtkZXYub3BlbmNhc2NhZGUub3JnXQAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAACAvwAAAAAAAAAAAADIwQAAIEEAAAAAAADIwQAAIMEAAAAAAADIwQAAIMEAACBBAAAAAIC/AAAAAAAAAAAAAMjBAAAgQQAAAAAAAMjBAAAgwQAAIEEAAMjBAAAgQQAAIEEAAAAAAAAAAIC/AAAAAAAAyEEAACDBAAAAAAAAyMEAACDBAAAgQQAAyMEAACDBAAAAAAAAAAAAAAAAgL8AAAAAAADIQQAAIMEAAAAAAADIQQAAIMEAACBBAADIwQAAIMEAACBBAAAAAIA/AAAAAAAAAAAAAMhBAAAgQQAAAAAAAMhBAAAgwQAAIEEAAMhBAAAgwQAAAAAAAAAAgD8AAAAAAAAAgAAAyEEAACBBAAAAAAAAyEEAACBBAAAgQQAAyEEAACDBAAAgQQAAAAAAAAAAgD8AAAAAAADIQQAAIEEAAAAAAADIwQAAIEEAAAAAAADIwQAAIEEAACBBAAAAAAAAAACAPwAAAIAAAMhBAAAgQQAAAAAAAMjBAAAgQQAAIEEAAMhBAAAgQQAAIEEAAAAAAAAAAAAAAACAvwAAyEEAACDBAAAAAAAAyMEAACDBAAAAAAAAyMEAACBBAAAAAAAAAAAAgAAAAIAAAIC/AADIQQAAIEEAAAAAAADIQQAAIMEAAAAAAADIwQAAIEEAAAAAAAAAAAAAAAAAAAAAgD8AAMhBAAAgwQAAIEEAAMjBAAAgQQAAIEEAAMjBAAAgwQAAIEEAAAAAAAAAAAAAAACAPwAAyEEAACBBAAAgQQAAyMEAACBBAAAgQQAAyEEAACDBAAAgQQAA"
+ },
+ "refused_gear": {
+  "status": 422,
+  "body": {
+   "reason": "The step 'body' (the spur gear): the number of teeth must be between 8 and 80, not 3.",
+   "fix": "Change the setting named above.",
+   "problems": [
+    {
+     "path": "ops[0].params",
+     "reason": "The step 'body' (the spur gear): the number of teeth must be between 8 and 80, not 3."
+    }
+   ]
+  }
+ },
+ "refused_unknown": {
+  "status": 404,
+  "body": {
+   "reason": "I do not have a shape by that name.",
+   "fix": "Pick one from the shape list."
+  }
+ },
+ "created_box": {
+  "status": 201,
+  "body": {
+   "design": "box-945ce7",
+   "revision": "01M5NHYND0J3CWK48S2VFVF1AP",
+   "seq": 1,
+   "parent": null,
+   "created_at": "2025-08-22T23:36:18Z",
+   "source": "customer",
+   "intent": "Started from the box shape.",
+   "is_head": true,
+   "name": "Box",
+   "part": {
+    "schema": 1,
+    "name": "Box",
+    "description": "Made in PrinterPilot from the box shape.",
+    "ops": [
+     {
+      "id": "body",
+      "op": "shape",
+      "kind": "box",
+      "params": {
+       "width": 40.0,
+       "depth": 30.0,
+       "height": 20.0,
+       "corner_radius": 0.0,
+       "edge_round": 0.0
+      },
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rotate_z": 0.0,
+      "mode": "add"
+     }
+    ]
+   },
+   "dimensions_mm": [
+    40.0,
+    30.0,
+    20.0
+   ],
+   "volume_cm3": 24.0,
+   "ready": false,
+   "summary": "I could not check everything: I do not know this printer's bed size, so I cannot say whether it fits.",
+   "checks": [
+    {
+     "check": "solid",
+     "status": "pass",
+     "sentence": "The shape is a sound solid.",
+     "measurement": {}
+    },
+    {
+     "check": "one_piece",
+     "status": "pass",
+     "sentence": "It is one piece.",
+     "measurement": {}
+    },
+    {
+     "check": "watertight",
+     "status": "pass",
+     "sentence": "The surface is sealed, with no holes or doubled edges.",
+     "measurement": {
+      "triangles": 12
+     }
+    },
+    {
+     "check": "bed",
+     "status": "unknown",
+     "sentence": "I do not know this printer's bed size, so I cannot say whether it fits.",
+     "measurement": {
+      "part_mm": [
+       40.0,
+       30.0,
+       20.0
+      ]
+     }
+    },
+    {
+     "check": "walls",
+     "status": "pass",
+     "sentence": "Every wall is at least 1.2 mm thick.",
+     "measurement": {
+      "thinnest_mm": 5.0,
+      "thin_area_mm2": 0.0,
+      "fail_below_mm": 0.4,
+      "one_line_below_mm": 0.8,
+      "warn_below_mm": 1.2
+     }
+    },
+    {
+     "check": "base",
+     "status": "pass",
+     "sentence": "1200 mm\u00b2 sits flat on the bed.",
+     "measurement": {
+      "base_area_mm2": 1200.0
+     }
+    },
+    {
+     "check": "overhang",
+     "status": "pass",
+     "sentence": "Nothing hangs out over empty space, so it needs no support material.",
+     "measurement": {}
+    }
+   ],
+   "printer": null,
+   "bed": null,
+   "ai": null,
+   "stamp": {
+    "kernel": "build123d",
+    "kernel_version": "0.13.0",
+    "ocp_version": "8.0.1.0",
+    "schema_version": 1,
+    "python": "3.11.14",
+    "font": {
+     "file": "Arial.ttf",
+     "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+    },
+    "created_at": "2025-08-22T23:36:18Z"
+   },
+   "files": {
+    "step": "/v1/cad/designs/box-945ce7/revisions/01M5NHYND0J3CWK48S2VFVF1AP/export?format=step",
+    "stl": "/v1/cad/designs/box-945ce7/revisions/01M5NHYND0J3CWK48S2VFVF1AP/export?format=stl",
+    "3mf": "/v1/cad/designs/box-945ce7/revisions/01M5NHYND0J3CWK48S2VFVF1AP/export?format=3mf",
+    "glb": "/v1/cad/designs/box-945ce7/revisions/01M5NHYND0J3CWK48S2VFVF1AP/export?format=glb"
+   },
+   "previous": null
+  }
+ },
+ "create_refused": {
+  "status": 422,
+  "body": {
+   "reason": "The step 'body' (the spur gear): the number of teeth must be between 8 and 80, not 3.",
+   "fix": "Fix the steps named above.",
+   "problems": [
+    {
+     "path": "ops[0].params",
+     "reason": "The step 'body' (the spur gear): the number of teeth must be between 8 and 80, not 3."
+    }
+   ]
+  }
+ },
+ "thumbnails_box_sphere": {
+  "version": "dbeb8d530a1280f1",
+  "pending": 30,
+  "failed": [],
+  "thumbs": [
+   {
+    "id": "box",
+    "stl": "U1RMIEV4cG9ydGVkIGJ5IE9wZW4gQ0FTQ0FERSBUZWNobm9sb2d5IFtkZXYub3BlbmNhc2NhZGUub3JnXQAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAACAvwAAAAAAAAAAAACgwQAAcEEAAAAAAACgwQAAcMEAAAAAAACgwQAAcMEAAKBBAAAAAIC/AAAAAAAAAAAAAKDBAABwQQAAAAAAAKDBAABwwQAAoEEAAKDBAABwQQAAoEEAAAAAAAAAAIC/AAAAAAAAoEEAAHDBAAAAAAAAoMEAAHDBAACgQQAAoMEAAHDBAAAAAAAAAAAAAAAAgL8AAAAAAACgQQAAcMEAAAAAAACgQQAAcMEAAKBBAACgwQAAcMEAAKBBAAAAAIA/AAAAAAAAAAAAAKBBAABwQQAAAAAAAKBBAABwwQAAoEEAAKBBAABwwQAAAAAAAAAAgD8AAAAAAAAAgAAAoEEAAHBBAAAAAAAAoEEAAHBBAACgQQAAoEEAAHDBAACgQQAAAAAAAAAAgD8AAAAAAACgQQAAcEEAAAAAAACgwQAAcEEAAAAAAACgwQAAcEEAAKBBAAAAAAAAAACAPwAAAIAAAKBBAABwQQAAAAAAAKDBAABwQQAAoEEAAKBBAABwQQAAoEEAAAAAAIAAAAAAAACAvwAAoEEAAHBBAAAAAAAAoMEAAHDBAAAAAAAAoMEAAHBBAAAAAAAAAAAAAAAAAIAAAIC/AACgQQAAcEEAAAAAAACgQQAAcMEAAAAAAACgwQAAcMEAAAAAAAAAAAAAAAAAAAAAgD8AAKBBAABwQQAAoEEAAKDBAABwQQAAoEEAAKDBAABwwQAAoEEAAAAAAAAAAAAAAACAPwAAoEEAAHBBAACgQQAAoMEAAHDBAACgQQAAoEEAAHDBAACgQQAA"
+   }
+  ],
+  "more": [
+   "sphere"
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "id": 78219,
+ "url": "https://www.myminifactory.com/object/3d-print-dragon-planter-78219",
+ "name": "Sample dragon 03",
+ "description": "A planter",
+ "description_html": "<p>A <b>planter</b> shaped like a dragon.</p><iframe src=x></iframe>",
+ "views": 900,
+ "likes": 321,
+ "featured": true,
+ "designer": {
+  "username": "sample_maker",
+  "name": "sample_maker",
+  "profile_url": "https://www.myminifactory.com/users/sample_maker",
+  "avatar_url": "https://dl4.myminifactory.com/avatars/picture_af2bdb.png",
+  "avatar_thumbnail_url": "https://dl4.myminifactory.com/avatars/sample_thumb.png",
+  "bio": "<p>Minis <b>for all</b></p>",
+  "followers": 5000,
+  "objects": 900
+ },
+ "images": [
+  {
+   "id": 2,
+   "is_primary": false,
+   "standard": {
+    "url": "https://dl4.myminifactory.com/object-assets/1/std2.jpg"
+   },
+   "thumbnail": {
+    "url": "https://evil.example.com/t.jpg"
+   }
+  },
+  {
+   "id": 1,
+   "is_primary": true,
+   "original": {
+    "url": "https://dl4.myminifactory.com/object-assets/1/picture_14e0ff.jpg"
+   },
+   "standard": {
+    "url": "https://dl4.myminifactory.com/object-assets/1/std.jpg"
+   },
+   "thumbnail": {
+    "url": "https://dl4.myminifactory.com/object-assets/1/thumb.jpg"
+   }
+  }
+ ],
+ "licenses": [
+  {
+   "type": "commercial-use",
+   "value": false
+  },
+  {
+   "type": "remix",
+   "value": true
+  },
+  {
+   "type": "store",
+   "value": false
+  }
+ ],
+ "license": "Creative Commons - Attribution - Non-Commercial",
+ "categories": [
+  {
+   "id": 7,
+   "name": "Home"
+  }
+ ],
+ "tags": [
+  "planter",
+  "dragon"
+ ]
+}

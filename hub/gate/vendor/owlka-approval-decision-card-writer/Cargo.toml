@@ -1,0 +1,14 @@
+[package]
+name = "owlka-approval-decision-card-writer"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka approval-gate SERVICE 4 (T3): DecisionCardWriterService — the structured-answer (decision-card) writer. Runs the live menu write -> grade -> regenerate loop with the decision-framed floor and maps onto the contract CardContent. Depends ONLY on the contract + leaf crates; NEVER on another service crate."
+
+[dependencies]
+owlka-approval-contract = { path = "../owlka-approval-contract" }
+owlka-card-prose = { path = "../owlka-card-prose" }
+owlka-card-grader = { path = "../owlka-card-grader" }
+owlka-context-brief = { path = "../owlka-context-brief" }
+owlka-vocab = { path = "../owlka-vocab" }

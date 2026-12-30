@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- The ONLY entitlement this extension has: the Keychain group it shares with the app, where the hub sign-in and the
+	     relay key live (PrinterPilot/Shared/SharedKeychain.swift). Every profile on the team already grants TEAM.*, so
+	     this needs no capability at Apple. Deliberately NO App Group: Apple's API cannot assign one to a new bundle id,
+	     and asking for an entitlement nothing grants fails the archive (see scripts/add_widget_target.rb). -->
+	<key>keychain-access-groups</key>
+	<array>
+		<string>$(AppIdentifierPrefix)com.owlkaltd.printerpilot.shared</string>
+	</array>
+</dict>
+</plist>

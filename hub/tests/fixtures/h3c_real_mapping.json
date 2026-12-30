@@ -1,0 +1,54 @@
+{
+ "_about": "Trimmed from the hub's first-contact capture of the user's real H3C (firmware 01.01.03.00) while it ran a print started from the printer itself, 2025-03-11 (~/.local/share/printerpilot/first_contact/h3c-printing.json). Only the AMS report and the printer's own mapping for that print are kept: they are what fixes the AMS 3H ams_mapping number (bambu_mapping.flat_index).",
+ "ams": {
+  "ams": [
+   {
+    "id": "32",
+    "info": "240002006",
+    "tray": [
+     {
+      "id": "0"
+     },
+     {
+      "id": "1"
+     },
+     {
+      "id": "2"
+     },
+     {
+      "id": "3"
+     },
+     {
+      "id": "4",
+      "tray_type": "PLA",
+      "tray_color": "757575FF",
+      "tray_info_idx": "GFL99",
+      "tray_sub_brands": ""
+     },
+     {
+      "id": "5"
+     },
+     {
+      "id": "6"
+     },
+     {
+      "id": "7"
+     },
+     {
+      "id": "8"
+     }
+    ]
+   }
+  ],
+  "tray_now": "255"
+ },
+ "ams_mapping": [
+  132
+ ],
+ "ams_mapping2": [
+  {
+   "ams_id": 32,
+   "slot_id": 4
+  }
+ ]
+}

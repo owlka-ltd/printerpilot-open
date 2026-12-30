@@ -1,0 +1,24 @@
+[package]
+name = "printerpilot-mesh"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "The hub's fast model reader: a 3MF's meshes read, simplified and packed for the 3D viewer on every core. Run by hub/printerpilot_hub/fast_mesh.py; without it the hub does the same work in Python."
+
+# Few and permissive (docs/POLICY-LICENCES.md): MIT or Apache-2.0, and zlib-rs, which flate2 uses here, is Zlib. No C compiler
+# is needed on any platform.
+[dependencies]
+crc32fast = "1"
+flate2 = { version = "1.1", default-features = false, features = ["zlib-rs"] }
+memchr = "2"
+rayon = "1"
+rustc-hash = "2"
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+# A bug in any thread ends the program at once, and the hub does the file in Python: never a program that waits for a dead thread.
+panic = "abort"

@@ -1,0 +1,16 @@
+[
+ {
+  "id": 1,
+  "body": "Printed great",
+  "user": {
+   "name": "maker1",
+   "thumbnail": "https://cdn.thingiverse.com/a.jpg"
+  },
+  "added": "2020-01-01T00:00:00+00:00"
+ },
+ {
+  "id": 2,
+  "is_deleted": true,
+  "body": "x"
+ }
+]

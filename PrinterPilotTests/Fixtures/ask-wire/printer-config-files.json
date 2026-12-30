@@ -1,0 +1,41 @@
+{
+ "count": 6,
+ "files": [
+  {
+   "path": "blob.cfg",
+   "readable": true,
+   "size": 8,
+   "why_not": null
+  },
+  {
+   "path": "Macro.cfg.bak-2026-04-07",
+   "readable": true,
+   "size": 36,
+   "why_not": null
+  },
+  {
+   "path": "moonraker.conf",
+   "readable": true,
+   "size": 69,
+   "why_not": null
+  },
+  {
+   "path": "moonraker.conf.bkp",
+   "readable": true,
+   "size": 42,
+   "why_not": null
+  },
+  {
+   "path": "printer.cfg",
+   "readable": true,
+   "size": 94,
+   "why_not": null
+  },
+  {
+   "path": "gcode_profile.json",
+   "readable": false,
+   "size": 8,
+   "why_not": "Only printer configuration files (.cfg, .conf) can be read here."
+  }
+ ]
+}

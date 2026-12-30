@@ -1,0 +1,166 @@
+{
+ "_about": "Hub contract, 'Additional cameras' (docs/HUB-API-CONTRACT.md, PR #334): the printer's own camera first, then an extra with extra:true, kind:'rtsp', id '<printer>-xcam-<slug>'.",
+ "jpeg_b64": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAkAEADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCKiiiv0M+ECiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA//9k=",
+ "one": {
+  "alerts": [
+   {
+    "at": "2025-07-23T11:20:00Z",
+    "id": "a1",
+    "level": "warn",
+    "text": "Nozzle temperature is unstable."
+   },
+   {
+    "at": "2025-07-23T10:05:00Z",
+    "id": "a2",
+    "level": "info",
+    "text": "Filament changed on head 0."
+   }
+  ],
+  "brand": "Sovol",
+  "cameras": [
+   {
+    "id": "sv08-cam",
+    "live_url": "/v1/cameras/sv08-cam/live",
+    "name": "Chamber",
+    "note": "About one picture every few seconds, not smooth video.",
+    "snapshot_url": "/v1/cameras/sv08-cam/snapshot"
+   }
+  ],
+  "capabilities": [
+   "status",
+   "camera",
+   "files",
+   "pause",
+   "resume",
+   "stop",
+   "speed",
+   "fans",
+   "temps",
+   "start"
+  ],
+  "colour": "#1E90FF",
+  "family": "moonraker",
+  "id": "sv08",
+  "job": {
+   "eta_at": "2025-07-23T16:30:00Z",
+   "eta_confidence": "medium",
+   "file": "Dragon_Wing_SV08Max.gcode",
+   "layer": 46,
+   "plastic_g": null,
+   "progress": 0.42,
+   "started_at": "2025-07-23T09:00:00Z",
+   "thumbnail_url": null,
+   "tools_used": null,
+   "total_layers": 109
+  },
+  "materials": [],
+  "model": "SV08 Max",
+  "name": "SV08 Max",
+  "online": true,
+  "shape": "corexy_enclosed",
+  "state": "printing",
+  "temps": {
+   "bed": {
+    "current": 60.1,
+    "target": 60.0
+   },
+   "chamber": {
+    "current": 38.0,
+    "target": null
+   },
+   "nozzles": [
+    {
+     "current": 219.6,
+     "id": "0",
+     "target": 220.0
+    }
+   ]
+  },
+  "tier": "full"
+ },
+ "two": {
+  "alerts": [
+   {
+    "at": "2025-07-23T11:20:00Z",
+    "id": "a1",
+    "level": "warn",
+    "text": "Nozzle temperature is unstable."
+   },
+   {
+    "at": "2025-07-23T10:05:00Z",
+    "id": "a2",
+    "level": "info",
+    "text": "Filament changed on head 0."
+   }
+  ],
+  "brand": "Sovol",
+  "cameras": [
+   {
+    "id": "sv08-cam",
+    "live_url": "/v1/cameras/sv08-cam/live",
+    "name": "Chamber",
+    "note": "About one picture every few seconds, not smooth video.",
+    "snapshot_url": "/v1/cameras/sv08-cam/snapshot"
+   },
+   {
+    "extra": true,
+    "id": "sv08-xcam-front",
+    "kind": "rtsp",
+    "live_url": "/v1/cameras/sv08-xcam-front/live",
+    "name": "Front",
+    "snapshot_url": "/v1/cameras/sv08-xcam-front/snapshot"
+   }
+  ],
+  "capabilities": [
+   "status",
+   "camera",
+   "files",
+   "pause",
+   "resume",
+   "stop",
+   "speed",
+   "fans",
+   "temps",
+   "start"
+  ],
+  "colour": "#1E90FF",
+  "family": "moonraker",
+  "id": "sv08",
+  "job": {
+   "eta_at": "2025-07-23T16:30:00Z",
+   "eta_confidence": "medium",
+   "file": "Dragon_Wing_SV08Max.gcode",
+   "layer": 46,
+   "plastic_g": null,
+   "progress": 0.42,
+   "started_at": "2025-07-23T09:00:00Z",
+   "thumbnail_url": null,
+   "tools_used": null,
+   "total_layers": 109
+  },
+  "materials": [],
+  "model": "SV08 Max",
+  "name": "SV08 Max",
+  "online": true,
+  "shape": "corexy_enclosed",
+  "state": "printing",
+  "temps": {
+   "bed": {
+    "current": 60.1,
+    "target": 60.0
+   },
+   "chamber": {
+    "current": 38.0,
+    "target": null
+   },
+   "nozzles": [
+    {
+     "current": 219.6,
+     "id": "0",
+     "target": 220.0
+    }
+   ]
+  },
+  "tier": "full"
+ }
+}

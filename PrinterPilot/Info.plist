@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.owlkaltd.printerpilot</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>printerpilot</string>
+			</array>
+		</dict>
+	</array>
+	<!-- App Transport Security, narrowed to the ONE thing the app genuinely needs.
+	     This used to be `NSAllowsArbitraryLoads = true` with no exception domains, which is a
+	     blanket switch-off: it permitted cleartext and weak TLS to ANY host on the internet, not
+	     just to the hub. The in-app browser for MakerWorld and Printables, and the picture fetch
+	     in the arrival sheet, were both covered by that exception and should never have been.
+
+	     THE NEED is a hub on the customer's own Wi-Fi, served over plain `http` on port 8095 by a
+	     Mac that has no certificate anyone could issue for it. `NSAllowsLocalNetworking` is the
+	     narrow key for exactly that case: it permits insecure loads to unqualified hostnames, to
+	     `.local` names (which is what Bonjour resolves `_printerpilot._tcp` to — see `HubFinder`),
+	     and to the private IPv4 ranges plus link-local, which is the hub's other advertised
+	     address. It permits nothing on the public internet.
+
+	     `NSAllowsArbitraryLoads` is REMOVED rather than left alongside. It is not merely redundant:
+	     Apple's rule is that it is ignored when one of the granular keys is present, so leaving it
+	     would have no effect while reading, to anyone auditing the file, as though ATS were still
+	     off. The deployment target is iOS 26, so there is no older OS left for it to serve.
+
+	     WHAT THIS DELIBERATELY STOPS WORKING: a hub address typed by hand that is neither private
+	     nor `.local` — a public DNS name or a Tailscale `100.64/10` address — over plain `http`.
+	     That is cleartext hub credentials crossing the internet, so refusing it is the point rather
+	     than a casualty. Such a hub is still reachable over `https`, and the supported
+	     away-from-home route is the relay (`RelayHubClient`), which is TLS throughout. -->
+	<!-- The publisher's own legal pages and support address, shown in Settings. Blank: the row is hidden. -->
+	<key>PPPrivacyURL</key>
+	<string></string>
+	<key>PPTermsURL</key>
+	<string></string>
+	<key>PPSupportEmail</key>
+	<string></string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Take a photo of your print to send with a message.</string>
+	<!-- "Save Image" from the share sheet on a picture the chat showed you (a render, a plate preview). -->
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Save a picture from the chat to your Photos.</string>
+	<!-- Without this iOS refuses every Activity.request() with no visible reason. -->
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<!-- NSSupportsLiveActivitiesFrequentUpdates is deliberately NOT set. It raises the budget for
+	     PRIORITY-10 Live Activity pushes (an earlier note here said pushes were
+	     not governed by it, which was wrong). The hub stays far inside the default budget without it:
+	     routine updates go at priority 5, one an hour at 10 (print_notices.py URGENT_TILE_EVERY_S),
+	     plus starts and ends. Setting it also adds a switch to the app's page in iOS Settings. -->
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_printerpilot._tcp</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>PrinterPilot looks for your hub on your Wi-Fi so you do not have to type an address</string>
+	<key>PPHubBootstrapAddress</key>
+	<string>$(PP_HUB_ADDRESS)</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Montserrat-Regular.ttf</string>
+		<string>Montserrat-Medium.ttf</string>
+		<string>Montserrat-SemiBold.ttf</string>
+		<string>Montserrat-Bold.ttf</string>
+	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+</dict>
+</plist>

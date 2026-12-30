@@ -1,0 +1,42 @@
+{
+  "_note": "An example of Nest camera entries for printers.json (merge into each printer's entry). Ids and extra_cameras only.",
+  "printers": [
+    {
+      "id": "snapmaker-u1",
+      "extra_cameras": [
+        {
+          "name": "Nest (top)",
+          "kind": "nest",
+          "device": "EXAMPLE-NEST-DEVICE-1-0-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "credential": {
+            "keychain": {
+              "service": "printer-credentials",
+              "account": "NEST_CAMERA_TOKEN_B64"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sv08-max",
+      "extra_cameras": [
+        {
+          "name": "Front",
+          "kind": "rtsp",
+          "host": "<keep the existing Front entry as it is>"
+        },
+        {
+          "name": "Nest (side)",
+          "kind": "nest",
+          "device": "EXAMPLE-NEST-DEVICE-0-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "credential": {
+            "keychain": {
+              "service": "printer-credentials",
+              "account": "NEST_CAMERA_TOKEN_B64"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

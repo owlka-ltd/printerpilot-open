@@ -1,0 +1,62 @@
+# Checks for pull requests and main. GitHub-hosted runners only, never a self-hosted one: a pull request runs its author's
+# code, so a runner on somebody's own computer would run a stranger's code there. No secrets are used, the token is read-only,
+# and `pull_request` (not `pull_request_target`) is deliberate. `hub/tests/test_ci_is_hosted_only.py` checks all of this.
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  hub:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r hub/requirements.txt
+      - run: python hub/scripts/run_tests_chunked.py --hub-only -j 3
+  gate:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: cargo test --locked
+        working-directory: hub/gate
+  desktop:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - run: npm ci
+        working-directory: desktop
+      - run: npx tsc --noEmit && npm test
+        working-directory: desktop
+      - run: npm run fonts && npx vite build && npm run test:rust
+        working-directory: desktop
+  iphone:
+    # The app needs the iOS 26 SDK.
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: >-
+          xcodebuild build -project PrinterPilot.xcodeproj -scheme PrinterPilot
+          -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO

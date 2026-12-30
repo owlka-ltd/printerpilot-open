@@ -1,0 +1,10 @@
+[package]
+name = "owlka-spawn"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "The ONLY constructors for process spawns in this workspace: on Windows every command is created with CREATE_NO_WINDOW so a GUI-app spawn never flashes a console window; on unix they are plain constructors. A source-scan guard in the desktop crate bans raw constructor calls outside this crate."
+
+[dependencies]
+tokio = { version = "1", features = ["process"] }

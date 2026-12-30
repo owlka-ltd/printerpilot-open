@@ -1,0 +1,471 @@
+{
+  "_what": "Read-only captures from the user's Snapmaker U1 on 2025-02-11, while it was mid-print on the correctly-started run of 10x_Owl_Beacon_U1_5h48m.gcode. No command of any kind was sent. These are the measurements the tool-map gate and docs/HUB-API-EXTENSIONS.md section 6 rest on.",
+  "_the_defect": "The same file had been started hours earlier with a bare POST /printer/print/start, which carries a filename and nothing else. It printed 2 h 49 m in black where it should have been yellow, because the file's T0 addresses a MAPPING and with no mapping it fell back to head 0.",
+  "_second_capture": "A SECOND, INDEPENDENT measurement six days later (2025-02-17), on a DIFFERENT file, same printer, read-only, mid-print. It is here because one permutation could be a coincidence and two cannot: see `corroboration` at the bottom. On that file THREE of the four tools map to a head other than their own index, so a bare start would have put three of four colours on the wrong head.",
+  "file_metadata": {
+    "_source": "GET /server/files/metadata?filename=10x_Owl_Beacon_U1_5h48m.gcode",
+    "filename": "10x_Owl_Beacon_U1_5h48m.gcode",
+    "estimated_time": 22610,
+    "layer_count": 172,
+    "size": 13075411,
+    "slicer": "OrcaSlicer",
+    "slicer_version": "2.4.2",
+    "line_width": 0.42,
+    "layer_height": 0.28,
+    "first_layer_height": 0.25,
+    "first_layer_bed_temp": 65.0,
+    "first_layer_extr_temp": 220.0,
+    "chamber_temp": 0.0,
+    "print_sequence": "by layer",
+    "outer_wall_speed": 150.0,
+    "outer_wall_acceleration": 3000.0,
+    "outer_wall_speed_list": [
+      150.0
+    ],
+    "outer_wall_acceleration_list": [
+      3000.0
+    ],
+    "nozzle_diameter": 0.4,
+    "nozzle_diameter_list": [
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "nozzle_temp": [
+      220.0,
+      220.0
+    ],
+    "filament_colour": "#FCEF01;#012BF2",
+    "filament_type": "PLA;PLA",
+    "filament_name": "Snapmaker PLA @U1\";\"Snapmaker PLA @U1",
+    "filament_diameter": [
+      1.75,
+      1.75
+    ],
+    "filament_flow_ratio": [
+      0.98,
+      0.98
+    ],
+    "filament_max_volumetric_speed": [
+      21.0,
+      21.0
+    ],
+    "filament_used_mm": [
+      74218.5,
+      3890.88
+    ],
+    "filament_weight": [
+      224.93,
+      11.79
+    ],
+    "filament_weight_total": 236.72,
+    "filament_total": 78109.38
+  },
+  "print_task_config": {
+    "_source": "GET /printer/objects/query?print_task_config",
+    "extruder_map_table": [
+      3,
+      1,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "extruders_used": [
+      false,
+      true,
+      false,
+      true
+    ],
+    "filament_color_rgba": [
+      "000000FF",
+      "1E88E5FF",
+      "E72F1DFF",
+      "F8F81CFF"
+    ],
+    "filament_color": [
+      4278190080,
+      4280191205,
+      4293340957,
+      4294506524
+    ],
+    "filament_type": [
+      "PLA",
+      "PLA",
+      "PLA",
+      "PLA"
+    ],
+    "filament_sub_type": [
+      "",
+      "",
+      "SnapSpeed",
+      ""
+    ],
+    "filament_vendor": [
+      "Generic",
+      "Generic",
+      "Snapmaker",
+      "Generic"
+    ],
+    "filament_sku": [
+      0,
+      0,
+      900002,
+      0
+    ],
+    "filament_official": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "filament_exist": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "filament_color_multi": [
+      {
+        "nums": 1,
+        "alpha": 255,
+        "mode": 0,
+        "colors": [
+          "000000"
+        ]
+      },
+      {
+        "nums": 1,
+        "alpha": 255,
+        "mode": 0,
+        "colors": [
+          "1E88E5"
+        ]
+      },
+      {
+        "nums": 1,
+        "alpha": 255,
+        "mode": 0,
+        "colors": [
+          "E72F1D"
+        ]
+      },
+      {
+        "nums": 1,
+        "alpha": 255,
+        "mode": 0,
+        "colors": [
+          "F8F81C"
+        ]
+      }
+    ]
+  },
+  "console_store": {
+    "_source": "GET /server/gcode_store?count=1000 -- the printer's own record of both starts",
+    "the_bad_start": "SDCARD_PRINT_FILE FILENAME=\"10x_Owl_Beacon_U1_5h48m.gcode\"",
+    "the_touchscreens_start": "SDCARD_PRINT_FILE_WITH_PARAMETERS FILENAME=\"10x_Owl_Beacon_U1_5h48m.gcode\" MAP_TABLE=\"[[0, 3], [1, 1]]\" BED_LEVEL=\"1\" TIME_LAPSE_CAMERA=\"0\" FLOW_CALIBRATE=\"0\" FLOW_CALIBRATE_EXTRUDERS=\"[]\" END_UNLOAD_FILAMENT=\"[0, 0, 0, 0]\" LINE_WIDTH=\"0.42\" LAYER_HEIGHT=\"0.28\" OUTER_WALL_SPEED=\"150.0\" NOZZLE_DIAMETER_LIST=\"[0.4, 0.4, 0.4, 0.4]\" NOZZLE_TEMP=\"[220.0, 220.0]\" FILAMENT_TYPE=\"['PLA', 'PLA']\" FILAMENT_FLOW_RATIO=\"[0.98, 0.98]\" FILAMENT_DIAMETER=\"[1.75, 1.75]\" FILAMENT_MAX_VOLUMETRIC_SPEED=\"[21.0, 21.0]\" FILAMENT_USED_G=\"[224.93, 11.79]\" FILAMENT_USED_MM=\"[74218.5, 3890.88]\" OUTER_WALL_ACCELERATION=\"3000.0\" PRINT_SEQUENCE=\"by layer\" OUTER_WALL_SPEED_LIST=\"[150.0]\" OUTER_WALL_ACCELERATION_LIST=\"[3000.0]\" SLICER=\"OrcaSlicer\" SLICER_VERSION=\"2.4.2\""
+  },
+  "gcode_help": {
+    "_source": "GET /printer/gcode/help -- 220 commands, filtered to the ones that matter here",
+    "_finding": "SET_PRINT_TASK_PARAMETERS, which an earlier note records as the setup command, IS NOT PRESENT. SDCARD_PRINT_FILE_WITH_PARAMETERS is.",
+    "present": [
+      "SDCARD_PRINT_FILE",
+      "SDCARD_PRINT_FILE_WITH_PARAMETERS",
+      "SM_PRINT_AUTO_FEED",
+      "SET_PRINT_STATS_INFO",
+      "CANCEL_PRINT",
+      "PRINT_START",
+      "PRINT_END"
+    ],
+    "absent": [
+      "SET_PRINT_TASK_PARAMETERS",
+      "CANCEL_PRINT_CONFIRMED"
+    ]
+  },
+  "history_job": {
+    "_source": "GET /server/history/list?limit=3 -- every key of the newest job",
+    "_finding": "No print_task_config and no map table. There is NO stored setup to replay from history.",
+    "keys": [
+      "auxiliary_data",
+      "end_time",
+      "exists",
+      "filament_used",
+      "filename",
+      "job_id",
+      "metadata",
+      "print_duration",
+      "start_time",
+      "status",
+      "total_duration",
+      "user"
+    ]
+  },
+  "corroboration": {
+    "_what": "Second capture, 2025-02-17, same printer, a different four-colour file, mid-print, read-only. No command was sent.",
+    "_why_it_matters": "THREE of the four tools map to a head other than their own index, and all four land on the colour the file asked for. Started bare, T0 (light purple) would have gone to head 0 (black), T1 (near black) to head 1 (white) and T3 (white) to head 3 (purple): three of four wrong. One permutation could be a coincidence; two measured six days apart on different files is the normal case.",
+    "_also": "All four filament_sku read 0 and all four filament_official read false here, where the 2025-02-11 capture had one official reel at sku 900002. So a zero SKU really is 'not said' and really does vary run to run, which is why it is omitted from the payload rather than shipped as \"0\".",
+    "file_metadata": {
+      "_source": "GET /server/files/metadata?filename=Borealis_v1.0_PLA_18h21m.gcode",
+      "filename": "Borealis_v1.0_PLA_18h21m.gcode",
+      "estimated_time": 70489,
+      "layer_count": 159,
+      "filament_colour": "#D4B1DD;#161616;#FFF144;#FFFFFF",
+      "filament_type": "PLA;PLA;PLA;PLA",
+      "filament_used_mm": [
+        40361.11,
+        286.5,
+        12021.73,
+        641.83
+      ],
+      "filament_weight": [
+        122.32,
+        0.87,
+        36.43,
+        1.95
+      ],
+      "nozzle_temp": [
+        220.0,
+        220.0,
+        220.0,
+        220.0
+      ],
+      "filament_diameter": [
+        1.75,
+        1.75,
+        1.75,
+        1.75
+      ],
+      "nozzle_diameter_list": [
+        0.4,
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "print_task_config": {
+      "_source": "GET /printer/objects/query?print_task_config",
+      "extruder_map_table": [
+        3,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extruders_used": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "filament_color_rgba": [
+        "000000FF",
+        "FFFFFFFF",
+        "F8F81CFF",
+        "8E24AAFF"
+      ],
+      "filament_sku": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "filament_official": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "third_capture": {
+    "_what": "THIRD capture, 2025-02-17, same printer, read-only, while PAUSED 0.12% into a TWELVE-TOOL file. No command was sent. The reels had been changed since the two captures above, so the head colours differ.",
+    "_why_it_matters": "The file DECLARES TWELVE tools and twelve colours and extrudes through exactly THREE of them (1, 4, 8). That is the case the first cut of the mapping screen got wrong: it would have asked the user to assign twelve heads for a three-colour print, and -- twelve being more than the printer's four heads -- would have labelled its own suggestion as not one-to-one. It also proves the tool index and the row position are DIFFERENT NUMBERS: reading the three chosen heads as tools 0, 1, 2 maps every colour to the wrong head.",
+    "_also": "Both non-trivial pairs the printer itself chose land in the `same_family` band (dE2000 26.3 for #808000 -> #F4C032 and 39.8 for #00FFFF -> #1E88E5). A tighter 'is this a match' threshold would have badged two correct mappings as wrong, which is the third independent confirmation that no band may read as a verdict.",
+    "_printer_state": "print_stats.state = paused, message = 'extruder[2]: state: load_extruding, error: move_extrude!raw msg:logic error!' -- a filament load fault on head 2, paused ~53 min. Recorded because it is why this capture could not become the hardware proof: the firmware refuses SET_PRINT_TASK_PARAMETERS while state is printing OR paused.",
+    "file_metadata": {
+      "_source": "GET /server/files/metadata?filename=Blocky Paddle_PLA_5h35m.gcode",
+      "filename": "Blocky Paddle_PLA_5h35m.gcode",
+      "filament_colour": "#000000;#FFFFFF;#0000FF;#FF0000;#808000;#00FF00;#004080;#FF8000;#00FFFF;#FF0080;#C0C0C0;#008080",
+      "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA;PLA;PLA;PLA;PLA;PLA;PLA",
+      "filament_used_mm": [
+        0.0,
+        9181.37,
+        0.0,
+        0.0,
+        10010.24,
+        0.0,
+        0.0,
+        0.0,
+        2439.34,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "filament_weight": [
+        0.0,
+        27.83,
+        0.0,
+        0.0,
+        30.34,
+        0.0,
+        0.0,
+        0.0,
+        7.39,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "print_task_config": {
+      "_source": "GET /printer/objects/query?print_task_config",
+      "extruder_map_table": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "extruders_used": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "filament_color_rgba": [
+        "000000FF",
+        "FFFFFFFF",
+        "1E88E5FF",
+        "F4C032FF"
+      ],
+      "filament_exist": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "the_printers_own_mapping_for_the_used_tools": {
+      "1": 1,
+      "4": 3,
+      "8": 2
+    }
+  },
+  "fourth_capture": {
+    "_what": "FOURTH capture, 2025-02-17, minutes after the third, same printer and same file, read-only. Between the two captures THE USER MOVED A REEL AND RE-MAPPED BY HAND to clear a filament-load fault on head 2: the blue reel went from head 2 to head 0, head 2 was left empty, and `extruder_map_table[8]` changed from 2 to 0.",
+    "_why_it_is_the_strongest_evidence": "This mapping was not produced by the slicer or by the touchscreen's defaults. A human solved a real problem with his own hands, and `colour_match.propose` reproduced his answer EXACTLY -- suggesting heads [1, 3, 0] for tools [1, 4, 8] -- from the colours alone, having been told nothing about the fault, the move or his intent. It also exercises the empty-head rule on real hardware: head 2 reports filament_exist false and is correctly left out of the suggestion.",
+    "_captured_through": "printerpilot_hub.drivers.moonraker.MoonrakerDriver.file_tools() against the U1 on the LAN, GETs only, while the printer was PRINTING. No command was sent. The address is deliberately not recorded here: a fixture is committed code and a private-network address does not belong in it (test_drivers_parsing.py::test_sv08_fixture_has_no_secrets enforces that, and caught this).",
+    "print_task_config": {
+      "_source": "GET /printer/objects/query?print_task_config",
+      "extruder_map_table": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extruders_used": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "filament_color_rgba": [
+        "1E88E5FF",
+        "FFFFFFFF",
+        "FFFFFFFF",
+        "F4C032FF"
+      ],
+      "filament_exist": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "filament_type": [
+        "PLA",
+        "PLA",
+        "NONE",
+        "PLA"
+      ]
+    },
+    "_head_2_note": "Its filament_color_rgba still reads FFFFFFFF while filament_exist is false -- a stale colour on an empty head. That is exactly why `empty` is a property on every head rather than the head being omitted, and why the app must render an empty head as empty rather than trusting its colour.",
+    "the_mapping_the_owner_made_by_hand": {
+      "1": 1,
+      "4": 3,
+      "8": 0
+    },
+    "what_propose_suggested": {
+      "1": 1,
+      "4": 3,
+      "8": 0
+    }
+  }
+}

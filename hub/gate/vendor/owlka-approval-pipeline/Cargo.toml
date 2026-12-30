@@ -1,0 +1,16 @@
+[package]
+name = "owlka-approval-pipeline"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka approval-gate COMPOSITION (T4): the ONLY crate that names all five services. `decide`/`decide_default` (permission path) + `deliver_decision_card`/`deliver_decision_card_default` (structured-answer path) wire pre-judge → reviewer → permission/decision-card-writer → card-delivery. Hosts the conformance ledger (one test per APPROVAL-SPEC clause). Depends on the contract + the 5 services ONLY — never reaches into tier3/tier4/rpc_engine."
+
+[dependencies]
+owlka-spawn = { path = "../owlka-spawn" }
+owlka-approval-contract = { path = "../owlka-approval-contract" }
+owlka-approval-pre-judge = { path = "../owlka-approval-pre-judge" }
+owlka-approval-reviewer = { path = "../owlka-approval-reviewer" }
+owlka-approval-permission-card-writer = { path = "../owlka-approval-permission-card-writer" }
+owlka-approval-decision-card-writer = { path = "../owlka-approval-decision-card-writer" }
+owlka-approval-card-delivery = { path = "../owlka-approval-card-delivery" }

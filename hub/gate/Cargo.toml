@@ -1,0 +1,25 @@
+[package]
+name = "printerpilot-gate"
+version = "0.2.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "PrinterPilot's chat safety check: Owlka's own classifier, pre-judge and single Opus reviewer, run as a Claude Code PreToolUse hook for the hub's agent engine. Cards go to the user through Owlka's card server; the app shows none of its own."
+
+# THE JUDGE IS OWLKA'S OWN CODE, included here as source in `vendor/` (see vendor/README.md). Every judgement this binary makes
+# is made by those crates; this one only adapts the hook's input and output and supplies a card sink that writes into the hub's
+# per-turn folder.
+[dependencies]
+owlka-approval-contract = { path = "vendor/owlka-approval-contract" }
+owlka-approval-pipeline = { path = "vendor/owlka-approval-pipeline" }
+owlka-approval-pre-judge = { path = "vendor/owlka-approval-pre-judge" }
+owlka-approval-reviewer = { path = "vendor/owlka-approval-reviewer" }
+owlka-context-brief = { path = "vendor/owlka-context-brief" }
+owlka-llm-spawn = { path = "vendor/owlka-llm-spawn" }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

@@ -1,0 +1,41 @@
+{
+ "_about": "The shape `meshwork.combine` returns (201), as written in the iPhone's PrinterPilotTests/MeshCombineTests.swift resultJSON, and the refusals' words copied from hub/printerpilot_hub/cad/mesh_child.py. NOT captured from a running hub: the CAD sandbox was not run for this.",
+ "response": {
+  "model": {
+   "detail": "STL file, 1 MB. In your PrinterPilot folder.",
+   "id": "m-5e1f",
+   "kind": "model",
+   "location": "folder",
+   "name": "Cube (cut)",
+   "path": "/x/PrinterPilot/Cube (cut).stl"
+  },
+  "summary": "I cut into Cube, which removed 0.4 cm³. The new model is 20 x 20 x 20 mm and it is in your Library as a new file; the original is untouched.",
+  "notes": [
+   "Cutting split the model into 2 separate pieces."
+  ],
+  "editable": false,
+  "kind": "mesh",
+  "mesh_note": "This is a mesh now, not a PrinterPilot design. You can print it, and cut or join it again, but you cannot change its sizes afterwards the way you can with a design made here.",
+  "measured": {
+   "size_mm": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "volume_mm3": 7600.5,
+   "volume_change_mm3": -392.7,
+   "pieces": 2,
+   "triangles": 412
+  }
+ },
+ "refused": {
+  "nothing_changed": {
+   "status": 422,
+   "body": {
+    "kind": "nothing_changed",
+    "reason": "The cutter does not touch the model, so nothing was cut.",
+    "fix": "Move it so it overlaps the model; its position is measured from the middle of the model."
+   }
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "ai_note": "No AI is set up yet. The menus work as normal.",
+ "ai_ready": false,
+ "design": {
+  "can": "Design what you describe by writing the geometry for it, build it and check it prints: a gear train, an articulated figure, a holder with several compartments. Ask for several and it comes back with up to 5 genuinely different designs to choose from, with a question about anything in your description it needs to know.",
+  "cannot": [
+   "Always manage it: when it cannot get a design through the printability checks it offers the closest of 85 ready-made shapes instead, and tells you that is what happened rather than passing it off as what you asked for.",
+   "Draw a free-form outline.",
+   "Add your own words or a picture (you add those yourself).",
+   "Change a design you already made from this screen (open the design and ask there)."
+  ]
+ },
+ "menus_still_complete": true,
+ "slice": {
+  "can": "Change any setting you can change on the All settings screen, and switch to a different printer profile, print profile or filament that OrcaSlicer lists for your printer. It tells you what it changed and why, in plain words, with the change that matters most first, and slices again so you see what it did. Nothing is kept: drop its changes and every setting is as it was.",
+  "cannot": [
+   "Change a setting you have locked.",
+   "Go ahead without your yes on the few changes that are safety checks: a nozzle hotter than the filament's own range, a script of commands for your printer, or a program to run on your computer. It shows you exactly what it would do and waits for you.",
+   "Change a setting that is a set of positions, such as the bed outline or an exclusion zone (use All settings).",
+   "Change what OrcaSlicer works out for itself or how to reach a printer, which are not print settings.",
+   "Use a profile made for a different printer, or choose which of your printers the file is for (you pick that)."
+  ]
+ },
+ "why": {
+  "can": "Explain a print, a check, a slice result or a setting from what this hub has recorded, and what a printer's own macros do, quoting the macros it read.",
+  "cannot": [
+   "Guess about something nothing was recorded for.",
+   "Read a maker's firmware source code unless you allow that file to be downloaded first.",
+   "Say how a Bambu printer decided something: its firmware is closed."
+  ],
+  "subjects": [
+   "print",
+   "check",
+   "slice",
+   "setting",
+   "printer"
+  ]
+ }
+}

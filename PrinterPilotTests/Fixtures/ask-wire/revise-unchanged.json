@@ -1,0 +1,14 @@
+{
+ "ai": {
+  "applied": [],
+  "changes": [],
+  "confidence": 0.9,
+  "dropped": [],
+  "rationale": "because",
+  "refused": "That needs a new part, not a new size."
+ },
+ "changed": false,
+ "design": "wall-hook-baf00b",
+ "message": "That needs a new part, not a new size. Nothing was changed.",
+ "parent": "01M45410Q1SQYVMMWNZP0AJMKP"
+}

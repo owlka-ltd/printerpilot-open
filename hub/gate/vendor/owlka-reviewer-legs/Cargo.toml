@@ -1,0 +1,28 @@
+[package]
+name = "owlka-reviewer-legs"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka T4 reviewer-LEG subtree (T2 leaf): run_legs + aggregate + LegVerdict + the prompt/ask_block/throttle/keys/patterns machinery. Port of t4_reviewer.py. Deps: owlka-llm-spawn, owlka-classifier."
+
+[dependencies]
+owlka-spawn = { path = "../owlka-spawn" }
+owlka-llm-spawn = { path = "../owlka-llm-spawn" }
+owlka-classifier = { path = "../owlka-classifier" }
+owlka-vocab = { path = "../owlka-vocab" }
+once_cell = "1"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "process", "io-util", "time", "net"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls-native-roots", "json", "multipart"] }
+futures-util = "0.3"
+sha2 = "0.10"
+rand = "0.8"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+winapi = { version = "0.3", features = ["dpapi", "wincrypt", "winbase", "minwindef"] }

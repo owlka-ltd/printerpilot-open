@@ -1,0 +1,374 @@
+{
+ "attempts": [
+  {
+   "ambient_if_known": null,
+   "attempt_id": "01M5265YSDVMYN4ZD4D6RFF2YX",
+   "attempted_objects": null,
+   "bed_mesh_sha256": null,
+   "bed_mesh_status": "not_recorded",
+   "blessed_tuple": {
+    "intent_map_version": null,
+    "orca_version": null,
+    "profiles_version": null,
+    "schema_version": null
+   },
+   "brand": "Sovol",
+   "cad_engine": null,
+   "chamber_temp_at_start": null,
+   "commands": [
+    {
+     "action": "resume",
+     "approval_card_id": null,
+     "args": null,
+     "at": "2025-07-23T13:02:00Z",
+     "result": "blocked_state_mismatch",
+     "state_before": "paused"
+    }
+   ],
+   "end_state": null,
+   "ended_at": "2025-07-23T13:30:00Z",
+   "eta_predictions": [],
+   "events": [],
+   "failed_at_elapsed_s": null,
+   "failed_at_height_mm": 11.6,
+   "failed_at_layer": 58,
+   "failure_class": "runout",
+   "failure_detail": "ran out on head 3",
+   "family": "moonraker",
+   "firmware_version": null,
+   "fragments": [],
+   "gcode_sha256": null,
+   "intervention_log": [
+    {
+     "at": "2025-07-23T13:02:00Z",
+     "kind": "approval"
+    },
+    {
+     "at": "2025-07-23T13:02:00Z",
+     "kind": "filament_swap"
+    }
+   ],
+   "interventions": 2,
+   "materials": [],
+   "model": "SV08 Max",
+   "model_ref": null,
+   "nozzle_diameter": null,
+   "nozzle_status": "ambiguous",
+   "nozzle_type": null,
+   "observed_from": "not_recorded",
+   "outcome": "failed",
+   "outcome_source": null,
+   "paused_s": 0,
+   "pauses": 0,
+   "printer_file": null,
+   "printer_id": "sv08",
+   "printer_job_id": null,
+   "printer_started_at": null,
+   "printing_s": 5400,
+   "printing_s_source": "derived",
+   "project_revision": null,
+   "recording_id": "sv08-20250723T120000",
+   "restarts": 0,
+   "settings_sha256": null,
+   "settings_status": "not_recorded",
+   "source": "printer_sdcard",
+   "started_at": "2025-07-23T12:00:00Z",
+   "superseded_by": null,
+   "supersedes": null,
+   "unreachable_s": 0,
+   "unreachable_spells": 0,
+   "usable_objects": null,
+   "variant": null,
+   "wall_s": 5400
+  },
+  {
+   "ambient_if_known": 21.0,
+   "attempt_id": "01M5265YSBCWJFTP8EJQW0XM7M",
+   "attempted_objects": 4,
+   "bed_mesh_sha256": null,
+   "bed_mesh_status": "not_recorded",
+   "blessed_tuple": {
+    "intent_map_version": null,
+    "orca_version": "2.3.1",
+    "profiles_version": null,
+    "schema_version": null
+   },
+   "brand": "Sovol",
+   "cad_engine": null,
+   "chamber_temp_at_start": 34.5,
+   "commands": [
+    {
+     "action": "speed",
+     "approval_card_id": null,
+     "args": {
+      "pct": 90
+     },
+     "at": "2025-07-23T09:00:00Z",
+     "result": "sent",
+     "state_before": "printing"
+    }
+   ],
+   "end_state": null,
+   "ended_at": "2025-07-23T11:04:00Z",
+   "eta_predictions": [
+    {
+     "at": "2025-07-23T08:02:00Z",
+     "method": "blend",
+     "predicted_finish": "2025-07-23T10:50:00Z"
+    },
+    {
+     "at": "2025-07-23T10:00:00Z",
+     "method": "blend",
+     "predicted_finish": "2025-07-23T11:05:00Z"
+    }
+   ],
+   "events": [],
+   "failed_at_elapsed_s": null,
+   "failed_at_height_mm": null,
+   "failed_at_layer": null,
+   "failure_class": null,
+   "failure_detail": null,
+   "family": "moonraker",
+   "firmware_version": "v0.12.0",
+   "fragments": [],
+   "gcode_sha256": null,
+   "intervention_log": [],
+   "interventions": 0,
+   "materials": [
+    {
+     "brand": "Sunlu",
+     "colour": "#1E90FF",
+     "slot": "0",
+     "spool_id": "spool-7",
+     "type": "PLA"
+    }
+   ],
+   "model": "SV08 Max",
+   "model_ref": null,
+   "nozzle_diameter": 0.4,
+   "nozzle_status": "captured",
+   "nozzle_type": "hardened_steel",
+   "observed_from": "not_recorded",
+   "outcome": "success",
+   "outcome_source": null,
+   "paused_s": 0,
+   "pauses": 0,
+   "printer_file": null,
+   "printer_id": "sv08",
+   "printer_job_id": null,
+   "printer_started_at": null,
+   "printing_s": 11040,
+   "printing_s_source": "derived",
+   "project_revision": null,
+   "recording_id": "sv08-20250723T080000",
+   "restarts": 0,
+   "settings_sha256": null,
+   "settings_status": "not_recorded",
+   "source": "imported_gcode",
+   "started_at": "2025-07-23T08:00:00Z",
+   "superseded_by": null,
+   "supersedes": null,
+   "unreachable_s": 0,
+   "unreachable_spells": 0,
+   "usable_objects": 4,
+   "variant": null,
+   "wall_s": 11040
+  }
+ ],
+ "indexes": {
+  "sv08-20250723T120000": [
+   {
+    "at": "2025-07-23T12:00:00Z",
+    "frame_url": "/v1/recordings/sv08-20250723T120000/frame/2025-07-23T12:00:00Z",
+    "layer": 0,
+    "state": "printing",
+    "thumb_url": "/v1/recordings/sv08-20250723T120000/thumb/2025-07-23T12:00:00Z"
+   },
+   {
+    "at": "2025-07-23T13:00:00Z",
+    "frame_url": "/v1/recordings/sv08-20250723T120000/frame/2025-07-23T13:00:00Z",
+    "layer": 41,
+    "state": "paused",
+    "thumb_url": "/v1/recordings/sv08-20250723T120000/thumb/2025-07-23T13:00:00Z"
+   },
+   {
+    "at": "2025-07-23T13:29:00Z",
+    "frame_url": "/v1/recordings/sv08-20250723T120000/frame/2025-07-23T13:29:00Z",
+    "layer": 58,
+    "state": "error",
+    "thumb_url": "/v1/recordings/sv08-20250723T120000/thumb/2025-07-23T13:29:00Z"
+   }
+  ]
+ },
+ "jpeg_b64": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAkAEADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkKKKK8U/TAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAP/9k=",
+ "now": "2025-07-24T14:00:00Z",
+ "printer_id": "sv08",
+ "prints": [
+  {
+   "duration_s": 3600,
+   "ended_at": null,
+   "file": "Boat.gcode",
+   "flags": [
+    {
+     "at": "2025-07-24T13:00:00Z",
+     "kind": "state",
+     "layer": 0,
+     "text": "idle -> printing"
+    }
+   ],
+   "frames": 0,
+   "has_video": false,
+   "observed_from": "idle",
+   "print_id": "sv08-20250724T130000",
+   "printer_job_id": "job-D",
+   "segments": [
+    {
+     "ended_at": null,
+     "frames": 0,
+     "job_id": "sv08-20250724T130000",
+     "outcome": null,
+     "started_at": "2025-07-24T13:00:00Z"
+    }
+   ],
+   "started_at": "2025-07-24T13:00:00Z",
+   "state": "in_progress"
+  },
+  {
+   "duration_s": 4200,
+   "ended_at": "2025-07-23T15:50:00Z",
+   "file": "Calibration_Cube.gcode",
+   "flags": [
+    {
+     "at": "2025-07-23T14:40:00Z",
+     "kind": "state",
+     "layer": 0,
+     "text": "idle -> printing"
+    },
+    {
+     "at": "2025-07-23T15:11:00Z",
+     "kind": "state",
+     "layer": null,
+     "text": "recording resumed after a hub restart"
+    },
+    {
+     "at": "2025-07-23T15:50:00Z",
+     "kind": "state",
+     "layer": null,
+     "text": "print ended: complete"
+    }
+   ],
+   "frames": 0,
+   "has_video": false,
+   "observed_from": "idle",
+   "print_id": "sv08-20250723T144000",
+   "printer_job_id": "job-C",
+   "segments": [
+    {
+     "ended_at": "2025-07-23T15:10:00Z",
+     "frames": 0,
+     "job_id": "sv08-20250723T144000",
+     "outcome": "unknown",
+     "started_at": "2025-07-23T14:40:00Z"
+    },
+    {
+     "ended_at": "2025-07-23T15:50:00Z",
+     "frames": 0,
+     "job_id": "sv08-20250723T151100",
+     "outcome": "complete",
+     "started_at": "2025-07-23T15:11:00Z"
+    }
+   ],
+   "started_at": "2025-07-23T14:40:00Z",
+   "state": "complete"
+  },
+  {
+   "duration_s": 5400,
+   "ended_at": "2025-07-23T13:30:00Z",
+   "file": "Owl_Beacon_U1_5h48m.gcode",
+   "flags": [
+    {
+     "at": "2025-07-23T12:00:00Z",
+     "kind": "state",
+     "layer": 0,
+     "text": "idle -> printing"
+    },
+    {
+     "at": "2025-07-23T13:00:00Z",
+     "kind": "pause",
+     "layer": 41,
+     "text": "printing -> paused"
+    },
+    {
+     "at": "2025-07-23T13:01:00Z",
+     "kind": "error",
+     "layer": 41,
+     "text": "filament ran out on head 3"
+    },
+    {
+     "at": "2025-07-23T13:30:00Z",
+     "kind": "state",
+     "layer": 58,
+     "text": "print ended: error"
+    }
+   ],
+   "frames": 3,
+   "has_video": false,
+   "observed_from": "idle",
+   "print_id": "sv08-20250723T120000",
+   "printer_job_id": "job-B",
+   "segments": [
+    {
+     "ended_at": "2025-07-23T13:30:00Z",
+     "frames": 3,
+     "job_id": "sv08-20250723T120000",
+     "outcome": "error",
+     "started_at": "2025-07-23T12:00:00Z"
+    }
+   ],
+   "started_at": "2025-07-23T12:00:00Z",
+   "state": "error"
+  },
+  {
+   "duration_s": 11040,
+   "ended_at": "2025-07-23T11:04:00Z",
+   "file": "Dragon_Wing_SV08Max.gcode",
+   "flags": [
+    {
+     "at": "2025-07-23T08:00:00Z",
+     "kind": "state",
+     "layer": 0,
+     "text": "idle -> printing"
+    },
+    {
+     "at": "2025-07-23T11:04:00Z",
+     "kind": "state",
+     "layer": null,
+     "text": "print ended: complete"
+    }
+   ],
+   "frames": 0,
+   "has_video": false,
+   "observed_from": "idle",
+   "print_id": "sv08-20250723T080000",
+   "printer_job_id": "job-A",
+   "segments": [
+    {
+     "ended_at": "2025-07-23T11:04:00Z",
+     "frames": 0,
+     "job_id": "sv08-20250723T080000",
+     "outcome": "complete",
+     "started_at": "2025-07-23T08:00:00Z"
+    }
+   ],
+   "started_at": "2025-07-23T08:00:00Z",
+   "state": "complete"
+  }
+ ],
+ "recording_ids": {
+  "A": "sv08-20250723T080000",
+  "B": "sv08-20250723T120000",
+  "C1": "sv08-20250723T144000",
+  "C2": "sv08-20250723T151100",
+  "D": "sv08-20250724T130000"
+ }
+}

@@ -1,0 +1,11 @@
+[package]
+name = "owlka-vocab"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka approval-gate vocabulary: pure cross-cutting value types (Trust, ContextBrief) + time helpers. Zero workspace deps."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+regex = "1"

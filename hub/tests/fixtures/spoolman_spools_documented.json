@@ -1,0 +1,18 @@
+{
+ "_about": "NOT a capture. The user's printers do not run Spoolman (/server/spoolman/status is 404 on the SV08 Max and the U1, re-checked 2024-11-15). This is Spoolman's documented GET /v1/spool shape (Donkie/Spoolman API models: Spool and Filament, field names verbatim), filled with plausible figures, as Moonraker's /server/spoolman/proxy returns it under `result`.",
+ "result": [
+  {"id": 7, "registered": "2024-09-17T11:17:00Z", "price": 24.99, "remaining_weight": 812.5, "initial_weight": 1000,
+   "spool_weight": 140, "used_weight": 187.5, "remaining_length": 272000.0, "archived": false,
+   "filament": {"id": 3, "name": "PolyLite PLA Blue", "material": "PLA", "price": 22.0, "density": 1.24,
+                "diameter": 1.75, "weight": 1000, "spool_weight": 140, "settings_extruder_temp": 210,
+                "settings_bed_temp": 35, "color_hex": "1F4FD8",
+                "vendor": {"id": 2, "name": "Polymaker"}}},
+  {"id": 12, "registered": "2024-09-30T09:47:00Z", "remaining_weight": 640, "archived": false,
+   "filament": {"id": 5, "name": "Jet Black", "material": "PETG", "density": 1.27, "diameter": 1.75,
+                "weight": 1000, "color_hex": "101010", "vendor": {"id": 4, "name": "Sunlu"}}},
+  {"id": 15, "registered": "2024-08-18T13:17:00Z", "remaining_weight": 0, "archived": true,
+   "filament": {"id": 6, "name": "Old Grey", "material": "PLA", "color_hex": "808080"}},
+  {"id": 20, "registered": "2024-10-17T13:17:00Z", "remaining_weight": 900, "archived": false,
+   "filament": {"id": 9, "name": "Mystery", "color_hex": "FFFFFF"}}
+ ]
+}

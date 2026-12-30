@@ -1,0 +1,106 @@
+{
+ "ai": {
+  "changes": [
+   {
+    "from": 2,
+    "key": "wall_loops",
+    "label": "Wall count",
+    "sentence": "Wall count: 2 to 4. thin arms need more outlines",
+    "to": "4",
+    "unit": "",
+    "why": "thin arms need more outlines"
+   }
+  ],
+  "confidence": 0.9,
+  "edits": [
+   {
+    "key": "wall_loops",
+    "value": "4",
+    "why": "thin arms need more outlines"
+   }
+  ],
+  "message": "Tried 1 change; the plan below shows what each did. 1 more needs your yes first.",
+  "needs_confirmation": [
+   {
+    "confirm": {
+     "key": "machine_start_gcode",
+     "value": "G28\nM300 S440 P200\n"
+    },
+    "diff": {
+     "added": [
+      "G28",
+      "M300 S440 P200"
+     ],
+     "removed": []
+    },
+    "edit": {
+     "key": "machine_start_gcode",
+     "value": "G28\nM300 S440 P200\n",
+     "why": "beep once when the print begins"
+    },
+    "from": null,
+    "gate": {
+     "kind": "printer_commands",
+     "reason": "This is a safety check, not a limit: this is a script of commands your printer runs, and the settings checks cannot see what it does. The lines it adds and removes are listed; say yes only if they are what you meant."
+    },
+    "key": "machine_start_gcode",
+    "label": "Machine start G-code",
+    "sentence": "Machine start G-code: 2 line(s) added, 0 removed. beep once when the print begins",
+    "to": "G28\nM300 S440 P200\n",
+    "unit": "",
+    "why": "beep once when the print begins"
+   }
+  ],
+  "presets": {},
+  "rationale": "because",
+  "refused": null,
+  "refused_edits": [],
+  "undo": {
+   "how": "Nothing is saved. Drop these changes and every setting is as it was.",
+   "restores": {
+    "wall_loops": 2
+   }
+  }
+ },
+ "changes": [
+  {
+   "from": 2,
+   "key": "wall_loops",
+   "label": "Wall count",
+   "sentence": "Wall count: 2 to 4. thin arms need more outlines",
+   "to": "4",
+   "unit": "",
+   "why": "thin arms need more outlines"
+  }
+ ],
+ "job": {
+  "has_plan": false,
+  "job_id": "8e0eb3c51dec",
+  "phase": "candidate",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "",
+   "percent": null,
+   "stage": "queued"
+  },
+  "request": {
+   "bed_plate": "High Temp Plate",
+   "filament": [
+    "Sov PLA"
+   ],
+   "locks": [],
+   "machine": "Sovol SV08 MAX 0.4 nozzle",
+   "model": "cube.stl",
+   "overrides": {
+    "wall_loops": "4"
+   },
+   "process": "0.20 Std @SV08"
+  },
+  "state": "queued",
+  "warnings": [
+   "Sliced for the High Temp Plate (what your files for this printer use). Orca's default would have been the Cool Plate."
+  ]
+ },
+ "message": "Tried 1 change; the plan below shows what each did. 1 more needs your yes first.",
+ "started": true
+}

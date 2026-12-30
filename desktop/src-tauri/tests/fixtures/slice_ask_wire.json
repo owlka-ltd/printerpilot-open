@@ -1,0 +1,833 @@
+{
+ "apply_held_accepted": {
+  "has_plan": false,
+  "job_id": "b9d88f76e657",
+  "phase": "candidate",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "",
+   "percent": null,
+   "stage": "queued"
+  },
+  "request": {
+   "bed_plate": null,
+   "filament": [
+    "Acme PLA"
+   ],
+   "locks": [],
+   "machine": "Acme A1 (0.4 nozzle)",
+   "model": "Dragon Egg.stl",
+   "overrides": {
+    "machine_start_gcode": "G28\nM300 S440 P200\n",
+    "sparse_infill_density": "40%",
+    "wall_loops": "4"
+   },
+   "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+  },
+  "state": "queued"
+ },
+ "apply_held_body": {
+  "confirmed": [
+   {
+    "key": "machine_start_gcode",
+    "value": "G28\nM300 S440 P200\n"
+   }
+  ],
+  "filament": "Acme PLA",
+  "machine": "Acme A1 (0.4 nozzle)",
+  "model_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/Dragon Egg.stl",
+  "overrides": {
+   "sparse_infill_density": "40%",
+   "wall_loops": "4"
+  },
+  "printer": "acme-a1",
+  "process": "0.20mm Standard @Acme A1 (0.4 nozzle)",
+  "proposals": [
+   {
+    "key": "machine_start_gcode",
+    "value": "G28\nM300 S440 P200\n",
+    "why": "beep once when the print begins"
+   }
+  ],
+  "vendor": "Acme"
+ },
+ "apply_held_job": {
+  "baseline": {
+   "duration_s": 0.12,
+   "error": null,
+   "exit_code": 0,
+   "filament_cost": 0.1,
+   "filament_g": 36.4,
+   "filament_mm": 1020.5,
+   "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/data/slicer/jobs/b9d88f76e657-baseline/out/plate_1.gcode",
+   "layer_count": 130,
+   "object_height_mm": 26.0,
+   "object_labels": {
+    "count": 1,
+    "define_bytes": 102,
+    "defined": 1,
+    "expected": 1,
+    "kind": "klipper",
+    "label_ids": [],
+    "longest_define": 101,
+    "started": 1
+   },
+   "ok": true,
+   "override_effects": {},
+   "plate_count": 1,
+   "predicted_time_s": 8045,
+   "resolved_setting_count": 30,
+   "warnings": []
+  },
+  "has_plan": true,
+  "job_id": "b9d88f76e657",
+  "phase": "candidate",
+  "progress": {
+   "elapsed_s": 0.6,
+   "message": "finished",
+   "percent": 100.0,
+   "stage": "done"
+  },
+  "request": {
+   "bed_plate": null,
+   "filament": [
+    "Acme PLA"
+   ],
+   "locks": [],
+   "machine": "Acme A1 (0.4 nozzle)",
+   "model": "Dragon Egg.stl",
+   "overrides": {
+    "machine_start_gcode": "G28\nM300 S440 P200\n",
+    "sparse_infill_density": "40%",
+    "wall_loops": "4"
+   },
+   "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+  },
+  "result": {
+   "duration_s": 0.11,
+   "error": null,
+   "exit_code": 0,
+   "filament_cost": 0.1,
+   "filament_g": 36.4,
+   "filament_mm": 1020.5,
+   "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/data/slicer/jobs/b9d88f76e657-candidate/out/plate_1.gcode",
+   "layer_count": 130,
+   "object_height_mm": 26.0,
+   "object_labels": {
+    "count": 1,
+    "define_bytes": 102,
+    "defined": 1,
+    "expected": 1,
+    "kind": "klipper",
+    "label_ids": [],
+    "longest_define": 101,
+    "started": 1
+   },
+   "ok": true,
+   "override_effects": {
+    "machine_start_gcode": {
+     "applied": true,
+     "preset": "machine",
+     "requested": "G28\nM300 S440 P200\n",
+     "resolved": "G28\nM300 S440 P200\n"
+    },
+    "sparse_infill_density": {
+     "applied": true,
+     "preset": "process",
+     "requested": "40%",
+     "resolved": "40%"
+    },
+    "wall_loops": {
+     "applied": true,
+     "preset": "process",
+     "requested": "4",
+     "resolved": "4"
+    }
+   },
+   "plate_count": 1,
+   "predicted_time_s": 8045,
+   "resolved_setting_count": 31,
+   "warnings": []
+  },
+  "state": "done"
+ },
+ "apply_held_unconfirmed": {
+  "body": {
+   "fix": "Send the same request again with confirmed listing each as {key, value} once you have said yes to that value.",
+   "needs_confirmation": [
+    {
+     "gate": {
+      "kind": "printer_commands",
+      "reason": "This is a safety check, not a limit: this is a script of commands your printer runs, and the settings checks cannot see what it does. The lines it adds and removes are listed; say yes only if they are what you meant."
+     },
+     "key": "machine_start_gcode",
+     "label": "Machine start G-code",
+     "to": "G28\nM300 S440 P200\n",
+     "why": "beep once when the print begins"
+    }
+   ],
+   "reason": "Some changes need your yes first, so nothing was sliced."
+  },
+  "status": 422
+ },
+ "ask_all_refused": {
+  "body": {
+   "ai": {
+    "changes": [],
+    "confidence": 0.9,
+    "edits": [],
+    "message": "I could not find a change to make for that. Nothing was changed.",
+    "needs_confirmation": [],
+    "presets": {},
+    "rationale": "because",
+    "refused": null,
+    "refused_edits": [
+     {
+      "key": "sparse_infill_density",
+      "label": "Infill density",
+      "proposed": "900",
+      "reason": "outside the allowed range 0.0 to 100.0"
+     },
+     {
+      "key": "not_a_setting",
+      "label": "not_a_setting",
+      "proposed": "1",
+      "reason": "not a setting that may be changed"
+     }
+    ],
+    "undo": {
+     "how": "Nothing is saved. Drop these changes and every setting is as it was.",
+     "restores": {}
+    }
+   },
+   "changes": [],
+   "message": "I could not find a change to make for that. Nothing was changed.",
+   "started": false
+  },
+  "status": 200
+ },
+ "ask_answer": {
+  "body": {
+   "ai": {
+    "changes": [
+     {
+      "from": 2,
+      "key": "wall_loops",
+      "label": "Wall count",
+      "sentence": "Wall count: 2 to 4. thin arms need more outlines",
+      "to": "4",
+      "unit": "",
+      "why": "thin arms need more outlines"
+     },
+     {
+      "from": 15,
+      "key": "sparse_infill_density",
+      "label": "Infill density",
+      "sentence": "Infill density: 15% to 40%. a denser inside makes it stronger",
+      "to": "40%",
+      "unit": "",
+      "why": "a denser inside makes it stronger"
+     }
+    ],
+    "confidence": 0.9,
+    "edits": [
+     {
+      "key": "wall_loops",
+      "value": "4",
+      "why": "thin arms need more outlines"
+     },
+     {
+      "key": "sparse_infill_density",
+      "value": "40%",
+      "why": "a denser inside makes it stronger"
+     }
+    ],
+    "message": "Tried 2 changes; the plan below shows what each did. 1 more needs your yes first.",
+    "needs_confirmation": [
+     {
+      "confirm": {
+       "key": "machine_start_gcode",
+       "value": "G28\nM300 S440 P200\n"
+      },
+      "diff": {
+       "added": [
+        "G28",
+        "M300 S440 P200"
+       ],
+       "removed": []
+      },
+      "edit": {
+       "key": "machine_start_gcode",
+       "value": "G28\nM300 S440 P200\n",
+       "why": "beep once when the print begins"
+      },
+      "from": null,
+      "gate": {
+       "kind": "printer_commands",
+       "reason": "This is a safety check, not a limit: this is a script of commands your printer runs, and the settings checks cannot see what it does. The lines it adds and removes are listed; say yes only if they are what you meant."
+      },
+      "key": "machine_start_gcode",
+      "label": "Machine start G-code",
+      "sentence": "Machine start G-code: 2 line(s) added, 0 removed. beep once when the print begins",
+      "to": "G28\nM300 S440 P200\n",
+      "unit": "",
+      "why": "beep once when the print begins"
+     }
+    ],
+    "presets": {},
+    "rationale": "because",
+    "refused": null,
+    "refused_edits": [],
+    "undo": {
+     "how": "Nothing is saved. Drop these changes and every setting is as it was.",
+     "restores": {
+      "sparse_infill_density": 15,
+      "wall_loops": 2
+     }
+    }
+   },
+   "changes": [
+    {
+     "from": 2,
+     "key": "wall_loops",
+     "label": "Wall count",
+     "sentence": "Wall count: 2 to 4. thin arms need more outlines",
+     "to": "4",
+     "unit": "",
+     "why": "thin arms need more outlines"
+    },
+    {
+     "from": 15,
+     "key": "sparse_infill_density",
+     "label": "Infill density",
+     "sentence": "Infill density: 15% to 40%. a denser inside makes it stronger",
+     "to": "40%",
+     "unit": "",
+     "why": "a denser inside makes it stronger"
+    }
+   ],
+   "job": {
+    "has_plan": false,
+    "job_id": "682a5062a518",
+    "phase": "candidate",
+    "progress": {
+     "elapsed_s": 0.0,
+     "message": "",
+     "percent": null,
+     "stage": "queued"
+    },
+    "request": {
+     "bed_plate": null,
+     "filament": [
+      "Acme PLA"
+     ],
+     "locks": [],
+     "machine": "Acme A1 (0.4 nozzle)",
+     "model": "Dragon Egg.stl",
+     "overrides": {
+      "sparse_infill_density": "40%",
+      "wall_loops": "4"
+     },
+     "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+    },
+    "state": "queued"
+   },
+   "message": "Tried 2 changes; the plan below shows what each did. 1 more needs your yes first.",
+   "started": true
+  },
+  "status": 202
+ },
+ "ask_body": {
+  "filament": "Acme PLA",
+  "machine": "Acme A1 (0.4 nozzle)",
+  "model_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/Dragon Egg.stl",
+  "plate": {
+   "orient": true
+  },
+  "printer": "acme-a1",
+  "process": "0.20mm Standard @Acme A1 (0.4 nozzle)",
+  "request": "make this stronger",
+  "vendor": "Acme"
+ },
+ "ask_empty": {
+  "body": {
+   "fix": "Pass request, e.g. \"make this stronger\".",
+   "reason": "Say what you want changed."
+  },
+  "status": 422
+ },
+ "ask_job": {
+  "baseline": {
+   "duration_s": 0.12,
+   "error": null,
+   "exit_code": 0,
+   "filament_cost": 0.1,
+   "filament_g": 36.4,
+   "filament_mm": 1020.5,
+   "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/data/slicer/jobs/682a5062a518-baseline/out/plate_1.gcode",
+   "layer_count": 130,
+   "object_height_mm": 26.0,
+   "object_labels": {
+    "count": 1,
+    "define_bytes": 102,
+    "defined": 1,
+    "expected": 1,
+    "kind": "klipper",
+    "label_ids": [],
+    "longest_define": 101,
+    "started": 1
+   },
+   "ok": true,
+   "override_effects": {},
+   "plate_count": 1,
+   "predicted_time_s": 8045,
+   "resolved_setting_count": 30,
+   "warnings": []
+  },
+  "has_plan": true,
+  "job_id": "682a5062a518",
+  "phase": "candidate",
+  "progress": {
+   "elapsed_s": 0.6,
+   "message": "finished",
+   "percent": 100.0,
+   "stage": "done"
+  },
+  "request": {
+   "bed_plate": null,
+   "filament": [
+    "Acme PLA"
+   ],
+   "locks": [],
+   "machine": "Acme A1 (0.4 nozzle)",
+   "model": "Dragon Egg.stl",
+   "overrides": {
+    "sparse_infill_density": "40%",
+    "wall_loops": "4"
+   },
+   "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+  },
+  "result": {
+   "duration_s": 0.11,
+   "error": null,
+   "exit_code": 0,
+   "filament_cost": 0.1,
+   "filament_g": 36.4,
+   "filament_mm": 1020.5,
+   "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/data/slicer/jobs/682a5062a518-candidate/out/plate_1.gcode",
+   "layer_count": 130,
+   "object_height_mm": 26.0,
+   "object_labels": {
+    "count": 1,
+    "define_bytes": 102,
+    "defined": 1,
+    "expected": 1,
+    "kind": "klipper",
+    "label_ids": [],
+    "longest_define": 101,
+    "started": 1
+   },
+   "ok": true,
+   "override_effects": {
+    "sparse_infill_density": {
+     "applied": true,
+     "preset": "process",
+     "requested": "40%",
+     "resolved": "40%"
+    },
+    "wall_loops": {
+     "applied": true,
+     "preset": "process",
+     "requested": "4",
+     "resolved": "4"
+    }
+   },
+   "plate_count": 1,
+   "predicted_time_s": 8045,
+   "resolved_setting_count": 30,
+   "warnings": []
+  },
+  "state": "done"
+ },
+ "ask_plan": {
+  "body": {
+   "job_id": "682a5062a518",
+   "plan": {
+    "changes": [
+     {
+      "key": "wall_loops",
+      "label": "Wall count",
+      "new": "4",
+      "old": "2",
+      "unexplained": false,
+      "why": "thin arms need more outlines"
+     },
+     {
+      "key": "sparse_infill_density",
+      "label": "Infill density",
+      "new": "40%",
+      "old": "15%",
+      "unexplained": false,
+      "why": "a denser inside makes it stronger"
+     }
+    ],
+    "deltas": {
+     "cost": {
+      "after": 0.91,
+      "before": 0.91,
+      "delta": 0.0,
+      "known": true,
+      "percent": 0.0
+     },
+     "grams": {
+      "after": 36.4,
+      "before": 36.4,
+      "delta": 0.0,
+      "percent": 0.0
+     },
+     "layers": {
+      "after": 130,
+      "before": 130,
+      "delta": 0,
+      "percent": 0.0
+     },
+     "time_s": {
+      "after": 8045,
+      "before": 8045,
+      "delta": 0,
+      "percent": 0.0
+     }
+    },
+    "lock_violations": [],
+    "locked": [],
+    "model": {
+     "x_mm": 10.0,
+     "y_mm": 20.0,
+     "z_mm": 30.0
+    },
+    "not_applied": [],
+    "ok": true,
+    "risks": {
+     "baseline": {
+      "complete": true,
+      "flag_count": 0,
+      "flags": [],
+      "layers": 130,
+      "objects": [
+       "arms.stl"
+      ]
+     },
+     "candidate": {
+      "complete": true,
+      "flag_count": 0,
+      "flags": [],
+      "layers": 130,
+      "objects": [
+       "arms.stl"
+      ]
+     }
+    },
+    "summary": "2 setting(s) changed; time 2 h 14 min to 2 h 14 min; 36.4 g to 36.4 g; cost 0.91 to 0.91; 0 risk flag(s)."
+   }
+  },
+  "status": 200
+ },
+ "ask_preset_switch": {
+  "body": {
+   "ai": {
+    "changes": [
+     {
+      "from": "Acme PLA",
+      "key": "preset:filament",
+      "kind": "preset",
+      "label": "Filament",
+      "sentence": "Filament: Acme PLA to Generic PLA. this is the plain PLA your printer is tuned for",
+      "to": "Generic PLA",
+      "unit": "",
+      "why": "this is the plain PLA your printer is tuned for"
+     }
+    ],
+    "confidence": 0.9,
+    "edits": [],
+    "message": "Tried 1 change; the plan below shows what each did.",
+    "needs_confirmation": [],
+    "presets": {
+     "filament": "Generic PLA"
+    },
+    "rationale": "because",
+    "refused": null,
+    "refused_edits": [],
+    "undo": {
+     "how": "Nothing is saved. Drop these changes and every setting is as it was.",
+     "restores": {
+      "preset:filament": "Acme PLA"
+     }
+    }
+   },
+   "changes": [
+    {
+     "from": "Acme PLA",
+     "key": "preset:filament",
+     "kind": "preset",
+     "label": "Filament",
+     "sentence": "Filament: Acme PLA to Generic PLA. this is the plain PLA your printer is tuned for",
+     "to": "Generic PLA",
+     "unit": "",
+     "why": "this is the plain PLA your printer is tuned for"
+    }
+   ],
+   "job": {
+    "has_plan": false,
+    "job_id": "06d1c11f56f8",
+    "phase": "candidate",
+    "progress": {
+     "elapsed_s": 0.0,
+     "message": "",
+     "percent": null,
+     "stage": "queued"
+    },
+    "request": {
+     "bed_plate": null,
+     "filament": [
+      "Generic PLA"
+     ],
+     "locks": [],
+     "machine": "Acme A1 (0.4 nozzle)",
+     "model": "Dragon Egg.stl",
+     "overrides": {},
+     "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+    },
+    "state": "queued"
+   },
+   "message": "Tried 1 change; the plan below shows what each did.",
+   "started": true
+  },
+  "status": 202
+ },
+ "ask_sent_to_model": 3,
+ "base_body": {
+  "filament": "Acme PLA",
+  "machine": "Acme A1 (0.4 nozzle)",
+  "model_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/Dragon Egg.stl",
+  "printer": "acme-a1",
+  "process": "0.20mm Standard @Acme A1 (0.4 nozzle)",
+  "vendor": "Acme"
+ },
+ "driver_sent": {
+  "acme-a1": []
+ },
+ "model_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/Dragon Egg.stl",
+ "plain_job": {
+  "has_plan": false,
+  "job_id": "96bf0ff958a5",
+  "phase": "candidate",
+  "progress": {
+   "elapsed_s": 0.2,
+   "message": "finished",
+   "percent": 100.0,
+   "stage": "done"
+  },
+  "request": {
+   "bed_plate": null,
+   "filament": [
+    "Acme PLA"
+   ],
+   "locks": [],
+   "machine": "Acme A1 (0.4 nozzle)",
+   "model": "Dragon Egg.stl",
+   "overrides": {},
+   "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+  },
+  "result": {
+   "duration_s": 0.11,
+   "error": null,
+   "exit_code": 0,
+   "filament_cost": 0.1,
+   "filament_g": 36.4,
+   "filament_mm": 1020.5,
+   "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/data/slicer/jobs/96bf0ff958a5-candidate/out/plate_1.gcode",
+   "layer_count": 130,
+   "object_height_mm": 26.0,
+   "object_labels": {
+    "count": 1,
+    "define_bytes": 102,
+    "defined": 1,
+    "expected": 1,
+    "kind": "klipper",
+    "label_ids": [],
+    "longest_define": 101,
+    "started": 1
+   },
+   "ok": true,
+   "override_effects": {},
+   "plate_count": 1,
+   "predicted_time_s": 8045,
+   "resolved_setting_count": 30,
+   "warnings": []
+  },
+  "state": "done"
+ },
+ "plan_none": {
+  "body": {
+   "fix": "",
+   "reason": "This job changed no settings, so there is nothing to compare."
+  },
+  "status": 404
+ },
+ "plan_unknown_job": {
+  "body": {
+   "fix": "",
+   "reason": "No such slicing job."
+  },
+  "status": 404
+ },
+ "plate_accepted": {
+  "has_plan": false,
+  "job_id": "9201322c4838",
+  "phase": "candidate",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "",
+   "percent": null,
+   "stage": "queued"
+  },
+  "request": {
+   "bed_plate": null,
+   "filament": [
+    "Acme PLA"
+   ],
+   "locks": [],
+   "machine": "Acme A1 (0.4 nozzle)",
+   "model": "Dragon Egg.stl",
+   "overrides": {},
+   "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+  },
+  "state": "queued"
+ },
+ "plate_body": {
+  "filament": "Acme PLA",
+  "machine": "Acme A1 (0.4 nozzle)",
+  "model_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/Dragon Egg.stl",
+  "plate": {
+   "arrange": false,
+   "clone_objects": "3",
+   "orient": true,
+   "rotate": 90,
+   "rotate_x": 15,
+   "rotate_y": -30,
+   "scale": 1.5
+  },
+  "printer": "acme-a1",
+  "process": "0.20mm Standard @Acme A1 (0.4 nozzle)",
+  "vendor": "Acme"
+ },
+ "plate_job": {
+  "has_plan": false,
+  "job_id": "9201322c4838",
+  "phase": "candidate",
+  "progress": {
+   "elapsed_s": 0.3,
+   "message": "finished",
+   "percent": 100.0,
+   "stage": "done"
+  },
+  "request": {
+   "bed_plate": null,
+   "filament": [
+    "Acme PLA"
+   ],
+   "locks": [],
+   "machine": "Acme A1 (0.4 nozzle)",
+   "model": "Dragon Egg.stl",
+   "overrides": {},
+   "process": "0.20mm Standard @Acme A1 (0.4 nozzle)"
+  },
+  "result": {
+   "duration_s": 0.32,
+   "error": null,
+   "exit_code": 0,
+   "filament_cost": 0.1,
+   "filament_g": 36.4,
+   "filament_mm": 1020.5,
+   "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-slicing-fixture-kf38d5l_/data/slicer/jobs/9201322c4838-candidate/out/plate_1.gcode",
+   "layer_count": 130,
+   "object_height_mm": 26.0,
+   "object_labels": {
+    "count": 3,
+    "define_bytes": 306,
+    "defined": 3,
+    "expected": 3,
+    "kind": "klipper",
+    "label_ids": [],
+    "longest_define": 101,
+    "started": 3
+   },
+   "ok": true,
+   "override_effects": {},
+   "plate_count": 1,
+   "predicted_time_s": 8045,
+   "resolved_setting_count": 30,
+   "warnings": []
+  },
+  "state": "done"
+ },
+ "presets": {
+  "filament": [
+   {
+    "compatible": "yes",
+    "name": "Acme PLA",
+    "vendor": "Acme"
+   },
+   {
+    "compatible": "yes",
+    "name": "Generic PLA",
+    "vendor": "OrcaFilamentLibrary"
+   }
+  ],
+  "machine": [
+   {
+    "name": "Acme A1 (0.4 nozzle)",
+    "nozzle_diameter": null,
+    "printer_variant": "0.4",
+    "vendor": "Acme"
+   },
+   {
+    "name": "Acme A1 (0.6 nozzle)",
+    "nozzle_diameter": [
+     "0.6"
+    ],
+    "printer_variant": "0.6",
+    "vendor": "Acme"
+   }
+  ],
+  "matched_models": [
+   {
+    "model": "Acme A1",
+    "vendor": "Acme"
+   }
+  ],
+  "printer": "acme-a1",
+  "process": [
+   {
+    "compatible": "yes",
+    "name": "0.20 Standard @A1",
+    "vendor": "Acme"
+   },
+   {
+    "compatible": "unverified",
+    "name": "0.20 Cond",
+    "vendor": "Acme"
+   },
+   {
+    "compatible": "yes",
+    "name": "0.20mm Standard @Acme A1 (0.4 nozzle)",
+    "vendor": "Acme"
+   },
+   {
+    "compatible": "yes",
+    "name": "0.30mm Standard @Acme A1 (0.6 nozzle)",
+    "vendor": "Acme"
+   }
+  ]
+ }
+}

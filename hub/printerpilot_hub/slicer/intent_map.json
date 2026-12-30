@@ -1,0 +1,494 @@
+{
+ "version": "2026.10.1",
+ "note": "The settings the adapt flow may change by ITSELF, with nobody asking, within hard limits (base range, narrowed per printer shape and filament class). It is no longer the list of what the assistant may change when the customer asks: that is every setting in the slicer schema (ask/reach.py). For those asks the ranges here are only the usual range shown to the model.",
+ "printer_classes": [
+  "bedslinger",
+  "corexy_enclosed",
+  "corexy_open",
+  "idex",
+  "toolchanger",
+  "multihead"
+ ],
+ "filament_classes": [
+  "PLA",
+  "PETG",
+  "ABS",
+  "TPU",
+  "OTHER"
+ ],
+ "keys": {
+  "layer_height": {
+   "type": "float",
+   "unit": "mm",
+   "label": "Layer height",
+   "meaning": "Thickness of each printed layer. Thinner is smoother and slower; thicker is faster and rougher.",
+   "range": {
+    "min": 0.08,
+    "max": 0.4
+   },
+   "filaments": {
+    "TPU": {
+     "min": 0.12,
+     "max": 0.3
+    }
+   }
+  },
+  "initial_layer_print_height": {
+   "type": "float",
+   "unit": "mm",
+   "label": "First layer height",
+   "meaning": "Thickness of the very first layer. Thicker helps stick on an uneven bed.",
+   "range": {
+    "min": 0.1,
+    "max": 0.4
+   }
+  },
+  "wall_loops": {
+   "type": "int",
+   "label": "Wall count",
+   "meaning": "How many outlines are printed around each layer. More walls make thin parts much stronger.",
+   "range": {
+    "min": 1,
+    "max": 10
+   }
+  },
+  "top_shell_layers": {
+   "type": "int",
+   "label": "Top solid layers",
+   "meaning": "Solid layers on the top surface. More hides infill and strengthens the lid.",
+   "range": {
+    "min": 0,
+    "max": 12
+   }
+  },
+  "bottom_shell_layers": {
+   "type": "int",
+   "label": "Bottom solid layers",
+   "meaning": "Solid layers on the underside, against the bed.",
+   "range": {
+    "min": 0,
+    "max": 12
+   }
+  },
+  "sparse_infill_density": {
+   "type": "percent",
+   "label": "Infill density",
+   "meaning": "How much of the part's inside is filled. Higher is stronger, heavier and slower.",
+   "range": {
+    "min": 0,
+    "max": 100
+   }
+  },
+  "sparse_infill_pattern": {
+   "type": "enum",
+   "label": "Infill pattern",
+   "meaning": "The shape of the inside fill. Gyroid and cubic are strong in every direction; lines are fastest.",
+   "values": [
+    "grid",
+    "line",
+    "cubic",
+    "gyroid",
+    "honeycomb",
+    "triangles",
+    "crosshatch",
+    "adaptivecubic",
+    "lightning"
+   ]
+  },
+  "enable_support": {
+   "type": "bool",
+   "label": "Supports",
+   "meaning": "Print scaffolding under overhangs. Needed for steep overhangs; leaves marks where it touches."
+  },
+  "support_type": {
+   "type": "enum",
+   "label": "Support style",
+   "meaning": "Tree supports use less material and peel off easier; normal supports are sturdier.",
+   "values": [
+    "normal(auto)",
+    "tree(auto)"
+   ]
+  },
+  "support_threshold_angle": {
+   "type": "int",
+   "unit": "deg",
+   "label": "Support angle",
+   "meaning": "Overhangs steeper than this get supports. Lower means more supports.",
+   "range": {
+    "min": 10,
+    "max": 80
+   }
+  },
+  "brim_type": {
+   "type": "enum",
+   "label": "Brim",
+   "meaning": "A thin flat skirt around the base that helps tall or small parts stay stuck to the bed.",
+   "values": [
+    "auto_brim",
+    "outer_only",
+    "outer_and_inner",
+    "no_brim"
+   ]
+  },
+  "brim_width": {
+   "type": "float",
+   "unit": "mm",
+   "label": "Brim width",
+   "meaning": "How far the brim reaches out from the part.",
+   "range": {
+    "min": 0,
+    "max": 20
+   }
+  },
+  "skirt_loops": {
+   "type": "int",
+   "label": "Skirt loops",
+   "meaning": "Outline circles drawn near the part first, to prime the nozzle.",
+   "range": {
+    "min": 0,
+    "max": 10
+   }
+  },
+  "outer_wall_speed": {
+   "type": "float",
+   "unit": "mm/s",
+   "label": "Outer wall speed",
+   "meaning": "Speed of the visible outside surface. Slower looks better.",
+   "range": {
+    "min": 10,
+    "max": 300
+   },
+   "printers": {
+    "bedslinger": {
+     "min": 10,
+     "max": 200
+    }
+   },
+   "filaments": {
+    "TPU": {
+     "min": 10,
+     "max": 40
+    },
+    "ABS": {
+     "min": 10,
+     "max": 250
+    }
+   }
+  },
+  "inner_wall_speed": {
+   "type": "float",
+   "unit": "mm/s",
+   "label": "Inner wall speed",
+   "meaning": "Speed of the hidden inner walls.",
+   "range": {
+    "min": 10,
+    "max": 400
+   },
+   "printers": {
+    "bedslinger": {
+     "min": 10,
+     "max": 250
+    }
+   },
+   "filaments": {
+    "TPU": {
+     "min": 10,
+     "max": 50
+    }
+   }
+  },
+  "sparse_infill_speed": {
+   "type": "float",
+   "unit": "mm/s",
+   "label": "Infill speed",
+   "meaning": "Speed of the inside fill. Mostly hidden, so it is the safest place to save time.",
+   "range": {
+    "min": 10,
+    "max": 500
+   },
+   "printers": {
+    "bedslinger": {
+     "min": 10,
+     "max": 250
+    }
+   },
+   "filaments": {
+    "TPU": {
+     "min": 10,
+     "max": 50
+    }
+   }
+  },
+  "initial_layer_speed": {
+   "type": "float",
+   "unit": "mm/s",
+   "label": "First layer speed",
+   "meaning": "Speed of the first layer. Slow gives better stick.",
+   "range": {
+    "min": 10,
+    "max": 100
+   },
+   "filaments": {
+    "TPU": {
+     "min": 10,
+     "max": 30
+    }
+   }
+  },
+  "travel_speed": {
+   "type": "float",
+   "unit": "mm/s",
+   "label": "Travel speed",
+   "meaning": "Speed when the nozzle moves without printing.",
+   "range": {
+    "min": 50,
+    "max": 500
+   },
+   "printers": {
+    "bedslinger": {
+     "min": 50,
+     "max": 300
+    }
+   }
+  },
+  "default_acceleration": {
+   "type": "float",
+   "unit": "mm/s2",
+   "label": "Acceleration",
+   "meaning": "How hard the printer speeds up and slows down. Lower is quieter and cleaner, higher is faster.",
+   "range": {
+    "min": 100,
+    "max": 20000
+   },
+   "printers": {
+    "bedslinger": {
+     "min": 100,
+     "max": 5000
+    }
+   }
+  },
+  "nozzle_temperature": {
+   "type": "int",
+   "unit": "C",
+   "label": "Nozzle temperature",
+   "meaning": "Melting temperature for the filament after the first layer.",
+   "vector": true,
+   "range": {
+    "min": 160,
+    "max": 300
+   },
+   "filaments": {
+    "PLA": {
+     "min": 190,
+     "max": 230
+    },
+    "PETG": {
+     "min": 220,
+     "max": 260
+    },
+    "ABS": {
+     "min": 230,
+     "max": 280
+    },
+    "TPU": {
+     "min": 200,
+     "max": 240
+    }
+   }
+  },
+  "nozzle_temperature_initial_layer": {
+   "type": "int",
+   "unit": "C",
+   "label": "First layer nozzle temperature",
+   "meaning": "Melting temperature for the first layer.",
+   "vector": true,
+   "range": {
+    "min": 160,
+    "max": 300
+   },
+   "filaments": {
+    "PLA": {
+     "min": 190,
+     "max": 235
+    },
+    "PETG": {
+     "min": 220,
+     "max": 265
+    },
+    "ABS": {
+     "min": 230,
+     "max": 285
+    },
+    "TPU": {
+     "min": 200,
+     "max": 245
+    }
+   }
+  },
+  "hot_plate_temp": {
+   "type": "int",
+   "unit": "C",
+   "label": "Bed temperature",
+   "meaning": "Heated bed temperature after the first layer.",
+   "vector": true,
+   "range": {
+    "min": 0,
+    "max": 120
+   },
+   "filaments": {
+    "PLA": {
+     "min": 0,
+     "max": 70
+    },
+    "PETG": {
+     "min": 50,
+     "max": 90
+    },
+    "ABS": {
+     "min": 80,
+     "max": 110
+    },
+    "TPU": {
+     "min": 0,
+     "max": 60
+    }
+   }
+  },
+  "fan_min_speed": {
+   "type": "int",
+   "unit": "%",
+   "label": "Minimum fan speed",
+   "meaning": "Part cooling fan floor.",
+   "vector": true,
+   "range": {
+    "min": 0,
+    "max": 100
+   },
+   "filaments": {
+    "ABS": {
+     "min": 0,
+     "max": 40
+    }
+   }
+  },
+  "fan_max_speed": {
+   "type": "int",
+   "unit": "%",
+   "label": "Maximum fan speed",
+   "meaning": "Part cooling fan ceiling. Plastics that warp, like ABS, want little cooling.",
+   "vector": true,
+   "range": {
+    "min": 0,
+    "max": 100
+   },
+   "filaments": {
+    "ABS": {
+     "min": 0,
+     "max": 50
+    }
+   }
+  },
+  "overhang_fan_speed": {
+   "type": "int",
+   "unit": "%",
+   "label": "Overhang fan speed",
+   "meaning": "Fan speed while printing overhangs and bridges. Higher helps them hold shape.",
+   "vector": true,
+   "range": {
+    "min": 0,
+    "max": 100
+   },
+   "filaments": {
+    "ABS": {
+     "min": 0,
+     "max": 60
+    }
+   }
+  },
+  "close_fan_the_first_x_layers": {
+   "type": "int",
+   "label": "Fan off for first layers",
+   "meaning": "Layers at the start printed with the fan off, for better bed stick.",
+   "vector": true,
+   "range": {
+    "min": 0,
+    "max": 10
+   }
+  },
+  "retraction_length": {
+   "type": "float",
+   "unit": "mm",
+   "label": "Retraction length",
+   "meaning": "How far filament is pulled back before travel moves, to stop stringing.",
+   "vector": true,
+   "range": {
+    "min": 0,
+    "max": 6
+   },
+   "printers": {
+    "bedslinger": {
+     "min": 0,
+     "max": 5
+    }
+   },
+   "filaments": {
+    "TPU": {
+     "min": 0,
+     "max": 2
+    }
+   }
+  },
+  "seam_position": {
+   "type": "enum",
+   "label": "Seam position",
+   "meaning": "Where each layer starts and ends, which leaves a visible line.",
+   "values": [
+    "nearest",
+    "aligned",
+    "back",
+    "random"
+   ]
+  },
+  "ironing_type": {
+   "type": "enum",
+   "label": "Ironing",
+   "meaning": "An extra smoothing pass over top surfaces. Slower, gives a flatter finish.",
+   "values": [
+    "no ironing",
+    "top",
+    "topmost",
+    "solid"
+   ]
+  },
+  "slow_down_layer_time": {
+   "type": "float",
+   "unit": "s",
+   "label": "Minimum layer time",
+   "meaning": "Layers that would finish faster than this are slowed so the plastic can cool. Helps small parts and tall thin features.",
+   "vector": true,
+   "range": {
+    "min": 0,
+    "max": 30
+   }
+  },
+  "elefant_foot_compensation": {
+   "type": "float",
+   "unit": "mm",
+   "label": "Elephant foot compensation",
+   "meaning": "Shrinks the first layer slightly so its bottom edge does not bulge out.",
+   "range": {
+    "min": 0,
+    "max": 1.0
+   }
+  },
+  "bridge_flow": {
+   "type": "float",
+   "label": "Bridge flow",
+   "meaning": "Material amount for bridges across gaps. Below 1 pulls bridges tighter and reduces sag.",
+   "range": {
+    "min": 0.7,
+    "max": 1.1
+   }
+  }
+ }
+}

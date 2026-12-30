@@ -1,0 +1,4314 @@
+{
+ "_about": "Produced by hub/printerpilot_hub/printer_panel.py from the sample SV08 Max and U1 replies in hub/tests/fixtures/moonraker_panel.json. Regenerate: hub/tests/test_printer_panel_wire.py.",
+ "sv08": {
+  "console": {
+   "entries": [
+    {
+     "time": 1751630794.4398773,
+     "type": "response",
+     "message": "// Actuator Positions:\n// z: 11.263916 z1: 11.155088 z2: 11.277266 z3: 11.273014"
+    },
+    {
+     "time": 1751630794.4405875,
+     "type": "response",
+     "message": "// Average: 11.242321"
+    },
+    {
+     "time": 1751630794.441242,
+     "type": "response",
+     "message": "// Making the following Z adjustments:\n// stepper_z = -0.021595\n// stepper_z1 = 0.087233\n// stepper_z2 = -0.034945\n// stepper_z3 = -0.030693"
+    },
+    {
+     "time": 1751630794.458589,
+     "type": "response",
+     "message": "// Retries: 0/15 Probed points range: 0.077395 tolerance: 0.100000"
+    },
+    {
+     "time": 1751630803.2113554,
+     "type": "response",
+     "message": "// Found 16 objects"
+    },
+    {
+     "time": 1751630803.2162704,
+     "type": "response",
+     "message": "// Original mesh bounds: ((13.0, 15.0),(476.0, 490.0))"
+    },
+    {
+     "time": 1751630803.2195048,
+     "type": "response",
+     "message": "// Original probe count: (60,60)"
+    },
+    {
+     "time": 1751630803.223284,
+     "type": "response",
+     "message": "// Adapted mesh bounds: ([21.5269, 31.5487],[476.0, 468.451])"
+    },
+    {
+     "time": 1751630803.2238836,
+     "type": "response",
+     "message": "// Ratio: (0.9815833693304535, 0.9197943157894737)"
+    },
+    {
+     "time": 1751630803.227041,
+     "type": "response",
+     "message": "// Adapted probe count: (59,56)"
+    },
+    {
+     "time": 1751630803.236009,
+     "type": "response",
+     "message": "// Generating new points..."
+    },
+    {
+     "time": 1751630803.2406795,
+     "type": "response",
+     "message": "// Beginning rapid surface scan at height 1.50..."
+    },
+    {
+     "time": 1751630803.2412217,
+     "type": "response",
+     "message": "// Sample hit distance +/- 2.0000mm, time window +/- ms 5.0000"
+    },
+    {
+     "time": 1751630862.6496603,
+     "type": "response",
+     "message": "// Mesh Bed Leveling Complete"
+    },
+    {
+     "time": 1751630903.0428336,
+     "type": "response",
+     "message": "// pressure_advance: 0.036000\n// pressure_advance_smooth_time: 0.035000"
+    },
+    {
+     "time": 1751736745.3266554,
+     "type": "response",
+     "message": "// Finish Print!"
+    },
+    {
+     "time": 1751736749.6016233,
+     "type": "response",
+     "message": "Done printing file"
+    },
+    {
+     "time": 1751736753.8476796,
+     "type": "command",
+     "message": "clear_last_file"
+    },
+    {
+     "time": 1751736753.8482459,
+     "type": "command",
+     "message": "RUN_SHELL_COMMAND CMD=clear_plr"
+    },
+    {
+     "time": 1751736753.9416256,
+     "type": "response",
+     "message": "// Running Command {clear_plr}...:"
+    },
+    {
+     "time": 1751736753.9624813,
+     "type": "command",
+     "message": "SDCARD_RESET_FILE"
+    },
+    {
+     "time": 1751736753.9923022,
+     "type": "response",
+     "message": "// Command {clear_plr} finished"
+    }
+   ]
+  },
+  "catalog": {
+   "commands": [
+    {
+     "name": "ABORT",
+     "help": "Sample description of abort",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACCELEROMETER_DEBUG_READ",
+     "help": "Sample description of accelerometer debug read",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACCELEROMETER_DEBUG_WRITE",
+     "help": "Sample description of accelerometer debug write",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACCELEROMETER_MEASURE",
+     "help": "Sample description of accelerometer measure",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACCELEROMETER_QUERY",
+     "help": "Sample description of accelerometer query",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACCEPT",
+     "help": "Sample description of accept",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACTIVATE_EXTRUDER",
+     "help": "Sample description of activate extruder",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_CALIBRATE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "calibration",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_CALIBRATE_BASE",
+     "help": "Renamed builtin of 'BED_MESH_CALIBRATE'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_CLEAR",
+     "help": "Sample description of bed mesh clear",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_MAP",
+     "help": "Sample description of bed mesh map",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_OFFSET",
+     "help": "Sample description of bed mesh offset",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_OUTPUT",
+     "help": "Sample description of bed mesh output",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "BED_MESH_PROFILE",
+     "help": "Sample description of bed mesh profile",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BUFFER_LONG_UNLOAD_FILAMENT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "BUFFER_STEPPER",
+     "help": "Sample description of buffer stepper",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "CANCEL_PRINT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "CANCEL_PRINT_BASE",
+     "help": "Renamed builtin of 'CANCEL_PRINT'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "CANCEL_PRINT_CONFIRMED",
+     "help": "Sample description of cancel print confirmed",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": false
+    },
+    {
+     "name": "CHECK_FILAMENT_SENSOR",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": false
+    },
+    {
+     "name": "CHECK_FILAMENT_STATUS",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": false
+    },
+    {
+     "name": "CLEAN_NOZZLE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "nozzle",
+     "asks_first": true
+    },
+    {
+     "name": "CLEAR_LAST_FILE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "CLEAR_PAUSE",
+     "help": "Sample description of clear pause",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "CONTINUE_PRINT_D",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "DUMP_TMC",
+     "help": "Sample description of dump tmc",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "EDDY_QUERY_LOOP",
+     "help": "Sample description of eddy query loop",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "END_PRINT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "EXCLUDE_OBJECT",
+     "help": "Sample description of exclude object",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "EXCLUDE_OBJECT_DEFINE",
+     "help": "Sample description of exclude object define",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "EXCLUDE_OBJECT_END",
+     "help": "Sample description of exclude object end",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "EXCLUDE_OBJECT_START",
+     "help": "Sample description of exclude object start",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "FEED_LOOP",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "FIRMWARE_RESTART",
+     "help": "Sample description of firmware restart",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "FORCE_MOVE",
+     "help": "Sample description of force move",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "G28",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "motion",
+     "asks_first": true
+    },
+    {
+     "name": "G31",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "GET_GCODE_STATE",
+     "help": "Sample description of get gcode state",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "GET_POSITION",
+     "help": "Sample description of get position",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "GET_TIMELAPSE_SETUP",
+     "help": "Sample description of get timelapse setup",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": false
+    },
+    {
+     "name": "HELLO_WORLD",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": false
+    },
+    {
+     "name": "HELP",
+     "help": "Sample description of help",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "HYPERLAPSE",
+     "help": "Sample description of hyperlapse",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "INIT_TMC",
+     "help": "Sample description of init tmc",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "KILL_ZHONGCHUANG",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "LDC_CALIBRATE_DRIVE_CURRENT",
+     "help": "Sample description of ldc calibrate drive current",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "LOAD_FILAMENT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "LOG_Z",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "M106",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "M107",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "M109",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "M141",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "M190",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "M191",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "M600",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "M99109",
+     "help": "Renamed builtin of 'M109'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "M99190",
+     "help": "Renamed builtin of 'M190'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "M9928",
+     "help": "Renamed builtin of 'G28'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "MAINLED_OFF",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "light",
+     "asks_first": false
+    },
+    {
+     "name": "MAINLED_ON",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "light",
+     "asks_first": false
+    },
+    {
+     "name": "MANUAL_FEED",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "MANUAL_PROBE",
+     "help": "Sample description of manual probe",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "MEASURE_AXES_NOISE",
+     "help": "Sample description of measure axes noise",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "MOVE_TO_CENTER",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "motion",
+     "asks_first": true
+    },
+    {
+     "name": "NOZZLE_CLOG_CHECK",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "nozzle",
+     "asks_first": true
+    },
+    {
+     "name": "OBICO_LINK_STATUS",
+     "help": "Sample description of obico link status",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": false
+    },
+    {
+     "name": "PAUSE",
+     "help": "Sample description of pause",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": false
+    },
+    {
+     "name": "PAUSE_BASE",
+     "help": "Renamed builtin of 'PAUSE'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PID_CALIBRATE",
+     "help": "Sample description of pid calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PLR_TEMPERATURE_WAIT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "PRINT_END",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "PRINT_START",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "PROBE",
+     "help": "Sample description of probe",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PROBE_ACCURACY",
+     "help": "Sample description of probe accuracy",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PROBE_CALIBRATE",
+     "help": "Sample description of probe calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PROBE_EDDY_CURRENT_CALIBRATE",
+     "help": "Sample description of probe eddy current calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUAD_GANTRY_LEVEL",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "calibration",
+     "asks_first": true
+    },
+    {
+     "name": "QUAD_GANTRY_LEVEL_BASE",
+     "help": "Renamed builtin of 'QUAD_GANTRY_LEVEL'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_ADC",
+     "help": "Sample description of query adc",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_BUTTON",
+     "help": "Sample description of query button",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_ENDSTOPS",
+     "help": "Sample description of query endstops",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "QUERY_FILAMENT_SENSOR",
+     "help": "Sample description of query filament sensor",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "QUERY_PROBE",
+     "help": "Sample description of query probe",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "RESPOND",
+     "help": "Sample description of respond",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "RESTART",
+     "help": "Sample description of restart",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "RESTORE_GCODE_STATE",
+     "help": "Sample description of restore gcode state",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "RESUME",
+     "help": "Sample description of resume",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": false
+    },
+    {
+     "name": "RESUME_BASE",
+     "help": "Renamed builtin of 'RESUME'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "RESUME_INTERRUPTED",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "RUN_PROBE_VIR_CONTACT",
+     "help": "Sample description of run probe vir contact",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "RUN_SHELL_COMMAND",
+     "help": "Sample description of run shell command",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SAVE_CONFIG",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "SAVE_CONFIG_BASE",
+     "help": "Renamed builtin of 'SAVE_CONFIG'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SAVE_GCODE_STATE",
+     "help": "Sample description of save gcode state",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SAVE_LAST_FILE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "SAVE_VARIABLE",
+     "help": "Sample description of save variable",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SDCARD_PRINT_FILE",
+     "help": "Sample description of sdcard print file",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SDCARD_RESET_FILE",
+     "help": "Sample description of sdcard reset file",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_DISPLAY_TEXT",
+     "help": "Sample description of set display text",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_EXTRUDER_ROTATION_DISTANCE",
+     "help": "Sample description of set extruder rotation distance",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_FAN_SPEED",
+     "help": "Sample description of set fan speed",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "SET_FILAMENT_SENSOR",
+     "help": "Sample description of set filament sensor",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_GCODE_OFFSET",
+     "help": "Sample description of set gcode offset",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "SET_GCODE_VARIABLE",
+     "help": "Sample description of set gcode variable",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_HEATER_TEMPERATURE",
+     "help": "Sample description of set heater temperature",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "SET_IDLE_TIMEOUT",
+     "help": "Sample description of set idle timeout",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_INPUT_SHAPER",
+     "help": "Sample description of set input shaper",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_KINEMATIC_POSITION",
+     "help": "Sample description of set kinematic position",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PAUSE_AT_LAYER",
+     "help": "Sample description of set pause at layer",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PAUSE_NEXT_LAYER",
+     "help": "Sample description of set pause next layer",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PIN",
+     "help": "Sample description of set pin",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "SET_PRESSURE_ADVANCE",
+     "help": "Sample description of set pressure advance",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PRINT_STATS_INFO",
+     "help": "Sample description of set print stats info",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PRINT_STATS_INFO_BASE",
+     "help": "Renamed builtin of 'SET_PRINT_STATS_INFO'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_STEPPER_ENABLE",
+     "help": "Sample description of set stepper enable",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_TMC_CURRENT",
+     "help": "Sample description of set tmc current",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_TMC_FIELD",
+     "help": "Sample description of set tmc field",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_VELOCITY_LIMIT",
+     "help": "Sample description of set velocity limit",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SHAPER_CALIBRATE",
+     "help": "Sample description of shaper calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "START_PRINT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "STATUS",
+     "help": "Sample description of status",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "STEPPER_BUZZ",
+     "help": "Sample description of stepper buzz",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SYNC_EXTRUDER_MOTION",
+     "help": "Sample description of sync extruder motion",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TEMPERATURE_WAIT",
+     "help": "Sample description of temperature wait",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TESTZ",
+     "help": "Sample description of testz",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TEST_RESONANCES",
+     "help": "Sample description of test resonances",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TEST_STREAM_DELAY",
+     "help": "Sample description of test stream delay",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "TIMELAPSE_RENDER",
+     "help": "Sample description of timelapse render",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "TIMELAPSE_TAKE_FRAME",
+     "help": "Sample description of timelapse take frame",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "TUNING_TOWER",
+     "help": "Sample description of tuning tower",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TURN_OFF_HEATERS",
+     "help": "Sample description of turn off heaters",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "UNLOAD_FILAMENT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "UPDATE_DELAYED_GCODE",
+     "help": "Sample description of update delayed gcode",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "VARIABLES",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "VERIFY_KILLED",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "light",
+     "asks_first": true
+    },
+    {
+     "name": "Z_OFFSET_APPLY_PROBE",
+     "help": "Sample description of z offset apply probe",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "Z_OFFSET_CALIBRATION",
+     "help": "Sample description of z offset calibration",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "_ALL_FAN_OFF",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "_CLIENT_EXTRUDE",
+     "help": "Sample description of client extrude",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_CLIENT_RETRACT",
+     "help": "Sample description of client retract",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_CONTINUE_LOAD_FILAMENT",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_GLOBAL_VAR",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "_IDLE_TIMEOUT",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "_OBICO_LAYER_CHANGE",
+     "help": "Sample description of obico layer change",
+     "macro": true,
+     "hidden": true,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "_OBICO_RELINK",
+     "help": "Sample description of obico relink",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "_SET_TIMELAPSE_SETUP",
+     "help": "Sample description of set timelapse setup",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "_TIMELAPSE_NEW_FRAME",
+     "help": "Sample description of timelapse new frame",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "_TOOLHEAD_PARK_PAUSE_CANCEL",
+     "help": "Sample description of toolhead park pause cancel",
+     "macro": true,
+     "hidden": true,
+     "kind": "print",
+     "asks_first": true
+    }
+   ],
+   "count": 148,
+   "z_offset_save": "Z_OFFSET_APPLY_PROBE"
+  },
+  "temps_history": {
+   "seconds": 90,
+   "sensors": [
+    {
+     "id": "extruder",
+     "label": "Nozzle",
+     "kind": "nozzle",
+     "temps": [
+      27.58,
+      27.54,
+      27.58,
+      27.51,
+      27.57,
+      27.54,
+      27.58,
+      27.58,
+      27.57,
+      27.55,
+      27.58,
+      27.58,
+      27.54,
+      27.58,
+      27.55,
+      27.54,
+      27.56,
+      27.54,
+      27.56,
+      27.6,
+      27.5,
+      27.55,
+      27.56,
+      27.37,
+      27.54,
+      27.51,
+      27.57,
+      27.54,
+      27.53,
+      27.57,
+      27.56,
+      27.58,
+      27.54,
+      27.55,
+      27.52,
+      27.52,
+      27.53,
+      27.55,
+      27.55,
+      27.55,
+      27.52,
+      27.56,
+      27.53,
+      27.55,
+      27.56
+     ],
+     "targets": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "id": "heater_bed",
+     "label": "Bed",
+     "kind": "bed",
+     "temps": [
+      24.8,
+      24.78,
+      24.81,
+      24.79,
+      24.8,
+      24.77,
+      24.81,
+      24.81,
+      24.79,
+      24.79,
+      24.8,
+      24.8,
+      24.75,
+      24.8,
+      24.78,
+      24.76,
+      24.8,
+      24.82,
+      24.81,
+      24.81,
+      24.79,
+      24.74,
+      24.8,
+      24.77,
+      24.82,
+      24.78,
+      24.76,
+      24.76,
+      24.77,
+      24.78,
+      24.78,
+      24.81,
+      24.79,
+      24.81,
+      24.78,
+      24.8,
+      24.78,
+      24.81,
+      24.81,
+      24.8,
+      24.79,
+      24.8,
+      24.78,
+      24.77,
+      24.77
+     ],
+     "targets": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "id": "heater_generic chamber_temp",
+     "label": "Chamber temp",
+     "kind": "chamber",
+     "temps": [
+      25.68,
+      25.68,
+      25.67,
+      25.67,
+      25.67,
+      25.67,
+      25.67,
+      25.66,
+      25.67,
+      25.68,
+      25.67,
+      25.66,
+      25.67,
+      25.68,
+      25.68,
+      25.66,
+      25.67,
+      25.68,
+      25.68,
+      25.67,
+      25.67,
+      25.68,
+      25.67,
+      25.66,
+      25.67,
+      25.67,
+      25.67,
+      25.67,
+      25.66,
+      25.66,
+      25.66,
+      25.67,
+      25.67,
+      25.66,
+      25.66,
+      25.66,
+      25.67,
+      25.66,
+      25.67,
+      25.67,
+      25.67,
+      25.66,
+      25.67,
+      25.67,
+      25.66
+     ],
+     "targets": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "system": {
+   "klipper": {
+    "state": "ready",
+    "message": "Printer is ready",
+    "version": "d4031b3-dirty",
+    "hostname": "SV08-HOST"
+   },
+   "host": {
+    "cpu_temp_c": 47.042,
+    "cpu_usage_pct": 6.2,
+    "memory_used_pct": 29.5,
+    "memory_total_mb": 987,
+    "uptime_s": 86400.0,
+    "cpus": 4,
+    "os": "SV08-HOST 2.3.3 Bullseye",
+    "throttled": false
+   },
+   "mcus": [
+    {
+     "name": "Main board",
+     "version": "aeb4421-dirty-20250402_074318-SV08-HOST",
+     "load_pct": 0.0,
+     "task_avg_us": 2.0
+    },
+    {
+     "name": "buffer_mcu",
+     "version": "cc8afd8-dirty-20250311_122132-SV08-HOST",
+     "load_pct": 0.0,
+     "task_avg_us": 10.0
+    },
+    {
+     "name": "extra_mcu",
+     "version": "d4031b3-dirty-20260308_201209-SV08-HOST",
+     "load_pct": 0.0,
+     "task_avg_us": 14.0
+    },
+    {
+     "name": "hot_mcu",
+     "version": "cc8afd8-dirty-20250310_015837-SV08-HOST",
+     "load_pct": 0.0,
+     "task_avg_us": 13.0
+    }
+   ],
+   "totals": {
+    "jobs": 100,
+    "print_time_s": 6800000.0,
+    "total_time_s": 7200000.0,
+    "filament_m": 5000.0,
+    "longest_print_s": 172800.0
+   },
+   "input_shaper": {
+    "x": {
+     "type": "zv",
+     "freq_hz": 43.2,
+     "damping": 0.001
+    },
+    "y": {
+     "type": "zv",
+     "freq_hz": 37.4,
+     "damping": 0.001
+    }
+   },
+   "updates": null,
+   "power_devices": null,
+   "save_config_pending": false,
+   "spoolman": false
+  },
+  "mesh_profiles": {
+   "active": "adaptive-0000000000",
+   "profiles": [
+    {
+     "name": "default",
+     "range_mm": 0.4443,
+     "rows": 60,
+     "cols": 60
+    }
+   ]
+  },
+  "endstops": {
+   "endstops": {
+    "x": "open",
+    "y": "open",
+    "z": "TRIGGERED"
+   },
+   "state": "idle"
+  }
+ },
+ "u1": {
+  "console": {
+   "entries": [
+    {
+     "time": 1751750936.808478,
+     "type": "response",
+     "message": "// extruder3 -> extruder1"
+    },
+    {
+     "time": 1751750936.8098986,
+     "type": "response",
+     "message": "// park extruder3 !!!"
+    },
+    {
+     "time": 1751750939.079014,
+     "type": "response",
+     "message": "// pick extruder1 !!!"
+    },
+    {
+     "time": 1751750941.5067675,
+     "type": "response",
+     "message": "// Activating extruder extruder1"
+    },
+    {
+     "time": 1751750980.07668,
+     "type": "response",
+     "message": "// extruder1 -> extruder3"
+    },
+    {
+     "time": 1751750980.078195,
+     "type": "response",
+     "message": "// park extruder1 !!!"
+    },
+    {
+     "time": 1751750981.9026036,
+     "type": "response",
+     "message": "// pick extruder3 !!!"
+    },
+    {
+     "time": 1751750984.4555879,
+     "type": "response",
+     "message": "// Activating extruder extruder3"
+    },
+    {
+     "time": 1751751357.08002,
+     "type": "response",
+     "message": "// extruder3 -> extruder"
+    },
+    {
+     "time": 1751751357.0815637,
+     "type": "response",
+     "message": "// park extruder3 !!!"
+    },
+    {
+     "time": 1751751358.94984,
+     "type": "response",
+     "message": "// pick extruder !!!"
+    },
+    {
+     "time": 1751751361.317076,
+     "type": "response",
+     "message": "// Activating extruder extruder"
+    },
+    {
+     "time": 1751751399.2301216,
+     "type": "response",
+     "message": "// extruder -> extruder3"
+    },
+    {
+     "time": 1751751399.2316217,
+     "type": "response",
+     "message": "// park extruder !!!"
+    },
+    {
+     "time": 1751751400.929725,
+     "type": "response",
+     "message": "// pick extruder3 !!!"
+    },
+    {
+     "time": 1751751403.8857048,
+     "type": "response",
+     "message": "// Activating extruder extruder3"
+    },
+    {
+     "time": 1751751839.7976189,
+     "type": "response",
+     "message": "// extruder3 -> extruder1"
+    },
+    {
+     "time": 1751751839.799972,
+     "type": "response",
+     "message": "// park extruder3 !!!"
+    },
+    {
+     "time": 1751751842.0257835,
+     "type": "response",
+     "message": "// pick extruder1 !!!"
+    },
+    {
+     "time": 1751751844.3019466,
+     "type": "response",
+     "message": "// Activating extruder extruder1"
+    },
+    {
+     "time": 1751751880.2485356,
+     "type": "response",
+     "message": "// extruder1 -> extruder3"
+    },
+    {
+     "time": 1751751880.2500017,
+     "type": "response",
+     "message": "// park extruder1 !!!"
+    },
+    {
+     "time": 1751751881.8647552,
+     "type": "response",
+     "message": "// pick extruder3 !!!"
+    },
+    {
+     "time": 1751751884.3029683,
+     "type": "response",
+     "message": "// Activating extruder extruder3"
+    },
+    {
+     "time": 1751752266.539551,
+     "type": "response",
+     "message": "// extruder3 -> extruder"
+    },
+    {
+     "time": 1751752266.5414324,
+     "type": "response",
+     "message": "// park extruder3 !!!"
+    },
+    {
+     "time": 1751752268.377315,
+     "type": "response",
+     "message": "// pick extruder !!!"
+    },
+    {
+     "time": 1751752271.473897,
+     "type": "response",
+     "message": "// Activating extruder extruder"
+    },
+    {
+     "time": 1751752320.8814888,
+     "type": "response",
+     "message": "// extruder -> extruder3"
+    },
+    {
+     "time": 1751752320.8832126,
+     "type": "response",
+     "message": "// park extruder !!!"
+    },
+    {
+     "time": 1751752322.5506873,
+     "type": "response",
+     "message": "// pick extruder3 !!!"
+    },
+    {
+     "time": 1751752325.2630553,
+     "type": "response",
+     "message": "// Activating extruder extruder3"
+    },
+    {
+     "time": 1751752860.4973335,
+     "type": "response",
+     "message": "// extruder3 -> extruder1"
+    },
+    {
+     "time": 1751752860.4992347,
+     "type": "response",
+     "message": "// park extruder3 !!!"
+    },
+    {
+     "time": 1751752862.368907,
+     "type": "response",
+     "message": "// pick extruder1 !!!"
+    },
+    {
+     "time": 1751752864.5674787,
+     "type": "response",
+     "message": "// Activating extruder extruder1"
+    },
+    {
+     "time": 1751752899.1677227,
+     "type": "response",
+     "message": "// extruder1 -> extruder3"
+    },
+    {
+     "time": 1751752899.1694689,
+     "type": "response",
+     "message": "// park extruder1 !!!"
+    },
+    {
+     "time": 1751752901.3456664,
+     "type": "response",
+     "message": "// pick extruder3 !!!"
+    },
+    {
+     "time": 1751752903.759087,
+     "type": "response",
+     "message": "// Activating extruder extruder3"
+    }
+   ]
+  },
+  "catalog": {
+   "commands": [
+    {
+     "name": "ACCELEROMETER_DEBUG_READ",
+     "help": "Sample description of accelerometer debug read",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACCELEROMETER_DEBUG_WRITE",
+     "help": "Sample description of accelerometer debug write",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACCELEROMETER_MEASURE",
+     "help": "Sample description of accelerometer measure",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACCELEROMETER_QUERY",
+     "help": "Sample description of accelerometer query",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACCEL_TIME_MEASURE",
+     "help": "Sample description of accel time measure",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ACTIVATE_EXTRUDER",
+     "help": "Sample description of activate extruder",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "AUTO_BED_MESH_CALIBRATE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "calibration",
+     "asks_first": true
+    },
+    {
+     "name": "AUTO_FEEDING",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "AUTO_FEEDING_BATCH",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "AUTO_FEEDING_PREHEAT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "AUTO_SCREWS_TILT_ADJUST",
+     "help": "Sample description of auto screws tilt adjust",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_CALIBRATE",
+     "help": "Sample description of bed mesh calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_CLEAR",
+     "help": "Sample description of bed mesh clear",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_MAP",
+     "help": "Sample description of bed mesh map",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_OFFSET",
+     "help": "Sample description of bed mesh offset",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_OUTPUT",
+     "help": "Sample description of bed mesh output",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "BED_MESH_OUTPUT_FILE",
+     "help": "Sample description of bed mesh output file",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "BED_MESH_PROFILE",
+     "help": "Sample description of bed mesh profile",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "CANCEL_PRINT",
+     "help": "Sample description of cancel print",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "CANCEL_PRINT_BASE",
+     "help": "Renamed builtin of 'CANCEL_PRINT'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "CHECK_FILAMENT_RUNOUT",
+     "help": "Sample description of check filament runout",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "CLEAR_PAUSE",
+     "help": "Sample description of clear pause",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "CONTROL_EXTRUDE_ACTION",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "CONTROL_RETRACT_ACTION",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "DELETE_EXTRUDER_BACKUP_CONFIG",
+     "help": "Sample description of delete extruder backup config",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "DUMP_TMC",
+     "help": "Sample description of dump tmc",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ENABLE_POWER_LOSS_REPORT_LOG",
+     "help": "Sample description of enable power loss report log",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "EXCLUDE_OBJECT",
+     "help": "Sample description of exclude object",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "EXCLUDE_OBJECT_DEFINE",
+     "help": "Sample description of exclude object define",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "EXCLUDE_OBJECT_END",
+     "help": "Sample description of exclude object end",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "EXCLUDE_OBJECT_START",
+     "help": "Sample description of exclude object start",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_ALL",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "FEEDING_RUNOUT_EVENT_HANDLE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "FEED_HANG_NEUTRAL",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "FINELY_CLEAN_NOZZLE_STAGE_1",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "nozzle",
+     "asks_first": true
+    },
+    {
+     "name": "FINELY_CLEAN_NOZZLE_STAGE_2",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "nozzle",
+     "asks_first": true
+    },
+    {
+     "name": "FIRMWARE_RESTART",
+     "help": "Sample description of firmware restart",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "FLOW_CALIBRATE",
+     "help": "Sample description of flow calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "FLOW_MEASURE_K",
+     "help": "Sample description of flow measure k",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "FREQUENCY_MEASURE",
+     "help": "Sample description of frequency measure",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "FREQUENCY_QUERY",
+     "help": "Sample description of frequency query",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "GET_POSITION",
+     "help": "Sample description of get position",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "HELP",
+     "help": "Sample description of help",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "INDUCTANCE_COIL_QUERY",
+     "help": "Sample description of inductance coil query",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "INIT_TMC",
+     "help": "Sample description of init tmc",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_CUTOFF_BASE_DISCARD",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_DETECT_NOZZLE_STAGE_1",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "nozzle",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_DETECT_NOZZLE_STAGE_2",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "nozzle",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_DISCARD_FILAMENT_BASE_DISCARD",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_FILAMENT_UNLOAD",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_FLOW_CALIB_END_BASE_DISCARD",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_FLOW_MEASURE_END_BASE_DISCARD",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_FLUSH_FILAMENT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_MANUAL_FEED_STAGE_CANCEL",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_MANUAL_FEED_STAGE_EXTRUDE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_MANUAL_FEED_STAGE_FINISH",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_MANUAL_FEED_STAGE_FLUSH",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_MANUAL_FEED_STAGE_PREPARE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_PAUSE",
+     "help": "Sample description of inner pause",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_PREEXTRUDE_FILAMENT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_RESUME",
+     "help": "Sample description of inner resume",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "INNER_ROUGHLY_CLEAN_NOZZLE_BASE_DISCARD",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "M600",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "MANUAL_FEEDING",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "MANUAL_PROBE",
+     "help": "Sample description of manual probe",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "MEASURE_AXES_NOISE",
+     "help": "Sample description of measure axes noise",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "MOVE_TO_DISCARD_FILAMENT_POSITION",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "PAUSE",
+     "help": "Sample description of pause",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "PAUSE_BASE",
+     "help": "Sample description of pause base",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PID_CALIBRATE",
+     "help": "Sample description of pid calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PRINT_END",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "PRINT_PRESTART_CHECK",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "PRINT_START",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "PROBE",
+     "help": "Sample description of probe",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PROBE_ACCURACY",
+     "help": "Sample description of probe accuracy",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PROBE_BED_CONTACT",
+     "help": "Sample description of probe bed contact",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PROBE_CALIBRATE",
+     "help": "Sample description of probe calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "PROBE_XYZ_OFFSET_CALIBRATE",
+     "help": "Sample description of probe xyz offset calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_ADC",
+     "help": "Sample description of query adc",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_ADC_CURRENT",
+     "help": "Sample description of query adc current",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_ENDSTOPS",
+     "help": "Sample description of query endstops",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "QUERY_FILAMENT_SENSOR",
+     "help": "Sample description of query filament sensor",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "QUERY_PARK_STA",
+     "help": "Sample description of query park sta",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_POWER_LOSS_CHECK_INFO",
+     "help": "Sample description of query power loss check info",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_POWER_LOSS_FLASH_VALID",
+     "help": "Sample description of query power loss flash valid",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_POWER_LOSS_STEPPER_INFO",
+     "help": "Sample description of query power loss stepper info",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "QUERY_PROBE",
+     "help": "Sample description of query probe",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "RESPOND",
+     "help": "Sample description of respond",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "RESTART",
+     "help": "Sample description of restart",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "RESTORE_FAN",
+     "help": "Sample description of restore fan",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "RESTORE_GCODE_STATE",
+     "help": "Sample description of restore gcode state",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "RESUME",
+     "help": "Sample description of resume",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "RESUME_BASE",
+     "help": "Sample description of resume base",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "ROUGHLY_CLEAN_NOZZLE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "nozzle",
+     "asks_first": true
+    },
+    {
+     "name": "ROUGHLY_CLEAN_NOZZLE_WITH_DISCARD",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "SAVE_CONFIG",
+     "help": "Sample description of save config",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SAVE_GCODE_STATE",
+     "help": "Sample description of save gcode state",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SDCARD_PRINT_FILE",
+     "help": "Sample description of sdcard print file",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SDCARD_PRINT_FILE_WITH_PARAMETERS",
+     "help": "Sample description of sdcard print file with parameters",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SDCARD_RESET_FILE",
+     "help": "Sample description of sdcard reset file",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SENSORLESS_HOME_X",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "motion",
+     "asks_first": true
+    },
+    {
+     "name": "SENSORLESS_HOME_Y",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "motion",
+     "asks_first": true
+    },
+    {
+     "name": "SENSORLESS_HOME_Z",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "motion",
+     "asks_first": true
+    },
+    {
+     "name": "SET_DISPLAY_TEXT",
+     "help": "Sample description of set display text",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_EXTRUDER_BASE_POSITION",
+     "help": "Sample description of set extruder base position",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_EXTRUDER_PARK_POSITION",
+     "help": "Sample description of set extruder park position",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_EXTRUDER_ROTATION_DISTANCE",
+     "help": "Sample description of set extruder rotation distance",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_FAN_SPEED",
+     "help": "Sample description of set fan speed",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "SET_FILAMENT_SENSOR",
+     "help": "Sample description of set filament sensor",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_GCODE_OFFSET",
+     "help": "Sample description of set gcode offset",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "SET_GCODE_VARIABLE",
+     "help": "Sample description of set gcode variable",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_HEATER_FAN",
+     "help": "Sample description of set heater fan",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_HEATER_TEMPERATURE",
+     "help": "Sample description of set heater temperature",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "SET_IDLE_TIMEOUT",
+     "help": "Sample description of set idle timeout",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_INPUT_SHAPER",
+     "help": "Sample description of set input shaper",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_LED",
+     "help": "Sample description of set led",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "SET_LED_TEMPLATE",
+     "help": "Sample description of set led template",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PAUSE_AT_LAYER",
+     "help": "Sample description of set pause at layer",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PAUSE_NEXT_LAYER",
+     "help": "Sample description of set pause next layer",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PID_PROFILE",
+     "help": "Sample description of set pid profile",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PIN",
+     "help": "Sample description of set pin",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "SET_POWER_LOSS_TRIGGER_TIME",
+     "help": "Sample description of set power loss trigger time",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PRESSURE_ADVANCE",
+     "help": "Sample description of set pressure advance",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PRINT_STATS_INFO",
+     "help": "Sample description of set print stats info",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PRINT_STATS_INFO_BASE",
+     "help": "Renamed builtin of 'SET_PRINT_STATS_INFO'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_PROBE_FAN",
+     "help": "Sample description of set probe fan",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_STEPPER_ENABLE",
+     "help": "Sample description of set stepper enable",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_TMC_CURRENT",
+     "help": "Sample description of set tmc current",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_TMC_FIELD",
+     "help": "Sample description of set tmc field",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_TRIG_FREQ",
+     "help": "Sample description of set trig freq",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SET_VELOCITY_LIMIT",
+     "help": "Sample description of set velocity limit",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SHAKE_Z",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "motion",
+     "asks_first": true
+    },
+    {
+     "name": "SHAPER_CALIBRATE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "calibration",
+     "asks_first": true
+    },
+    {
+     "name": "SHAPER_CALIBRATE_BASE",
+     "help": "Renamed builtin of 'SHAPER_CALIBRATE'",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SM_FAST_SHAPER_CALIBRATE",
+     "help": "Sample description of sm fast shaper calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SM_PRINT_AUTO_FEED",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "SM_PRINT_CHECK_SWITCH_EXTRUDER",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "SM_PRINT_END_AUTO_UNLOAD_FILAMENT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "SM_PRINT_EXTRUDER_PREHEAT",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "SM_PRINT_START_LINE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "print",
+     "asks_first": true
+    },
+    {
+     "name": "SM_PRINT_START_LINE_EXTRUDER_0",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "SM_PRINT_START_LINE_EXTRUDER_1",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "SM_PRINT_START_LINE_EXTRUDER_2",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "SM_PRINT_START_LINE_EXTRUDER_3",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "STATUS",
+     "help": "Sample description of status",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": false
+    },
+    {
+     "name": "STEPPER_BUZZ",
+     "help": "Sample description of stepper buzz",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "SYNC_EXTRUDER_MOTION",
+     "help": "Sample description of sync extruder motion",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "T10",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T11",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T12",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T13",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T14",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T15",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T16",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T17",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T18",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T19",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T20",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T21",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T22",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T23",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T24",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T25",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T26",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T27",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T28",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T29",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T30",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T31",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T4",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T5",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T6",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T7",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T8",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "T9",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "TEMPERATURE_WAIT",
+     "help": "Sample description of temperature wait",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TEST_RESONANCES",
+     "help": "Sample description of test resonances",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TIMELAPSE_START",
+     "help": "Sample description of timelapse start",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TIMELAPSE_STOP",
+     "help": "Sample description of timelapse stop",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TIMELAPSE_TAKE_FRAME",
+     "help": "Sample description of timelapse take frame",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TUNING_TOWER",
+     "help": "Sample description of tuning tower",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "TURN_OFF_HEATERS",
+     "help": "Sample description of turn off heaters",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "UPDATE_DELAYED_GCODE",
+     "help": "Sample description of update delayed gcode",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "UPDATE_POWER_LOSS_REPORT_INTERVAL",
+     "help": "Sample description of update power loss report interval",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "XYZ_OFFSET_CALIBRATE",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "calibration",
+     "asks_first": true
+    },
+    {
+     "name": "XYZ_OFFSET_CALIBRATE_ALL",
+     "help": "",
+     "macro": true,
+     "hidden": false,
+     "kind": "calibration",
+     "asks_first": true
+    },
+    {
+     "name": "Z_ENDSTOP_CALIBRATE",
+     "help": "Sample description of z endstop calibrate",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "Z_OFFSET_APPLY_ENDSTOP",
+     "help": "Sample description of z offset apply endstop",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "Z_OFFSET_APPLY_PROBE",
+     "help": "Sample description of z offset apply probe",
+     "macro": false,
+     "hidden": false,
+     "kind": "builtin",
+     "asks_first": true
+    },
+    {
+     "name": "_CLIENT_EXTRUDE",
+     "help": "Sample description of client extrude",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_CLIENT_RETRACT",
+     "help": "Sample description of client retract",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_CLIENT_VARIABLE",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "_DETECT_PLATE",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_AUTO_CLEAN_T0",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_AUTO_CLEAN_T1",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_AUTO_CLEAN_T2",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_AUTO_CLEAN_T3",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_EXIT",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_HEAT_T0",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_HEAT_T1",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_HEAT_T2",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_HEAT_T3",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_MANUAL_CLEAN_T0",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_MANUAL_CLEAN_T1",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_MANUAL_CLEAN_T2",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_MANUAL_CLEAN_T3",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_PREHEAT",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_PREHOMING",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_PRESTART",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_T0",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_T1",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_T2",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_PROBE_CALIBRATE_T3",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_WAIT_COOL_T0",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_WAIT_COOL_T1",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_WAIT_COOL_T2",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_EXTRUDER_OFFSET_ACTION_WAIT_COOL_T3",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_FILAMENT_FEED_VARIABLE",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "filament",
+     "asks_first": true
+    },
+    {
+     "name": "_HOMING_PRECISE_COREXY_ADVANCED",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    },
+    {
+     "name": "_PL_SAVE_VARIABLE",
+     "help": "",
+     "macro": true,
+     "hidden": true,
+     "kind": "other",
+     "asks_first": true
+    }
+   ],
+   "count": 220,
+   "z_offset_save": "Z_OFFSET_APPLY_PROBE"
+  },
+  "temps_history": {
+   "seconds": 90,
+   "sensors": [
+    {
+     "id": "extruder",
+     "label": "Head 1",
+     "kind": "nozzle",
+     "temps": [
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0
+     ],
+     "targets": [
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0
+     ]
+    },
+    {
+     "id": "extruder1",
+     "label": "Head 2",
+     "kind": "nozzle",
+     "temps": [
+      158.0,
+      171.0,
+      181.0,
+      192.0,
+      203.0,
+      213.0,
+      218.0,
+      219.0,
+      220.0,
+      221.0,
+      221.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      221.0,
+      220.0,
+      220.0,
+      221.0,
+      221.0,
+      219.0,
+      219.0,
+      221.0,
+      220.0,
+      220.0,
+      218.0,
+      215.0,
+      212.0,
+      208.0,
+      205.0,
+      201.0,
+      197.0,
+      194.0,
+      191.0,
+      188.0,
+      185.0,
+      183.0,
+      180.0,
+      177.0,
+      175.0
+     ],
+     "targets": [
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0
+     ]
+    },
+    {
+     "id": "extruder2",
+     "label": "Head 3",
+     "kind": "nozzle",
+     "temps": [
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0
+     ],
+     "targets": [
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0
+     ]
+    },
+    {
+     "id": "extruder3",
+     "label": "Head 4",
+     "kind": "nozzle",
+     "temps": [
+      222.0,
+      220.0,
+      219.0,
+      220.0,
+      222.0,
+      222.0,
+      221.0,
+      219.0,
+      217.0,
+      215.0,
+      212.0,
+      209.0,
+      206.0,
+      202.0,
+      199.0,
+      196.0,
+      195.0,
+      197.0,
+      204.0,
+      211.0,
+      218.0,
+      223.0,
+      224.0,
+      223.0,
+      221.0,
+      220.0,
+      220.0,
+      221.0,
+      221.0,
+      220.0,
+      219.0,
+      219.0,
+      220.0,
+      221.0,
+      220.0,
+      218.0,
+      217.0,
+      219.0,
+      222.0,
+      223.0,
+      221.0,
+      219.0,
+      219.0,
+      221.0,
+      223.0
+     ],
+     "targets": [
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0,
+      220.0
+     ]
+    },
+    {
+     "id": "heater_bed",
+     "label": "Bed",
+     "kind": "bed",
+     "temps": [
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0
+     ],
+     "targets": [
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0
+     ]
+    },
+    {
+     "id": "temperature_sensor cavity",
+     "label": "Cavity",
+     "kind": "chamber",
+     "temps": [
+      33.0,
+      34.0,
+      34.0,
+      33.0,
+      34.0,
+      34.0,
+      34.0,
+      33.0,
+      34.0,
+      34.0,
+      34.0,
+      34.0,
+      34.0,
+      34.0,
+      33.0,
+      34.0,
+      35.0,
+      33.0,
+      33.0,
+      34.0,
+      34.0,
+      33.0,
+      33.0,
+      34.0,
+      34.0,
+      34.0,
+      33.0,
+      34.0,
+      34.0,
+      34.0,
+      34.0,
+      33.0,
+      34.0,
+      33.0,
+      33.0,
+      33.0,
+      34.0,
+      33.0,
+      34.0,
+      34.0,
+      33.0,
+      34.0,
+      33.0,
+      34.0,
+      34.0
+     ],
+     "targets": null
+    }
+   ]
+  },
+  "system": {
+   "klipper": {
+    "state": "ready",
+    "message": "Printer is ready",
+    "version": "2.0.0.100_20250102000000",
+    "hostname": "lava"
+   },
+   "host": {
+    "cpu_temp_c": 61.273,
+    "cpu_usage_pct": 12.85,
+    "memory_used_pct": 30.0,
+    "memory_total_mb": 962,
+    "uptime_s": 43200.0,
+    "cpus": 4,
+    "os": "Buildroot 2024.02",
+    "throttled": false
+   },
+   "mcus": [
+    {
+     "name": "Main board",
+     "version": "lava_2.0.0_20260903-2-g3ebf909a",
+     "load_pct": 0.4,
+     "task_avg_us": 10.0
+    },
+    {
+     "name": "e0",
+     "version": "lava_2.0.0_20260903-2-g3ebf909a",
+     "load_pct": 0.1,
+     "task_avg_us": 7.0
+    },
+    {
+     "name": "e1",
+     "version": "lava_2.0.0_20260903-2-g3ebf909a",
+     "load_pct": 0.1,
+     "task_avg_us": 7.0
+    },
+    {
+     "name": "e2",
+     "version": "lava_2.0.0_20260903-2-g3ebf909a",
+     "load_pct": 0.1,
+     "task_avg_us": 7.0
+    },
+    {
+     "name": "e3",
+     "version": "lava_2.0.0_20260903-2-g3ebf909a",
+     "load_pct": 0.2,
+     "task_avg_us": 11.0
+    }
+   ],
+   "totals": {
+    "jobs": 200,
+    "print_time_s": 8500000.0,
+    "total_time_s": 9000000.0,
+    "filament_m": 6000.0,
+    "longest_print_s": 172800.0
+   },
+   "input_shaper": {
+    "x": {
+     "type": "mzv",
+     "freq_hz": 54.0,
+     "damping": 0.1
+    },
+    "y": {
+     "type": "mzv",
+     "freq_hz": 47.5,
+     "damping": 0.1
+    }
+   },
+   "updates": null,
+   "power_devices": null,
+   "save_config_pending": false,
+   "spoolman": false
+  },
+  "mesh_profiles": {
+   "active": "default",
+   "profiles": [
+    {
+     "name": "default",
+     "range_mm": 0.2775,
+     "rows": 6,
+     "cols": 6
+    }
+   ]
+  },
+  "endstops": {
+   "endstops": {
+    "x": "open",
+    "y": "open",
+    "z": "TRIGGERED"
+   },
+   "state": "idle"
+  }
+ }
+}

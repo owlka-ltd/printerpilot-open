@@ -1,0 +1,39 @@
+# The design engine's kernel. SEPARATE from requirements.txt on purpose.
+#
+# build123d pulls in threejs-materials, which is strict about its Pillow version. requirements.txt used to pin an older
+# Pillow, so the two could not share one environment; that is why the kernel lives in its own environment and the
+# hub reaches it through a worker process (set PRINTERPILOT_CAD_PYTHON to that environment's interpreter; it defaults to
+# the hub's own). Both now pin the same Pillow; the separate kernel environment is unchanged.
+#
+# THIS FILE IS FOR WHOEVER SETS THE HUB UP OR BUILDS THE KERNEL, NEVER FOR A CUSTOMER: nothing the app says to a customer may tell
+# them to run it. A customer's Mac gets its kernel from the Mac installer, which bundles a prebuilt copy (built by
+# hub/installer/build_cad_kernel.sh) and places it at <data dir>/cad-venv (printerpilot_hub/cad/kernel_pack.py). It is built from
+# requirements-cad.lock, which is THIS file resolved to exact versions with every wheel's hash (regenerate it whenever this file
+# changes: `uv pip compile requirements-cad.txt --generate-hashes --python-platform aarch64-apple-darwin --python-version 3.11
+# -o requirements-cad.lock`). See docs/KERNEL-PACK.md.
+# WINDOWS (slice W7) has its own lock, requirements-cad-windows.lock: the SAME versions, win_amd64 wheel hashes, built by
+# hub/installer/build_cad_kernel_windows.ps1. Regenerate it whenever this file or the Mac lock changes (the command is in its header).
+#
+# Never install it into hub/.venv (it fails on the Pillow conflict above); never install both requirements files into one
+# environment. If no kernel is found the app tells the customer the design tools are not set up yet, and nothing more.
+# A developer who wants a hand-made environment instead (the hub never touches one):
+#
+#   python3.11 -m venv ~/.local/share/printerpilot/cad-venv
+#   ~/.local/share/printerpilot/cad-venv/bin/pip install -r requirements-cad.txt
+#
+# THE VERSION IS PINNED, NOT TRACKED. build123d changed its API in nearly every minor release, and the hub refuses to
+# run a kernel of a different version (cad/worker.py) rather than guess. OCCT, underneath, is LGPL-2.1 with an
+# exception: it ships as replaceable shared libraries in the cadquery-ocp wheel; keep the notice and source offer.
+# Measured on macOS arm64 / Python 3.11: 761 MB installed (OCP 220 MB, scipy 99, sympy 78, scikit-learn 49,
+# numpy 36, Pillow 14, lib3mf 9) and about 4 s to import.
+build123d==0.13.0
+
+# MESH WORK (cutting into, or adding onto, an STL/3MF the customer already has): cad/mesh_child.py, run inside the same
+# sandbox as a generated design. Measured against real files: OCCT cannot take a triangle mesh as a
+# solid in useful time (sewing 78k triangles = 43 s and no finished boolean in 5 min), while manifold3d cuts a 1M-triangle
+# model in 0.15 s. Both are permissive: manifold3d Apache-2.0, trimesh MIT, lxml BSD-3, networkx BSD-3. They ship as
+# separate wheels in this environment only; nothing here enters the iPhone binary.
+trimesh==5.1.1
+manifold3d==3.5.4
+lxml==6.1.3
+networkx==3.6.1

@@ -1,0 +1,176 @@
+{
+ "_about": "The AMS report of ha-bambulab's reduced real H3C payload with an AMS 3H rack (tests/pybambu/H3C_AMS3H.json, push_status.ams). MIT licence, (c) greghesp/ha-bambulab, https://github.com/greghesp/ha-bambulab . Kept as received; only the `ams` block is copied. Full notice: LICENSES/ha-bambulab-MIT.txt.",
+ "print": {
+  "ams": {
+   "ams": [
+    {
+     "dry_info": "1",
+     "id": "32",
+     "info": "240002006",
+     "tray": [
+      {
+       "bed_temp": "0",
+       "bed_temp_type": "0",
+       "cali_idx": -1,
+       "cols": [
+        "000000FF"
+       ],
+       "ctype": 2,
+       "drying_temp": "55",
+       "drying_time": "8",
+       "id": "0",
+       "ins_cyc": 1,
+       "nozzle_temp_max": "230",
+       "nozzle_temp_min": "190",
+       "print_status": 1,
+       "remain": 61,
+       "remain_g": 612,
+       "state": 283,
+       "total_len": 330000,
+       "tray_color": "000000FF",
+       "tray_diameter": "1.75",
+       "tray_id_name": "A00-K00",
+       "tray_info_idx": "GFA00",
+       "tray_sub_brands": "PLA Basic",
+       "tray_type": "PLA",
+       "tray_weight": "1000"
+      },
+      {
+       "bed_temp": "0",
+       "bed_temp_type": "0",
+       "cali_idx": -1,
+       "cols": [
+        "FFFFFFFF"
+       ],
+       "ctype": 2,
+       "drying_temp": "55",
+       "drying_time": "8",
+       "id": "1",
+       "ins_cyc": 1,
+       "nozzle_temp_max": "230",
+       "nozzle_temp_min": "190",
+       "print_status": 0,
+       "remain": 67,
+       "remain_g": 670,
+       "state": 283,
+       "total_len": 330000,
+       "tray_color": "FFFFFFFF",
+       "tray_diameter": "1.75",
+       "tray_id_name": "A00-W1",
+       "tray_info_idx": "GFA00",
+       "tray_sub_brands": "PLA Basic",
+       "tray_type": "PLA",
+       "tray_weight": "1000"
+      },
+      {
+       "id": "2",
+       "print_status": 0,
+       "state": 160
+      },
+      {
+       "id": "3",
+       "print_status": 0,
+       "state": 160
+      },
+      {
+       "id": "4",
+       "print_status": 0,
+       "state": 160
+      },
+      {
+       "id": "5",
+       "print_status": 0,
+       "state": 160
+      },
+      {
+       "id": "6",
+       "print_status": 0,
+       "state": 160
+      },
+      {
+       "id": "7",
+       "print_status": 0,
+       "state": 160
+      },
+      {
+       "id": "8",
+       "print_status": 0,
+       "state": 160
+      }
+     ],
+     "zone_info": [
+      {
+       "dry_setting": {
+        "dry_duration": -1,
+        "dry_filament": "",
+        "dry_temperature": -1
+       },
+       "dry_sf_reason": [],
+       "dry_time": 0,
+       "humidity": "4",
+       "humidity_raw": "24",
+       "info": "240002006",
+       "temp": "28.2",
+       "zone_dry_info": "1",
+       "zone_id": 0,
+       "zone_slots": [
+        5,
+        7
+       ]
+      },
+      {
+       "dry_setting": {
+        "dry_duration": -1,
+        "dry_filament": "",
+        "dry_temperature": -1
+       },
+       "dry_sf_reason": [],
+       "dry_time": 0,
+       "humidity": "2",
+       "humidity_raw": "33",
+       "info": "240002006",
+       "temp": "27.7",
+       "zone_dry_info": "0",
+       "zone_id": 1,
+       "zone_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "ams_exist_bits": "2000",
+   "ams_exist_bits_raw": "2000",
+   "cali_id": 255,
+   "cali_stat": 0,
+   "cfs": [
+    2,
+    5,
+    7
+   ],
+   "cfs_m": [],
+   "csl": [
+    8192
+   ],
+   "insert_flag": true,
+   "power_on_flag": false,
+   "stat": 0,
+   "tray_exist_bits": "30000000",
+   "tray_hall_out_bits": "30000000",
+   "tray_is_bbl_bits": "30000000",
+   "tray_now": "0",
+   "tray_pre": "0",
+   "tray_read_done_bits": "30000000",
+   "tray_reading_bits": "0",
+   "tray_tar": "0",
+   "unbind_ams_stat": 0,
+   "version": 80227
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "answer": "It warped at layer 40.",
+ "answered": true,
+ "based_on": [
+  "started at",
+  "brand",
+  "model",
+  "outcome",
+  "failure class",
+  "failed at layer",
+  "interventions",
+  "materials",
+  "slicer settings used"
+ ],
+ "facts": {
+  "facts": [
+   {
+    "label": "started at",
+    "value": "2025-07-12T21:09:24Z"
+   },
+   {
+    "label": "brand",
+    "value": "Sovol"
+   },
+   {
+    "label": "model",
+    "value": "SV08 Max"
+   },
+   {
+    "label": "outcome",
+    "value": "failed"
+   },
+   {
+    "label": "failure class",
+    "value": "warp"
+   },
+   {
+    "label": "failed at layer",
+    "value": 40
+   },
+   {
+    "label": "interventions",
+    "value": 0
+   },
+   {
+    "label": "materials",
+    "value": [
+     {
+      "brand": "X",
+      "colour": "#888",
+      "slot": "0",
+      "spool_id": null,
+      "type": "PLA"
+     }
+    ]
+   },
+   {
+    "label": "slicer settings used",
+    "value": {
+     "layer_height": "0.2",
+     "wall_loops": "2"
+    }
+   }
+  ],
+  "subject": "print",
+  "title": "A print attempt"
+ }
+}

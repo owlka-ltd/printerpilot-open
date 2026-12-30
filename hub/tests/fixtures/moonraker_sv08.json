@@ -1,0 +1,242 @@
+{
+ "info": {
+  "config_file": "/home/user/printer_data/config/printer.cfg",
+  "cpu_info": "4 core ?",
+  "group_id": 1000,
+  "hostname": "000000",
+  "klipper_path": "/home/user/klipper",
+  "log_file": "/home/user/printer_data/logs/klippy.log",
+  "process_id": 722,
+  "python_path": "/home/user/klippy-env/bin/python",
+  "software_version": "d4031b3-dirty",
+  "state": "ready",
+  "state_message": "Printer is ready",
+  "user_id": "0000"
+ },
+ "macros": [
+  "gcode_macro CANCEL_PRINT",
+  "gcode_macro PAUSE",
+  "gcode_macro RESUME",
+  "gcode_macro SET_PAUSE_NEXT_LAYER",
+  "gcode_macro SET_PAUSE_AT_LAYER",
+  "gcode_macro SET_PRINT_STATS_INFO",
+  "gcode_macro _TOOLHEAD_PARK_PAUSE_CANCEL",
+  "gcode_macro _CLIENT_EXTRUDE",
+  "gcode_macro _CLIENT_RETRACT",
+  "gcode_macro HELLO_WORLD",
+  "gcode_macro KILL_ZHONGCHUANG",
+  "gcode_macro VERIFY_KILLED",
+  "gcode_macro M141",
+  "gcode_macro M191",
+  "gcode_macro variables",
+  "gcode_macro FEED_LOOP",
+  "gcode_macro NOZZLE_CLOG_CHECK",
+  "gcode_macro CHECK_FILAMENT_STATUS",
+  "gcode_macro BUFFER_LONG_UNLOAD_FILAMENT",
+  "gcode_macro MANUAL_FEED",
+  "gcode_macro GET_TIMELAPSE_SETUP",
+  "gcode_macro _SET_TIMELAPSE_SETUP",
+  "gcode_macro TIMELAPSE_TAKE_FRAME",
+  "gcode_macro _TIMELAPSE_NEW_FRAME",
+  "gcode_macro HYPERLAPSE",
+  "gcode_macro TIMELAPSE_RENDER",
+  "gcode_macro TEST_STREAM_DELAY",
+  "gcode_macro G31",
+  "gcode_macro PRINT_START",
+  "gcode_macro PRINT_END",
+  "gcode_macro save_last_file",
+  "gcode_macro clear_last_file",
+  "gcode_macro RESUME_INTERRUPTED",
+  "gcode_macro LOG_Z",
+  "gcode_macro _global_var",
+  "gcode_macro CHECK_FILAMENT_SENSOR",
+  "gcode_macro mainled_on",
+  "gcode_macro mainled_off",
+  "gcode_macro _IDLE_TIMEOUT",
+  "gcode_macro _ALL_FAN_OFF",
+  "gcode_macro MOVE_TO_CENTER",
+  "gcode_macro CLEAN_NOZZLE",
+  "gcode_macro QUAD_GANTRY_LEVEL",
+  "gcode_macro BED_MESH_CALIBRATE",
+  "gcode_macro START_PRINT",
+  "gcode_macro END_PRINT",
+  "gcode_macro LOAD_FILAMENT",
+  "gcode_macro _CONTINUE_LOAD_FILAMENT",
+  "gcode_macro UNLOAD_FILAMENT",
+  "gcode_macro M109",
+  "gcode_macro M190",
+  "gcode_macro M106",
+  "gcode_macro M107",
+  "gcode_macro CONTINUE_PRINT_D",
+  "gcode_macro M600",
+  "gcode_macro G28",
+  "gcode_macro plr_temperature_wait",
+  "gcode_macro CANCEL_PRINT_CONFIRMED",
+  "gcode_macro SAVE_CONFIG",
+  "gcode_macro _OBICO_LAYER_CHANGE",
+  "gcode_macro OBICO_LINK_STATUS",
+  "gcode_macro _OBICO_RELINK"
+ ],
+ "metadata": {
+  "estimated_time": 71740,
+  "filament_weight_total": 768.45,
+  "layer_count": 188
+ },
+ "objects": [
+  "gcode",
+  "webhooks",
+  "configfile",
+  "mcu",
+  "mcu hot_mcu",
+  "mcu buffer_mcu",
+  "mcu extra_mcu",
+  "gcode_move",
+  "print_stats",
+  "virtual_sdcard",
+  "pause_resume",
+  "display_status",
+  "heaters",
+  "heater_generic chamber_temp",
+  "stepper_enable",
+  "motion_report",
+  "buffer_stepper filament_buffer",
+  "filament_switch_sensor filament_sensor",
+  "output_pin red_led",
+  "output_pin blue_led",
+  "output_pin green_led",
+  "gcode_button manual_push",
+  "gcode_button stall_push_stop",
+  "temperature_sensor mcu_temp",
+  "temperature_host Host_temp",
+  "temperature_sensor Host_temp",
+  "exclude_object",
+  "probe",
+  "probe_eddy_current eddy",
+  "bed_mesh",
+  "quad_gantry_level",
+  "heater_bed",
+  "fan_generic fan0",
+  "fan_generic fan1",
+  "fan_generic fan2",
+  "fan_generic fan3",
+  "output_pin main_led",
+  "heater_fan hotend_fan",
+  "heater_fan bed_fan",
+  "idle_timeout",
+  "save_variables",
+  "query_endstops",
+  "system_stats",
+  "manual_probe",
+  "toolhead",
+  "extruder"
+ ],
+ "status": {
+  "display_status": {
+   "message": null,
+   "progress": 0.04
+  },
+  "extruder": {
+   "can_extrude": true,
+   "motion_queue": null,
+   "power": 0.574566420797698,
+   "pressure_advance": 0.036,
+   "smooth_time": 0.035,
+   "target": 215.0,
+   "temperature": 214.25
+  },
+  "gcode_move": {
+   "absolute_coordinates": true,
+   "absolute_extrude": false,
+   "extrude_factor": 1.0,
+   "gcode_position": [
+    310.683,
+    363.27,
+    1.44,
+    1373.4713500872022
+   ],
+   "homing_origin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position": [
+    310.683,
+    363.27,
+    1.44,
+    890313.1223103504
+   ],
+   "speed": 36000.0,
+   "speed_factor": 1.0
+  },
+  "heater_bed": {
+   "power": 0.05055961162728012,
+   "target": 55.0,
+   "temperature": 55.11
+  },
+  "heater_generic chamber_temp": {
+   "power": 0.0,
+   "target": 0.0,
+   "temperature": 33.82
+  },
+  "idle_timeout": {
+   "printing_time": 4088.5463648239383,
+   "state": "Printing"
+  },
+  "print_stats": {
+   "filament_used": 7563.906120447442,
+   "filename": "75x_Owl_Nightlight_fast_SV08Max.gcode",
+   "info": {
+    "current_layer": 2,
+    "total_layer": 188
+   },
+   "message": "",
+   "print_duration": 3757.552470625029,
+   "state": "printing",
+   "total_duration": 4088.539366908022
+  },
+  "toolhead": {
+   "axis_maximum": [
+    502.0,
+    505.0,
+    505.0,
+    0.0
+   ],
+   "axis_minimum": [
+    -11.0,
+    -1.0,
+    -10.0,
+    0.0
+   ],
+   "estimated_print_time": 578337.3068570225,
+   "extruder": "extruder",
+   "homed_axes": "xyz",
+   "max_accel": 20000.0,
+   "max_velocity": 700.0,
+   "minimum_cruise_ratio": 0.5,
+   "position": [
+    310.683,
+    363.27,
+    1.5872510205671093,
+    890313.1223103504
+   ],
+   "print_time": 578341.2216956262,
+   "square_corner_velocity": 5.0,
+   "stalls": 0
+  },
+  "virtual_sdcard": {
+   "file_path": "/home/user/printer_data/gcodes/75x_Owl_Nightlight_fast_SV08Max.gcode",
+   "file_position": 2523204,
+   "file_size": 86011667,
+   "is_active": true,
+   "progress": 0.02933560164576278
+  },
+  "webhooks": {
+   "state": "ready",
+   "state_message": "Printer is ready"
+  }
+ },
+ "webcams": {
+  "webcams": []
+ }
+}

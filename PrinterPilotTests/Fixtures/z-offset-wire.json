@@ -1,0 +1,9 @@
+{
+  "about": "The four requests the live print screen's Z-offset buttons send. Read by BOTH hub/tests/test_z_offset_route.py (posted to a real hub in front of a real Moonraker driver) and PrinterPilotTests/ZOffsetTests.swift (compared with what the buttons build), so the phone and the hub cannot each pass against their own idea of the request.",
+  "requests": [
+    {"label": "further 0.01", "adjust": 0.01,  "body": {"action": "gcode", "args": {"line": "SET_GCODE_OFFSET Z_ADJUST=0.01 MOVE=1"}}},
+    {"label": "further 0.05", "adjust": 0.05,  "body": {"action": "gcode", "args": {"line": "SET_GCODE_OFFSET Z_ADJUST=0.05 MOVE=1"}}},
+    {"label": "closer 0.01",  "adjust": -0.01, "body": {"action": "gcode", "args": {"line": "SET_GCODE_OFFSET Z_ADJUST=-0.01 MOVE=1"}}},
+    {"label": "closer 0.05",  "adjust": -0.05, "body": {"action": "gcode", "args": {"line": "SET_GCODE_OFFSET Z_ADJUST=-0.05 MOVE=1"}}}
+  ]
+}

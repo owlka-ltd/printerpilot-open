@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  PrinterPilot hub (API + recorder), port 8095.
+  FILE ONLY: an example. Nothing installs or loads it for you.
+  Install location assumed: <your checkout>/hub with its venv at hub/.venv.
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.printerpilot-hub</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/alex/code/PrinterPilot/hub/.venv/bin/python</string>
+        <string>-m</string>
+        <string>printerpilot_hub</string>
+        <string>run</string>
+        <string>--port</string>
+        <string>8095</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/alex/code/PrinterPilot/hub</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ThrottleInterval</key>
+    <integer>15</integer>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin</string>
+        <key>PYTHONUNBUFFERED</key>
+        <string>1</string>
+        <!-- Dial out to the relay so a phone away from home can reach this hub. Unset = LAN only.
+             ONE setting to move the hub to a different relay.
+
+             The phone looks a pair code up at `PairCode.defaultRelayURL`, so the hub and the app must name the SAME relay, or
+             pairing by code can never find a code. No relay is provided: run your own, or leave this out. -->
+        <key>PRINTERPILOT_RELAY_URL</key>
+        <string>https://relay.example.com</string>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>/Users/alex/Library/Logs/printerpilot-hub.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/alex/Library/Logs/printerpilot-hub.log</string>
+</dict>
+</plist>

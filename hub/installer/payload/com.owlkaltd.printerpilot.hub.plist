@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  PrinterPilot hub as a customer's Mac runs it. TEMPLATE: install.sh replaces @PROGRAM@ with the customer's own
+  ~/Library/Application Support/PrinterPilot (launchd does not expand ~) and writes the result to
+  ~/Library/LaunchAgents. Per-user, so no administrator password is ever needed.
+  Not to be confused with hub/launchd/com.example.printerpilot-hub.plist, the user's hand-made install, which stays as it is.
+
+  A LaunchAgent, not a daemon: the hub keeps its keys in the login Keychain, which only a logged-in GUI session can read.
+  The relay URL is the same as the hand-made agent's (tests/test_mac_installer.py compares the two). It must also equal
+  PairCode.defaultRelayURL on the phone; NO test checks that half.
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.owlkaltd.printerpilot.hub</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>@PROGRAM@/bin/printerpilot-hub</string>
+        <string>run</string>
+        <string>--port</string>
+        <string>8095</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+    <key>ThrottleInterval</key>
+    <integer>15</integer>
+    <key>ProcessType</key>
+    <string>Background</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PRINTERPILOT_RELAY_URL</key>
+        <string>https://relay.example.com</string>
+    </dict>
+</dict>
+</plist>

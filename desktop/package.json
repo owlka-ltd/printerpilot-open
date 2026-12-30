@@ -1,0 +1,44 @@
+{
+  "name": "printerpilot-desktop",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "PrinterPilot on the Mac and on Windows. The same stack owlka-desktop uses: Tauri 2, React 19, Vite 7, TypeScript.",
+  "scripts": {
+    "fonts": "node scripts/copy-fonts.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node scripts/vitest-on-node22.mjs",
+    "tauri": "tauri",
+    "app:dev": "npm run fonts && tauri dev",
+    "app:build": "npm run fonts && tauri build",
+    "test:rust": "cargo test --manifest-path src-tauri/Cargo.toml",
+    "check:windows": "bash scripts/check-windows-compile.sh",
+    "build:windows": "bash scripts/build-windows.sh"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@types/three": "0.180.0",
+    "@vitejs/plugin-react": "^4.6.0",
+    "jsdom": "^29.1.1",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4",
+    "vitest": "^3.2.7"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "downloaded_now": true,
+ "license": "GPL-3.0",
+ "path": "klippy/extras/purifier.py",
+ "repo": "snapmaker-u1-klipper",
+ "repository": "Snapmaker/u1-klipper",
+ "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+ "text": "def handle_mode(self):\n    # purifier alarm pauses the print\n    pass\n",
+ "url": "https://github.com/Snapmaker/u1-klipper/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/klippy/extras/purifier.py"
+}

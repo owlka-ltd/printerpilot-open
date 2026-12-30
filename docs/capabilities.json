@@ -1,0 +1,434 @@
+{
+ "_about": "The capability checklist (redesign 2026-11-15, navigation-and-logic.md section 8). One row per thing a person can do; each names a real test on the iPhone and on the Mac. Checked by scripts/check_capabilities.py, which the release runs as a gate. A side may carry `<side>_gap` (plain reason) instead of tests, which fails the gate unless --allow-gaps is given. Allowed differences: phone widgets/Live Activity/share sheet/chat camera; Mac drag from Finder, drag to reorder, menu-bar list, wider layouts.",
+ "rows": [
+  {
+   "area": "Printers",
+   "capability": "See the verdict and its age",
+   "ios": [
+    "PrinterPilotTests/RedesignHomeTests.swift::testHomeDrawsTheVerdictAndOneCardPerPrinter",
+    "PrinterPilotTests/RedesignHomeTests.swift::testAgeCorrectsForClockSkewAndTicks"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/logic.test.ts::counts from heard_at, corrected by the clock skew, and keeps ticking",
+    "desktop/src/home/__tests__/screens.test.tsx::draws the hub’s verdict and every printer exactly once, the one that needs you in the big slot"
+   ]
+  },
+  {
+   "area": "Printers",
+   "capability": "See it go stale when the hub is silenced",
+   "ios": [
+    "PrinterPilotTests/RedesignHomeTests.swift::testStaleNewsGreysTheCardAndTheLine",
+    "PrinterPilotTests/RedesignHomeTests.swift::testAFineVerdictBecomesCantTellWhenAPrinterIsStale"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::greys a stale printer’s own card, says when it last heard, and keeps the others live",
+    "desktop/src/home/__tests__/logic.test.ts::names who is not connecting and who is up to date, never \"all fine\""
+   ]
+  },
+  {
+   "area": "Printers",
+   "capability": "Act on every action card (list, printer page, bell, notification)",
+   "ios": [
+    "PrinterPilotTests/RedesignHomeTests.swift::testEveryContractActionIsHandledAndUnknownIsHidden",
+    "PrinterPilotTests/RedesignAlertsTests.swift::testTheBellShowsOpenCardsWithTheirButtons",
+    "PrinterPilotTests/RedesignAlertsTests.swift::testEachNotificationButtonMapsToTheCardsMeaning"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/logic.test.ts::Load filament opens Filament; an unknown action is not drawn",
+    "desktop/src/home/__tests__/screens.test.tsx::Load filament opens that printer’s page at Filament, where Load is enabled during the run-out pause"
+   ]
+  },
+  {
+   "area": "Printers",
+   "capability": "Every tap ends as done, refused or can't tell",
+   "ios": [
+    "PrinterPilotTests/RedesignHomeTests.swift::testDoneOnlyWhenThePrinterConfirms",
+    "PrinterPilotTests/RedesignHomeTests.swift::testCantTellThenAskAgainNeverResends"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::a press says Sending… at once, and Done only once the printer shows it",
+    "desktop/src/home/__tests__/screens.test.tsx::Can’t tell offers Ask the printer again, which only READS"
+   ]
+  },
+  {
+   "area": "Printers",
+   "capability": "Hub unreachable: nothing sent, last known shown",
+   "ios": [
+    "PrinterPilotTests/RedesignHomeTests.swift::testUnreachableHubSendsNothing",
+    "PrinterPilotTests/RedesignHomeTests.swift::testUnreachableHubShowsLastKnownWithTryAgain"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/logic.test.ts::a hub that cannot be reached: not sent, never queued",
+    "desktop/src/home/__tests__/screens.test.tsx::the hub cannot be reached: says so, and offers Try again"
+   ]
+  },
+  {
+   "area": "Printers",
+   "capability": "Stop always asks first, naming what is lost",
+   "ios": [
+    "PrinterPilotTests/RedesignHomeTests.swift::testStopAndRestartAnywayAlwaysAskFirst"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::Stop always asks first, naming what is lost, and sends nothing until he says so"
+   ]
+  },
+  {
+   "area": "Printers",
+   "capability": "Failure alert with Pause / Stop / Skip / It's fine",
+   "ios": [
+    "PrinterPilotTests/RedesignAlertsTests.swift::testTheFailureAlertScreen",
+    "PrinterPilotTests/RedesignPrinterPageTests.swift::testSkipIsOfferedOnKlipperWhenTheFileNamesObjectsAndAlwaysOnABambu"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::opens by itself for a check-needed card, with Pause and Stop first; Stop asks",
+    "desktop/src/home/__tests__/screens.test.tsx::Skip that object shows only when the card offers it AND the file names its objects"
+   ]
+  },
+  {
+   "area": "Printers",
+   "capability": "It's fine / Dismiss with Undo; seen is not fixed",
+   "ios": [
+    "PrinterPilotTests/RedesignAlertsTests.swift::testItsFineIsSentAndUndoAsksTheHubToRestoreIt",
+    "PrinterPilotTests/RedesignAlertsTests.swift::testSeenIsNotFixed"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::It’s fine is sent at once, and the bell keeps Undo, which asks the hub to restore it",
+    "desktop/src/home/__tests__/screens.test.tsx::Undo on an alert the printer no longer reports says so and keeps Look again"
+   ]
+  },
+  {
+   "area": "Printer page",
+   "capability": "Reach all four sections in the same order",
+   "ios": [
+    "PrinterPilotTests/RedesignPrinterPageTests.swift::testThePageHasFourSectionsInOrderAndLocksWhilePrinting"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::has the four sections in the phone’s order"
+   ]
+  },
+  {
+   "area": "Printer page",
+   "capability": "Unlock one command once and see it lock again",
+   "ios": [
+    "PrinterPilotTests/RedesignPrinterPageTests.swift::testUnlockLetsOneCommandThroughOnceAndRelocks"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::Unlock one lets ONE command through ONCE, then locks again"
+   ]
+  },
+  {
+   "area": "Printer page",
+   "capability": "Bed refuses 1-49 while printing, Off asks first",
+   "ios": [
+    "PrinterPilotTests/RedesignPrinterPageTests.swift::testBedOneToFortyNineIsRefusedWhilePrinting"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::refuses a bed of 1 to 49° while printing and sends nothing; Off asks first, naming the cost"
+   ]
+  },
+  {
+   "area": "Printer page",
+   "capability": "Skip an object from the plate map",
+   "ios": [
+    "PrinterPilotTests/RedesignPrinterPageTests.swift::testThePlateMapPicksOneObjectAndNamesIt"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::Skip an object says how many the file names, and is not offered when it names none"
+   ]
+  },
+  {
+   "area": "Printer page",
+   "capability": "Opening the page never stalls; Back works",
+   "ios": [
+    "PrinterPilotTests/RedesignPrinterPageTests.swift::testOpeningThePrinterPageDoesNotStallTheMainThread"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::a printer page whose every read hangs still draws its frame, and Back works"
+   ]
+  },
+  {
+   "area": "Filament",
+   "capability": "Load during a run-out pause",
+   "ios": [
+    "PrinterPilotTests/RedesignPrinterPageTests.swift::testLoadIsOpenDuringARunOutPauseOnly"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/runout-load.test.tsx::sends exactly LOAD_FILAMENT through the state-bound route, says it loaded, then offers Resume (MUTATION: openFilament only)"
+   ]
+  },
+  {
+   "area": "Make",
+   "capability": "One search across your models and every model site, with Fits",
+   "ios": [
+    "PrinterPilotTests/MakeHomeTests.swift::testYourModelsMatchEveryWordNewestFirst",
+    "PrinterPilotTests/MakeHomeTests.swift::testFitsIsOnlyWhatTheHubSaid"
+   ],
+   "mac": [
+    "desktop/src/__tests__/make-find.test.tsx::searches his models and every site at once, with Fits on each result"
+   ]
+  },
+  {
+   "area": "Model page",
+   "capability": "No Slice until printer and colours are confirmed",
+   "ios": [
+    "PrinterPilotTests/ModelPageTests.swift::testNoSliceBeforeConfirmAndNoneOnStepOne",
+    "PrinterPilotTests/ModelPageTests.swift::testNothingSlicesBeforeTheConfirmation"
+   ],
+   "mac": [
+    "desktop/src/__tests__/model-page.test.tsx::shows the printer and its reported colours and has no Slice until they are confirmed"
+   ]
+  },
+  {
+   "area": "Model page",
+   "capability": "Confirmation cleared when printer or loaded colours change",
+   "ios": [
+    "PrinterPilotTests/ModelPageTests.swift::testTheConfirmationClearsWhenTheLoadedColoursChange",
+    "PrinterPilotTests/ModelPageTests.swift::testChangingThePrinterClearsTheConfirmation"
+   ],
+   "mac": [
+    "desktop/src/__tests__/model-page.test.tsx::takes the Slice button away again when the printer reports different colours",
+    "desktop/src/__tests__/model-page.test.tsx::is cleared when another printer is chosen or a colour is moved to another head"
+   ]
+  },
+  {
+   "area": "Model page",
+   "capability": "Colours follow what the printer reports, and reach the print",
+   "ios": [
+    "PrinterPilotTests/ModelPageTests.swift::testColoursAreMatchedToWhatIsLoadedNotTheModelsOrder",
+    "PrinterPilotTests/ModelPageTests.swift::testTheConfirmedColoursAreWhatTheFileIsPreparedWith"
+   ],
+   "mac": [
+    "desktop/src/__tests__/model-page.test.tsx::draws each colour on the head the printer reports, and sends that map"
+   ]
+  },
+  {
+   "area": "Model page",
+   "capability": "Slice once (second press ignored)",
+   "ios": [
+    "PrinterPilotTests/ModelPageTests.swift::testASecondSliceTapStartsNothing"
+   ],
+   "mac": [
+    "desktop/src/__tests__/model-page.test.tsx::slices once however fast it is pressed, with the confirmed colours"
+   ]
+  },
+  {
+   "area": "Model page",
+   "capability": "A failed slice names its setting",
+   "ios": [
+    "PrinterPilotTests/ModelPageTests.swift::testEveryModelPageScreenIsDrawn"
+   ],
+   "mac": [
+    "desktop/src/__tests__/model-page.test.tsx::names the setting a failed slice refused, with Open that setting and Ask the chat"
+   ]
+  },
+  {
+   "area": "Model page",
+   "capability": "State survives a close; the Mac picks up where the phone left off",
+   "ios": [
+    "PrinterPilotTests/ModelPageTests.swift::testThePageRoundTripsThroughTheHub"
+   ],
+   "mac": [
+    "desktop/src/__tests__/model-page.test.tsx::picks up the page where it was left on the phone"
+   ]
+  },
+  {
+   "area": "Model page",
+   "capability": "Print sheet: Start grey until the plate is ticked",
+   "ios": [
+    "PrinterPilotTests/ModelPageTests.swift::testStartIsGreyUntilThePlateIsTicked"
+   ],
+   "mac": [
+    "desktop/src/__tests__/model-page.test.tsx::says Next on step 1, nothing before the confirmation, Slice for the printer after it, then Print"
+   ]
+  },
+  {
+   "area": "Jobs",
+   "capability": "Each printer's own Now and Next",
+   "ios": [
+    "PrinterPilotTests/JobsByPrinterTests.swift::testOneGroupPerPrinterInThePrintersOrder"
+   ],
+   "mac": [
+    "desktop/src/__tests__/jobs-board.test.tsx::makes one group per printer in the Printers order, each with its own Now and Next, then the jobs for any printer"
+   ]
+  },
+  {
+   "area": "Jobs",
+   "capability": "A stuck job carries its fix and Remove; the queue never skips it",
+   "ios": [
+    "PrinterPilotTests/JobsByPrinterTests.swift::testAStuckJobCarriesItsFixAndNothingSkipsIt"
+   ],
+   "mac": [
+    "desktop/src/__tests__/jobs-board.test.tsx::draws the stuck row with its fix and Remove, and no way to skip past it"
+   ]
+  },
+  {
+   "area": "Jobs",
+   "capability": "Reorder within a printer only",
+   "ios": [
+    "PrinterPilotTests/JobsByPrinterTests.swift::testReorderStaysInsideOnePrintersGroup"
+   ],
+   "mac": [
+    "desktop/src/__tests__/jobs-board.test.tsx::reorders only inside one printer and one queue"
+   ]
+  },
+  {
+   "area": "Chat",
+   "capability": "See a job card and open it in Owlka",
+   "ios": [
+    "PrinterPilotTests/ChatJobCardScreenTests.swift::testTheJobCardIsDrawnInTheConversation"
+   ],
+   "mac": [
+    "desktop/src/__tests__/chat-job-card.test.tsx::shows the five stages in order with their times, the line, and Open in Owlka"
+   ]
+  },
+  {
+   "area": "Camera",
+   "capability": "True live view with zoom; the badge never claims Live when it is not video",
+   "ios": [
+    "PrinterPilotTests/CameraResponsivenessTests.swift::testLiveFramesConsumesARealMJPEGStream",
+    "PrinterPilotTests/CameraPaceWordingTests.swift::testTheBadgeNeverSaysLiveWhenPicturesAreNotVideo",
+    "PrinterPilotTests/PictureOpensTests.swift::testSwipeDownClosesOnlyAFittedPictureAndDoubleTapTogglesZoom"
+   ],
+   "mac": [
+    "desktop/src/__tests__/live-camera.test.tsx::opens the live stream for its camera and shows each frame as it arrives, with \"Live\" and the time",
+    "desktop/src/__tests__/live-camera.test.tsx::shows the stream, and the wheel zooms in where the pointer is; double-click fits again",
+    "desktop/src-tauri/src/live_camera.rs::the_stream_is_read_frame_by_frame_and_a_silent_stream_is_reopened",
+    "desktop/src-tauri/src/live_camera.rs::the_badge_never_says_live_unless_it_is_video"
+   ]
+  },
+  {
+   "area": "Camera",
+   "capability": "A dropped stream keeps the last picture, greyed, with its time",
+   "ios": [
+    "PrinterPilotTests/CameraResponsivenessTests.swift::testATransientDropKeepsTheLastPictureNotTheGreyIcon"
+   ],
+   "mac": [
+    "desktop/src/__tests__/live-camera.test.tsx::a drop keeps the last picture, greyed, with its time, and never says Live"
+   ]
+  },
+  {
+   "area": "Camera",
+   "capability": "Open the camera at the first problem, or at one issue",
+   "ios": [
+    "PrinterPilotTests/PlaybackTests.swift::testFirstProblemIgnoresPlainStateFlagsAndTakesTheEarliest",
+    "PrinterPilotTests/PrintersIATests.swift::testFlagsLiveBehindAnIssuesButtonNotOnTheCard"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::Issues on the timeline open the camera at the first problem",
+    "desktop/src/__tests__/issues-camera.test.tsx::leads with \"Open the camera at the first problem\" and each issue opens at its own time"
+   ]
+  },
+  {
+   "area": "Printer page",
+   "capability": "Live layers follow the print",
+   "ios": [
+    "PrinterPilotTests/LayerLiveTests.swift::testTheLiveLoopAsksThePrinterAndFollowsIt"
+   ],
+   "mac": [
+    "desktop/src/__tests__/live-layers.test.tsx::opens on the layer printing now, in the filament colour, and says so",
+    "desktop/src/home/__tests__/screens.test.tsx::Live layers opens the G-code the hub keeps of the print, following the printer (not the model)",
+    "desktop/src-tauri/src/viewer/live.rs::follows_the_layer_the_printer_reports_and_says_so"
+   ]
+  },
+  {
+   "area": "Printer page",
+   "capability": "A watch-only printer says why there are no controls",
+   "ios": [
+    "PrinterPilotTests/RedesignPrinterPageTests.swift::testAWatchOnlyPrinterExplainsWhyThereAreNoControls"
+   ],
+   "mac": [
+    "desktop/src/home/__tests__/screens.test.tsx::a watch-only printer says why there are no controls, in the same words as the phone"
+   ]
+  },
+  {
+   "area": "Printer page",
+   "capability": "Try the controls again, under a printer note the hub says can be retried",
+   "ios": [
+    "PrinterPilotTests/HubAPIDispatchTests.swift::testTheButtonPostsToTheRetryRoute",
+    "PrinterPilotTests/HubAPIDispatchTests.swift::testOnlyANoteMarkedRetryOffersTheButton",
+    "PrinterPilotTests/HubAPIDispatchTests.swift::testAnOlderHubSaysSoInPlainWords"
+   ],
+   "mac": [
+    "desktop/src/__tests__/controls-retry.test.tsx::asks the hub for this printer, removes the note and reloads when the hub forgot",
+    "desktop/src/__tests__/controls-retry.test.tsx::tells an older hub, in the phone words, and keeps the note",
+    "desktop/src-tauri/src/controls/tests.rs::notes_are_read_with_their_words_and_retry_only_when_the_hub_said_true",
+    "desktop/src-tauri/src/overview/end_to_end.rs::try_the_controls_again_asks_the_hub_and_tells_an_old_hub_in_words"
+   ]
+  },
+  {
+   "area": "More",
+   "capability": "Files on a printer: search, sort, layers",
+   "ios": [
+    "PrinterPilotTests/ParityTests.swift::testFilesSortSearchAndRecentLimit",
+    "PrinterPilotTests/PrintFilesTests.swift::testHubFileDecodesKept"
+   ],
+   "mac": [
+    "desktop/src/__tests__/printer-files-search.test.tsx::Newest first, Oldest first, Name and Largest first",
+    "desktop/src/__tests__/printer-files-search.test.tsx::searching shows every match and sorting reorders the list",
+    "desktop/src/__tests__/live-layers.test.tsx::a printer file the hub keeps offers Layers; one it does not, offers none"
+   ]
+  },
+  {
+   "area": "Jobs",
+   "capability": "Layers on a print",
+   "ios": [
+    "PrinterPilotTests/LayerLiveTests.swift::testJobsFollowOnlyThePrintRunningNow"
+   ],
+   "mac": [
+    "desktop/src/__tests__/live-layers.test.tsx::a job offers Layers when the hub keeps its G-code, opening the kept file"
+   ]
+  },
+  {
+   "area": "Make",
+   "capability": "Prepare or queue a file from the folder",
+   "ios": [
+    "PrinterPilotTests/FileToolsEverywhereTests.swift::testAFolderModelOffersPrepareAndAddToAQueue"
+   ],
+   "mac": [
+    "desktop/src/__tests__/files-prepare-queue.test.tsx::a model offers Prepare, which opens the model page on that file and slices nothing",
+    "desktop/src/__tests__/files-prepare-queue.test.tsx::waits for the printer it was sliced for, then sends the path with it"
+   ]
+  },
+  {
+   "area": "Model page",
+   "capability": "Copies, fill the plate and size in the 3D viewer, never slicing",
+   "ios": [
+    "PrinterPilotTests/CopiesTests.swift::testAFileOnTheMacGetsANewPlateForTheChosenPrinterAndAskingAgainStartsFromTheOriginal",
+    "PrinterPilotTests/CopiesTests.swift::testTooManyIsRefusedInWordsOffersTheNumberThatFitsAndChangesNothing",
+    "PrinterPilotTests/CopiesTests.swift::testFillThePlateAsksForFillAndShowsHowManyFit"
+   ],
+   "mac": [
+    "desktop/src/__tests__/viewer-copies-control.test.tsx::three presses of + are one ask for this model on this printer, and the viewer then shows the plate the hub wrote",
+    "desktop/src/__tests__/viewer-copies-control.test.tsx::too many keeps the plate on screen and offers the number that fits",
+    "desktop/src/__tests__/viewer-copies-control.test.tsx::Fill the plate asks for as many as fit, and the next ask still starts from the model, not the plate"
+   ]
+  },
+  {
+   "area": "Make",
+   "capability": "Import a model page from a pasted or shared link",
+   "ios": [
+    "PrinterPilotTests/ShareInboxTests.swift::testBookmarkImportSendsNoFileAndStoresOnlyTheBookmark",
+    "PrinterPilotTests/ShareInboxTests.swift::testLinkSheetIsHonestAboutWhatItDidAndDidNotDownload",
+    "PrinterPilotTests/ShareInboxTests.swift::testImportURLWithCredentialsOrPrivateHostIsRejected"
+   ],
+   "mac": [
+    "desktop/src/__tests__/link-import.test.tsx::shows what is known about the page and saves nothing until Add",
+    "desktop/src-tauri/src/make/tests.rs::a_pasted_link_is_saved_as_a_bookmark_with_no_file_part",
+    "desktop/src-tauri/src/outside/tests.rs::a_pasted_link_is_reviewed_in_the_phones_words_and_held_to_its_rules"
+   ]
+  },
+  {
+   "area": "Everywhere",
+   "capability": "A notification opens the printer it is about, also with the app closed",
+   "ios": [
+    "PrinterPilotTests/DeadEndsWiredTests.swift::testANotificationTapClosesSheetsAndOpensThePrinter"
+   ],
+   "mac": [
+    "desktop/src-tauri/src/outside/tests.rs::clicking_a_notification_opens_the_printer_it_is_about",
+    "desktop/src-tauri/src/outside/tests.rs::bringing_the_app_forward_from_a_notification_opens_the_newest_printer_once",
+    "desktop/src-tauri/src/outside/tests.rs::closing_the_window_hides_it_to_the_tray_and_only_quit_closes",
+    "desktop/src-tauri/src/lib.rs::closing_the_window_hides_to_the_tray_and_notifications_keep_coming"
+   ]
+  }
+ ]
+}

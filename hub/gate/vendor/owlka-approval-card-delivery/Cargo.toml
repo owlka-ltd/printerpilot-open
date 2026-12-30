@@ -1,0 +1,14 @@
+[package]
+name = "owlka-approval-card-delivery"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka approval-gate SERVICE 5 (T3): CardDeliveryService — the ONE card service (GATE-1). Owns the genuine Card capability (private ctor) + the push-transport seam; mints the sealed CardReceipt, persists to the ask-store, and owns the Discuss-hold + thumbs feedback flows. Depends ONLY on the contract + the ask-store leaf; NEVER on another service crate."
+
+[dependencies]
+owlka-approval-contract = { path = "../owlka-approval-contract" }
+owlka-ask-store = { path = "../owlka-ask-store" }
+owlka-vocab = { path = "../owlka-vocab" }
+owlka-card-prose = { path = "../owlka-card-prose" }
+serde_json = { version = "1", features = ["preserve_order"] }

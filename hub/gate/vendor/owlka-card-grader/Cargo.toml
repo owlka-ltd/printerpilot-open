@@ -1,0 +1,11 @@
+[package]
+name = "owlka-card-grader"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka card decidability GRADER (T2 leaf): grade_card + GradeOutcome, the Sonnet grandma-test judge. Owns JUDGE_MODELS. Deps: owlka-llm-spawn (spawn + which_claude seam), owlka-vocab (the shared disclosed-truncation helper)."
+
+[dependencies]
+owlka-llm-spawn = { path = "../owlka-llm-spawn" }
+owlka-vocab = { path = "../owlka-vocab" }

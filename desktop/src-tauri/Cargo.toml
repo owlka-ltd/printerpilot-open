@@ -1,0 +1,98 @@
+[package]
+name = "printerpilot-desktop"
+version = "0.1.0"
+description = "PrinterPilot on the desktop: the phone's screens on a Mac and on Windows."
+edition = "2021"
+rust-version = "1.77"
+
+# ONE codebase, TWO platforms. Nothing in this crate is behind `#[cfg(target_os)]` except the
+# single function that says where the hub keeps its config (`hubpaths.rs`), which mirrors the
+# hub's own `hostos.default_config_dir()`. That is deliberate: every divergence between the Mac
+# and Windows builds of this app has to be a line in that one file, so there is one place to read
+# when the two behave differently.
+
+[lib]
+name = "printerpilot_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+# `tray-icon` is Tauri's own menu-bar item (Mac) / notification-area icon (Windows): no plugin.
+tauri = { version = "2", features = ["tray-icon"] }
+# `printerpilot://` links. Driven from Rust only (`desktop_shell.rs`), so the webview is granted nothing for it.
+tauri-plugin-deep-link = "2"
+# The system Open and Save panels for Chat's files ("Attach files", "Save As…"). Driven from Rust only, so the webview is
+# granted nothing; the same crate tauri-plugin-dialog uses underneath.
+rfd = { version = "0.16", default-features = false, features = ["tokio"] }
+# A second launch (Windows passes the clicked link as an argument to a NEW process) hands its link to the running
+# window instead of opening a second app. The `deep-link` feature is the documented pairing.
+tauri-plugin-single-instance = { version = "2", features = ["deep-link"] }
+# Banners on this computer for new alerts (`notify.rs`), raised from Rust: the webview is given no notification
+# permission, in keeping with `capabilities/default.json`. Mac and Windows both.
+tauri-plugin-notification = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# rustls rather than the platform TLS stack: the hub is plain HTTP on loopback today, but the
+# relay is HTTPS, and rustls builds the same way on both targets. native-tls would pull in
+# Schannel on Windows and Security.framework on the Mac -- two code paths for one job.
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "stream"] }
+
+# Token minting must match the hub's `auth.py` byte for byte: "pp_" + base64url(32 random bytes),
+# stored only as its SHA-256. These three crates are that scheme and nothing else.
+sha2 = "0.10"
+base64 = "0.22"
+rand = "0.8"
+
+percent-encoding = "2"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+# `macros` is needed by `examples/probe.rs` (`#[tokio::main]`). Without it `cargo test` does not
+# COMPILE, because cargo builds examples as part of the test target -- and a test suite that does
+# not build looks exactly like a test suite nobody has run. Found in review: an earlier "77 tests
+# passed" was measured before that example existed and was no longer true when it was quoted.
+tokio = { version = "1", features = ["time", "rt", "macros", "net", "sync"] }
+
+# THE RELAY, so a desktop that is NOT the hub's own machine can reach the hub. These are the
+# phone's `RelayCrypto.swift` / `RelayIdentity.swift` / `RelayLink.swift` and the hub's
+# `relay_crypto.py`: X25519 -> HKDF-SHA256 -> ChaCha20-Poly1305 for the sealing, ed25519 for the
+# relay's challenge, and a WebSocket. Nothing is hand-rolled; each crate is the named primitive.
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+hkdf = "0.12"
+chacha20poly1305 = "0.10"
+tokio-tungstenite = { version = "0.24", default-features = false, features = ["connect", "rustls-tls-webpki-roots"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+url = "2"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+# Asks NSApplication whether the app is frontmost (`desktop_shell::spawn_activation_watch`): a click on one of its
+# notifications in Notification Centre activates the app without the notification library reporting it. Already in the
+# build through tauri; named here so the one call is ours.
+objc2 = "0.6"
+
+[dev-dependencies]
+# Test-only: lets the wire-contract test SERIALISE the decoded ledger structs, so "this field was
+# populated" is read off the struct itself rather than from a hand-kept list of field names.
+chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
+
+[features]
+# Tauri's own default feature set, kept explicit so a `cargo test` of the pure logic modules
+# does not drag in the webview.
+default = []
+# The UX sweep's bridge (`src/sweep_bridge.rs`, `examples/sweep_bridge.rs`): the real commands over loopback HTTP on
+# Tauri's test runtime, driven by `tools/run_mac_sweep.sh`. Never in a shipped build.
+sweep-bridge = ["tauri/test"]
+
+[[example]]
+name = "sweep_bridge"
+required-features = ["sweep-bridge"]
+
+[profile.release]
+# A desktop app that ships to a customer. Size and speed both matter more than build time.
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

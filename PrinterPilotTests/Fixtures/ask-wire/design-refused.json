@@ -1,0 +1,34 @@
+{
+ "ai": {
+  "changes": [],
+  "dropped": [],
+  "generator": {
+   "attempts": [
+    {
+     "blocked": [],
+     "n": 1,
+     "reason": "The reply had no script.",
+     "stage": "model"
+    },
+    {
+     "blocked": [],
+     "n": 2,
+     "reason": "The reply had no script.",
+     "stage": "model"
+    }
+   ],
+   "questions": [],
+   "route": "generated",
+   "summary": "",
+   "title": "",
+   "unfinished": false
+  },
+  "rationale": "",
+  "refused": "I can only build one shape at a time, and a clock needs many. Nothing was made.",
+  "route": "none",
+  "shape": null,
+  "shape_name": null
+ },
+ "created": false,
+ "message": "I could not design that and get it through the printability checks. The problem was: The reply had no script. Nor is there a shape I already know how to make that fits what you described: I can only build one shape at a time, and a clock needs many. Nothing was made."
+}

@@ -1,0 +1,23 @@
+#!/bin/bash
+# The one entry point the LaunchAgent (and a support person) uses. Lives in ~/Library/Application Support/PrinterPilot/bin.
+# Sets up the bundled Python and its libraries, sends output to ~/Library/Logs/PrinterPilot/hub.log, runs the hub.
+#
+# `printerpilot-hub run --port 8095` is what launchd runs; `printerpilot-hub list`, `crashes`, ... also work.
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+export PYTHONPATH="$ROOT/hub:$ROOT/site-packages"
+export PYTHONDONTWRITEBYTECODE=1        # bytecode was compiled at build time; writing it would break the app's signature seal
+export PYTHONUNBUFFERED=1
+export PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:/usr/local/bin"
+
+# Stand aside for a hub that was set up by hand (a developer's Mac). Two hubs cannot share port 8095, and the
+# second would crash-loop. Exit 0 so launchd (KeepAlive SuccessfulExit=false) lets it be.
+if [ "${1:-}" = "run" ] && [ -e "$HOME/Library/LaunchAgents/com.example.printerpilot-hub.plist" ]; then
+  echo "PrinterPilot: another hub is installed by hand on this Mac; standing aside." >&2
+  exit 0
+fi
+
+if [ "${1:-}" = "run" ] && [ -z "${PP_NO_LOGFILE:-}" ]; then
+  LOGDIR="$HOME/Library/Logs/PrinterPilot"
+  mkdir -p "$LOGDIR" && exec >>"$LOGDIR/hub.log" 2>&1
+fi
+exec "$ROOT/python/bin/python3" -m printerpilot_hub "$@"

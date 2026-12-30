@@ -1,0 +1,216 @@
+{
+  "apply_no_improvement": {
+    "changed": true,
+    "file": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-fuse-fixture-00mp025c/o3/toy-fused.3mf",
+    "lines": [
+      "I fused the 6 loose pieces of one colour in Toy into 1 solid shape, joining them wherever two touched or nearly touched.",
+      "The colours were not mixed: it still prints in 2 colours.",
+      "I checked it by slicing both versions: on a typical layer the plastic was in 10 separate patches before and is in 10 patches now.",
+      "That did not improve, so I would not rely on this fix for this model."
+    ],
+    "measured": {
+      "after": 10,
+      "before": 10,
+      "layer": 0
+    },
+    "methods": [
+      {
+        "method": "fused",
+        "object_ids": [
+          "10"
+        ],
+        "reason": ""
+      }
+    ],
+    "ok": true,
+    "verified": true
+  },
+  "apply_nothing_needed": {
+    "changed": false,
+    "file": null,
+    "lines": [
+      "This model is not built from loose pieces that only touch at their edges, so there is nothing to fuse.",
+      "I changed nothing."
+    ],
+    "ok": true,
+    "verified": false
+  },
+  "apply_slice_failed": {
+    "changed": true,
+    "file": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-fuse-fixture-00mp025c/o4/toy-fused.3mf",
+    "lines": [
+      "I fused the 6 loose pieces of one colour in Toy into 1 solid shape, joining them wherever two touched or nearly touched.",
+      "The colours were not mixed: it still prints in 2 colours.",
+      "I could not slice it to check (the slicer refused the file), so I cannot say yet that it fixed the problem."
+    ],
+    "methods": [
+      {
+        "method": "fused",
+        "object_ids": [
+          "10"
+        ],
+        "reason": ""
+      }
+    ],
+    "ok": true,
+    "verified": false
+  },
+  "apply_unchecked": {
+    "changed": true,
+    "file": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-fuse-fixture-00mp025c/o1/toy-fused.3mf",
+    "lines": [
+      "I fused the 6 loose pieces of one colour in Toy into 1 solid shape, joining them wherever two touched or nearly touched.",
+      "The colours were not mixed: it still prints in 2 colours.",
+      "I did not slice it to check, so I cannot say yet that it fixed the problem."
+    ],
+    "methods": [
+      {
+        "method": "fused",
+        "object_ids": [
+          "10"
+        ],
+        "reason": ""
+      }
+    ],
+    "ok": true,
+    "verified": false
+  },
+  "apply_unreadable": {
+    "changed": false,
+    "ok": false,
+    "reason": "This is not a 3MF file I can open."
+  },
+  "apply_verified": {
+    "changed": true,
+    "file": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-fuse-fixture-00mp025c/o2/toy-fused.3mf",
+    "lines": [
+      "I fused the 6 loose pieces of one colour in Toy into 1 solid shape, joining them wherever two touched or nearly touched.",
+      "The colours were not mixed: it still prints in 2 colours.",
+      "I checked it by slicing both versions: on a typical layer the plastic was in 10 separate patches before and is in 1 patch now."
+    ],
+    "measured": {
+      "after": 1,
+      "before": 10,
+      "layer": 0
+    },
+    "methods": [
+      {
+        "method": "fused",
+        "object_ids": [
+          "10"
+        ],
+        "reason": ""
+      }
+    ],
+    "ok": true,
+    "verified": true
+  },
+  "inspect_needed": {
+    "details": [
+      "In Toy, 6 pieces of one colour sit side by side with only 0.30 mm between them, in 1 group. Nothing joins them."
+    ],
+    "findings": {
+      "at_risk": true,
+      "measured_all": true,
+      "objects": [
+        {
+          "at_risk": true,
+          "bodies": [
+            {
+              "at_risk": true,
+              "body": "extruder 9",
+              "clusters": 1,
+              "gap_max_mm": 0.3,
+              "gap_min_mm": 0.3,
+              "largest_cluster": 6,
+              "measured": true,
+              "painted_pieces": 0,
+              "pieces": 6,
+              "seam_pairs": 5,
+              "why_not": ""
+            },
+            {
+              "at_risk": false,
+              "body": "extruder 2",
+              "clusters": 0,
+              "gap_max_mm": null,
+              "gap_min_mm": null,
+              "largest_cluster": 0,
+              "measured": true,
+              "painted_pieces": 0,
+              "pieces": 1,
+              "seam_pairs": 0,
+              "why_not": ""
+            }
+          ],
+          "name": "Toy",
+          "object_id": "10",
+          "pieces": 7,
+          "same_as": []
+        }
+      ]
+    },
+    "headline": "This model is built from many separate pieces that only touch at their edges. Models built this way are prone to splitting along those lines.",
+    "measured_all": true,
+    "needed": true,
+    "offer": "I can fuse the pieces of each colour into solid shapes. Pieces of different colours stay separate, so a multicolour model stays multicolour, and your original file is not changed.",
+    "ok": true
+  },
+  "inspect_not_needed": {
+    "findings": {
+      "at_risk": false,
+      "measured_all": true,
+      "objects": [
+        {
+          "at_risk": false,
+          "bodies": [
+            {
+              "at_risk": false,
+              "body": "extruder 9",
+              "clusters": 0,
+              "gap_max_mm": null,
+              "gap_min_mm": null,
+              "largest_cluster": 0,
+              "measured": true,
+              "painted_pieces": 0,
+              "pieces": 3,
+              "seam_pairs": 0,
+              "why_not": ""
+            }
+          ],
+          "name": "model",
+          "object_id": "10",
+          "pieces": 3,
+          "same_as": []
+        }
+      ]
+    },
+    "headline": "This model is not built from loose pieces that only touch at their edges, so there is nothing to fuse.",
+    "measured_all": true,
+    "needed": false,
+    "ok": true
+  },
+  "inspect_unreadable": {
+    "ok": false,
+    "reason": "This is not a 3MF file I can open."
+  },
+  "paths": {
+    "toy": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-fuse-fixture-00mp025c/toy.3mf"
+  },
+  "refused": {
+    "gone": {
+      "body": {
+        "fix": "Use one of: .3mf.",
+        "reason": "gone.3mf is not a file the hub can read here."
+      },
+      "status": 422
+    },
+    "stl_apply": {
+      "body": {
+        "fix": "Use one of: .3mf.",
+        "reason": "a.stl is not a file the hub can read here."
+      },
+      "status": 422
+    }
+  }
+}

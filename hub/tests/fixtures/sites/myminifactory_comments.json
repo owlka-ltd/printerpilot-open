@@ -1,0 +1,15 @@
+{
+ "total_count": 1,
+ "items": [
+  {
+   "id": 5,
+   "comment": "Lovely print",
+   "is_print": true,
+   "date_posted": "2026-01-01T00:00:00Z",
+   "user": {
+    "username": "bob",
+    "name": "Bob"
+   }
+  }
+ ]
+}

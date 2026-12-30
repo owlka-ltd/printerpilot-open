@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "_about": "Mid-print safety profiles as DATA. While a printer is printing or paused, a command passes unconfirmed ONLY if its exact form matches a `verified` entry in that printer's effective profile (model entries first, then family entries). Anything else (no entry, `verified: false`, or an unknown family) returns a 428 confirm card. Never a hard refusal. FIRMWARE_RESTART, RESTART and M112 always need a card (executor.py). `match.cmd` is the first word of the command form the DRIVER emits; `params` constrain every other word (unlisted params fail the match).",
+  "universal_actions": {
+    "pause": {"about": "pause the print"},
+    "resume": {"about": "resume a paused print"},
+    "stop": {"about": "cancel the print; Klipper form is CANCEL_PRINT_CONFIRMED"},
+    "speed": {"about": "print speed percent", "min": 50, "max": 150},
+    "flow": {"about": "flow rate percent", "min": 80, "max": 120},
+    "fan": {"about": "part / aux / exhaust fan speed", "roles": ["part", "aux", "exhaust"], "min": 0, "max": 100},
+    "light": {"about": "chamber / work light on or off"},
+    "temp": {"about": "nozzle or bed target temperature; passes mid-print only inside a working band, never off"},
+    "z_offset": {"about": "z-offset babystep"},
+    "message": {"about": "display message on the printer screen"},
+    "purifier": {"about": "purifier / filtration fan where present"}
+  },
+  "families": {
+    "moonraker": {
+      "note": "Klipper G-code / macros via Moonraker.",
+      "forms": [
+        {"action": "pause", "match": {"cmd": "PAUSE", "params": {}},
+         "verified": "the user's printer-safety allowlist; pause_resume object present on SV08 Max and U1 (read-only objects/list, 2026-10-02)"},
+        {"action": "resume", "match": {"cmd": "RESUME", "params": {}},
+         "verified": "the user's printer-safety allowlist; pause_resume object present on SV08 Max and U1 (read-only objects/list, 2026-10-02)"},
+        {"action": "stop", "match": {"cmd": "CANCEL_PRINT_CONFIRMED", "params": {}},
+         "verified": "the user's printer-safety allowlist; macro present on SV08 Max (read-only objects/list, 2026-10-02)"},
+        {"action": "speed", "match": {"cmd": "M220", "params": {"S": {"min": 50, "max": 150}}},
+         "verified": "the user's printer-safety allowlist: M220 50-150"},
+        {"action": "flow", "match": {"cmd": "M221", "params": {"S": {"min": 80, "max": 120}}},
+         "verified": "the user's printer-safety allowlist: M221 80-120"},
+        {"action": "fan", "match": {"cmd": "SET_FAN_SPEED", "params": {"FAN": {"pattern": "[A-Za-z0-9_]{1,40}"}, "SPEED": {"min": 0, "max": 1}}},
+         "verified": "the user's printer-safety allowlist: SET_FAN_SPEED; fan_generic fans seen on SV08 Max and U1 (objects/list, 2026-10-02)"},
+        {"action": "z_offset", "match": {"cmd": "SET_GCODE_OFFSET", "params": {"Z_ADJUST": {"min": -1, "max": 1}, "MOVE": {"enum": ["0", "1"], "optional": true}}},
+         "verified": "the user's printer-safety allowlist: SET_GCODE_OFFSET (babystep range of +/-1 mm is the hub's own cap)"},
+        {"action": "temp", "match": {"cmd": "SET_HEATER_TEMPERATURE", "params": {"HEATER": {"pattern": "extruder[0-3]?"}, "TARGET": {"min": 170, "max": 300}}},
+         "verified": "Owner's live-controls request 2026-10-19 (temps are a reversible tune, like speed and flow). SET_HEATER_TEMPERATURE is core Klipper; extruder..extruder3 seen on the U1 and extruder on the SV08 Max (read-only objects/list, 2026-10-19). Band 170-300: OFF (0) or a cold target mid-print can freeze the nozzle and kill the print, so those still card"},
+        {"action": "temp", "match": {"cmd": "SET_HEATER_TEMPERATURE", "params": {"HEATER": {"equals": "heater_bed"}, "TARGET": {"min": 40, "max": 110}}},
+         "verified": "Owner's live-controls request 2026-10-19. heater_bed seen on SV08 Max and U1 (read-only objects/list, 2026-10-19). Band 40-110: a bed turned off or cold mid-print can drop the part off the plate, so that still cards"},
+        {"action": "message", "match": {"cmd": "M117", "free_text": true},
+         "verified": "the user's printer-safety allowlist: M117"}
+      ]
+    },
+    "bambu": {
+      "note": "Bambu LAN MQTT. Command forms are the hub's own canonical strings derived from the MQTT payload; M106 is sent as a gcode_line.",
+      "forms": [
+        {"action": "pause", "match": {"cmd": "BAMBU_PAUSE", "params": {}},
+         "verified": "OpenBambuAPI mqtt.md print pause (protocol docs); not yet fired on hardware"},
+        {"action": "resume", "match": {"cmd": "BAMBU_RESUME", "params": {}},
+         "verified": "OpenBambuAPI mqtt.md print resume (protocol docs); not yet fired on hardware"},
+        {"action": "stop", "match": {"cmd": "BAMBU_STOP", "params": {}},
+         "verified": "OpenBambuAPI mqtt.md print stop (protocol docs); not yet fired on hardware"},
+        {"action": "speed", "match": {"cmd": "BAMBU_PRINT_SPEED", "params": {"LEVEL": {"enum": ["1", "2", "3"]}}},
+         "verified": "OpenBambuAPI mqtt.md print_speed levels 1-3 = 50/100/124 percent (protocol docs). Level 4 (Ludicrous, 166 percent) is deliberately NOT in this enum, which is what makes it card: it is reachable since 2026-10-11 (nothing is banned) and never passes unconfirmed, because 166 is outside the 50-150 above"},
+        {"action": "fan", "match": {"cmd": "M106", "params": {"P": {"enum": ["1", "2", "3"]}, "S": {"min": 0, "max": 255}}},
+         "verified": "OpenBambuAPI mqtt.md gcode_line, M106 P1 part / P2 aux / P3 chamber-exhaust fan (protocol docs, 2026-10-02); other M106 forms need a card"},
+        {"action": "temp", "match": {"cmd": "M104", "params": {"S": {"min": 170, "max": 300}}},
+         "verified": "Owner's live-controls request 2026-10-19; M104 via gcode_line is how this driver already sets the nozzle (OpenBambuAPI mqtt.md). Band 170-300; off or cold mid-print still cards"},
+        {"action": "temp", "match": {"cmd": "M140", "params": {"S": {"min": 40, "max": 110}}},
+         "verified": "Owner's live-controls request 2026-10-19; M140 via gcode_line is how this driver already sets the bed (OpenBambuAPI mqtt.md). Band 40-110; off or cold mid-print still cards"},
+        {"action": "light", "match": {"cmd": "BAMBU_LEDCTRL", "params": {"NODE": {"equals": "chamber_light"}, "MODE": {"enum": ["on", "off"]}}},
+         "verified": "OpenBambuAPI mqtt.md ledctrl chamber_light (protocol docs); coordinator decision 2026-10-02 to allowlist; chamber_light seen in A1 lights_report (read-only, 2026-10-02)"}
+      ]
+    },
+    "creality": {"note": "Driver is a watch-only stub; nothing verified.", "forms": []},
+    "elegoo": {"note": "Driver is a watch-only stub; nothing verified.", "forms": []},
+    "prusalink": {"note": "Driver is a watch-only stub; nothing verified.", "forms": []},
+    "flashforge": {"note": "Driver is a watch-only stub; nothing verified.", "forms": []},
+    "anycubic": {"note": "Driver is a watch-only stub; nothing verified.", "forms": []},
+    "octoprint": {"note": "Driver is a watch-only stub; nothing verified.", "forms": []},
+    "snapmaker2": {"note": "Driver is a watch-only stub; nothing verified.", "forms": []}
+  },
+  "models": {
+    "sovol/sv08-max": {
+      "note": "Sovol SV08 Max (Klipper). Main LED on output_pin main_led with mainled_on/off macros.",
+      "forms": [
+        {"action": "light", "match": {"cmd": "mainled_on", "params": {}},
+         "verified": "macro mainled_on present, wraps SET_PIN PIN=main_led VALUE=1 (read-only check, 2026-10-02)"},
+        {"action": "light", "match": {"cmd": "mainled_off", "params": {}},
+         "verified": "macro mainled_off present, wraps SET_PIN PIN=main_led VALUE=0 (read-only check, 2026-10-02)"},
+        {"action": "light", "match": {"cmd": "SET_PIN", "params": {"PIN": {"equals": "main_led"}, "VALUE": {"enum": ["0", "1"]}}},
+         "verified": "output_pin main_led present (read-only objects/list, 2026-10-02); any other pin needs a card"}
+      ]
+    },
+    "snapmaker/u1": {
+      "note": "Snapmaker U1 (Klipper fork). Chamber light is led cavity_led; purifier fans in the top cover.",
+      "forms": [
+        {"action": "stop", "match": {"cmd": "CANCEL_PRINT", "params": {}}, "verified": false, "card_always": true,
+         "note": "U1 has no CANCEL_PRINT_CONFIRMED; its own CANCEL_PRINT wraps CANCEL_PRINT_BASE (what the touchscreen sends). Always behind a card, in every state."},
+        {"action": "light", "match": {"cmd": "SET_LED", "params": {"LED": {"equals": "cavity_led"}, "WHITE": {"min": 0, "max": 1, "optional": true}, "RED": {"min": 0, "max": 1, "optional": true}, "GREEN": {"min": 0, "max": 1, "optional": true}, "BLUE": {"min": 0, "max": 1, "optional": true}}, "at_least_one_of": ["WHITE", "RED", "GREEN", "BLUE"]},
+         "verified": "led cavity_led present (read-only objects/list, 2026-10-02); only colour values 0-1, nothing else"},
+        {"action": "purifier", "match": {"cmd": "SET_PURIFIER_MODE", "params": {"MODE": {"equals": "1"}, "DESIRE_TEMP": {"equals": "0"}, "FAN_SPEED": {"equals": "0.6"}}},
+         "verified": "pinned form from printer-safety.md; Snapmaker/u1-klipper klippy/extras/purifier.py: MODE=1 with DESIRE_TEMP=0 arms no cooling alarm; DELAY_OFF omitted because it writes the config file"}
+      ]
+    }
+  }
+}

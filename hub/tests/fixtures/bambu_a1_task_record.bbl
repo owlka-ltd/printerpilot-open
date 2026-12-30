@@ -1,0 +1,17 @@
+{
+	"file path":	"/sdcard/cache/0.2mm layer, 2 walls, 15% infill.3mf",
+	"subtask_name":	"0.2mm layer, 2 walls, 15% infill",
+	"subtask id":	"1000000001",
+	"file_size":	"2206592",
+	"md5":	"0123456789ABCDEF0123456789ABCDEF",
+	"timelapse":	false,
+	"bed_leveling":	true,
+	"flow_cali":	true,
+	"vibration_cali":	false,
+	"layer_inspect":	true,
+	"use ams":	true,
+	"xy_mech_mode_sweep":	false,
+	"auto_recovery":	true,
+	"manual_color_change":	false,
+	"ams mapping":	[-1, 1]
+}

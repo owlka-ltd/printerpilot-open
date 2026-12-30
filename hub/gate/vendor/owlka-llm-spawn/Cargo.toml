@@ -1,0 +1,14 @@
+[package]
+name = "owlka-llm-spawn"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Owlka LLM subprocess primitive: env-stripped subscription `claude --print` spawn with model rotation, bounded timeout/kill, a fail-closed read-only tool sandbox, and the product spawn ledger. Leaf deps only (owlka-spawn, owlka-vocab); model catalogs live in the engine leaves."
+
+[dependencies]
+owlka-spawn = { path = "../owlka-spawn" }
+owlka-vocab = { path = "../owlka-vocab" }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

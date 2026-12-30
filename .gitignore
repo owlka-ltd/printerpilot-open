@@ -1,0 +1,29 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserdata
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+
+# OS
+.DS_Store
+
+# Credentials
+credentials.py
+Secrets.swift
+PrinterPilot/Secrets.swift
+
+# Hub
+hub/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+hub/tests/fixtures/_raw/
+xcuserdata/
+
+# The hub keychain wrapper holds no secrets; the root credentials.py rule above must not hide it.
+!hub/printerpilot_hub/credentials.py
+
+# Agent worktrees: separate git repos, never part of this one.
+.claude/worktrees/

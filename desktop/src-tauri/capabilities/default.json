@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "What the webview is allowed to do. Deliberately almost nothing: the window may call this app's own commands, and that is all. No filesystem plugin, no shell, no HTTP plugin -- the hub is reached from Rust, so the webview never needs network access and never holds the bearer token.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

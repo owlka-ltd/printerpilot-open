@@ -1,0 +1,16 @@
+/* Size vs. how many fit (SizeTable.tsx). */
+.size-table { width: 100%; border-collapse: collapse; }
+.size-table th { text-align: left; font-weight: 600; font-size: 11px; color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--border); }
+.size-table td { padding: 7px 8px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.size-table th.num, .size-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.size-table tbody tr { cursor: pointer; }
+.size-table tbody tr:hover { background: var(--bg); }
+.size-table tr.size-current { background: rgba(107, 181, 255, 0.14); }
+.size-table tr.size-sweet { background: rgba(79, 209, 126, 0.13); }
+.size-table tr.size-selected { background: rgba(107, 181, 255, 0.30); }
+.size-table tr.size-none td { color: var(--muted); }
+.size-delta-up { color: var(--success); font-size: 11px; margin-left: 4px; }
+.size-delta-down { color: var(--muted); font-size: 11px; margin-left: 4px; }
+.size-sweet-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.size-chip { appearance: none; border: 1px solid var(--mark); border-radius: 999px; padding: 4px 12px; background: transparent; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.size-chip:hover { background: rgba(107, 181, 255, 0.16); }

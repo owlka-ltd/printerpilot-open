@@ -1,0 +1,2684 @@
+{
+ "driver_sent": {
+  "acme-a1": [],
+  "mystery": []
+ },
+ "jobs": {
+  "done_flow": {
+   "has_plan": false,
+   "job_id": "21ab39a93f5b",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.2,
+    "message": "finished",
+    "percent": 100.0,
+    "stage": "done"
+   },
+   "request": {
+    "bed_plate": null,
+    "calibration": {
+     "bands": [],
+     "first_layer_height": 0.2,
+     "height_mm": 2.0,
+     "how_to_read": "Look at the top of each square in good light and pick the smoothest one: no gaps between the lines and no ridges. Your new flow ratio is your current one times (100 + the number on that square) / 100.",
+     "layer_height": 0.2,
+     "model": "filament_flow/flowrate-test-pass1.3mf",
+     "name": "Flow ratio, pass 1",
+     "notes": [
+      "Your filament's flow ratio is 1. Each square is printed at that ratio changed by the percentage on it."
+     ],
+     "params": {
+      "top_surface_pattern": "archimedeanchords"
+     },
+     "per_object": {
+      "flowrate_0": {
+       "print_flow_ratio": "1"
+      },
+      "flowrate_5": {
+       "print_flow_ratio": "1.05"
+      },
+      "flowrate_m5": {
+       "print_flow_ratio": "0.95"
+      }
+     },
+     "test": "flow_pass1",
+     "verified": {
+      "evidence": {},
+      "message": "All 3 steps are in the finished file.",
+      "ok": true
+     }
+    },
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "flowrate-test-pass1.3mf",
+    "overrides": {
+     "alternate_extra_wall": 0,
+     "brim_type": "no_brim",
+     "enable_wrapping_detection": 0,
+     "initial_layer_print_height": 0.2,
+     "layer_height": 0.2,
+     "max_volumetric_extrusion_rate_slope": 0,
+     "reduce_crossing_wall": 1,
+     "resonance_avoidance": 0
+    },
+    "process": "0.20 Standard @A1"
+   },
+   "result": {
+    "duration_s": 0.11,
+    "error": null,
+    "exit_code": 0,
+    "filament_cost": 0.1,
+    "filament_g": 36.4,
+    "filament_mm": 1020.5,
+    "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-calibration-fixture-wbn89g8x/data/slicer/jobs/21ab39a93f5b-candidate/out/plate_1.gcode",
+    "layer_count": 130,
+    "object_height_mm": 26.0,
+    "object_labels": {
+     "count": 1,
+     "define_bytes": 102,
+     "defined": 1,
+     "expected": 1,
+     "kind": "klipper",
+     "label_ids": [],
+     "longest_define": 101,
+     "started": 1
+    },
+    "ok": true,
+    "override_effects": {
+     "alternate_extra_wall": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0",
+      "resolved": "0"
+     },
+     "brim_type": {
+      "applied": true,
+      "preset": "process",
+      "requested": "no_brim",
+      "resolved": "no_brim"
+     },
+     "enable_wrapping_detection": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0",
+      "resolved": "0"
+     },
+     "initial_layer_print_height": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0.2",
+      "resolved": "0.2"
+     },
+     "layer_height": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0.2",
+      "resolved": "0.2"
+     },
+     "max_volumetric_extrusion_rate_slope": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0",
+      "resolved": "0"
+     },
+     "reduce_crossing_wall": {
+      "applied": true,
+      "preset": "process",
+      "requested": "1",
+      "resolved": "1"
+     },
+     "resonance_avoidance": {
+      "applied": true,
+      "preset": "machine",
+      "requested": "0",
+      "resolved": "0"
+     }
+    },
+    "plate_count": 1,
+    "predicted_time_s": 3723,
+    "resolved_setting_count": 26,
+    "warnings": []
+   },
+   "state": "done",
+   "warnings": [
+    "I could not read which nozzle Acme A1 has fitted and this file does not say which it was made for, so I assumed 0.4mm. If that is wrong, tell me the nozzle and I will use the right profile."
+   ]
+  },
+  "done_speed": {
+   "has_plan": false,
+   "job_id": "cbc2a77cf547",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.1,
+    "message": "finished",
+    "percent": 100.0,
+    "stage": "done"
+   },
+   "request": {
+    "bed_plate": null,
+    "calibration": {
+     "bands": [
+      {
+       "from_mm": 0.0,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 25
+       },
+       "to_mm": 0.2,
+       "unit": "mm\u00b3/s",
+       "value": 5.0506
+      },
+      {
+       "from_mm": 0.2,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 26
+       },
+       "to_mm": 0.52,
+       "unit": "mm\u00b3/s",
+       "value": 5.2526
+      },
+      {
+       "from_mm": 0.52,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 27
+       },
+       "to_mm": 0.84,
+       "unit": "mm\u00b3/s",
+       "value": 5.4547
+      },
+      {
+       "from_mm": 0.84,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 28
+       },
+       "to_mm": 1.48,
+       "unit": "mm\u00b3/s",
+       "value": 5.6567
+      },
+      {
+       "from_mm": 1.48,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 29
+       },
+       "to_mm": 1.8,
+       "unit": "mm\u00b3/s",
+       "value": 5.8587
+      },
+      {
+       "from_mm": 1.8,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 30
+       },
+       "to_mm": 2.12,
+       "unit": "mm\u00b3/s",
+       "value": 6.0607
+      },
+      {
+       "from_mm": 2.12,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 31
+       },
+       "to_mm": 2.44,
+       "unit": "mm\u00b3/s",
+       "value": 6.2628
+      },
+      {
+       "from_mm": 2.44,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 32
+       },
+       "to_mm": 3.08,
+       "unit": "mm\u00b3/s",
+       "value": 6.4648
+      },
+      {
+       "from_mm": 3.08,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 33
+       },
+       "to_mm": 3.4,
+       "unit": "mm\u00b3/s",
+       "value": 6.6668
+      },
+      {
+       "from_mm": 3.4,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 34
+       },
+       "to_mm": 3.72,
+       "unit": "mm\u00b3/s",
+       "value": 6.8688
+      },
+      {
+       "from_mm": 3.72,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 35
+       },
+       "to_mm": 4.04,
+       "unit": "mm\u00b3/s",
+       "value": 7.0709
+      },
+      {
+       "from_mm": 4.04,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 36
+       },
+       "to_mm": 4.68,
+       "unit": "mm\u00b3/s",
+       "value": 7.2729
+      },
+      {
+       "from_mm": 4.68,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 37
+       },
+       "to_mm": 5.0,
+       "unit": "mm\u00b3/s",
+       "value": 7.4749
+      },
+      {
+       "from_mm": 5.0,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 38
+       },
+       "to_mm": 5.32,
+       "unit": "mm\u00b3/s",
+       "value": 7.6769
+      },
+      {
+       "from_mm": 5.32,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 39
+       },
+       "to_mm": 5.64,
+       "unit": "mm\u00b3/s",
+       "value": 7.879
+      },
+      {
+       "from_mm": 5.64,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 40
+       },
+       "to_mm": 6.28,
+       "unit": "mm\u00b3/s",
+       "value": 8.081
+      },
+      {
+       "from_mm": 6.28,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 41
+       },
+       "to_mm": 6.6,
+       "unit": "mm\u00b3/s",
+       "value": 8.283
+      },
+      {
+       "from_mm": 6.6,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 42
+       },
+       "to_mm": 6.92,
+       "unit": "mm\u00b3/s",
+       "value": 8.485
+      },
+      {
+       "from_mm": 6.92,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 43
+       },
+       "to_mm": 7.56,
+       "unit": "mm\u00b3/s",
+       "value": 8.6871
+      },
+      {
+       "from_mm": 7.56,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 44
+       },
+       "to_mm": 7.88,
+       "unit": "mm\u00b3/s",
+       "value": 8.8891
+      },
+      {
+       "from_mm": 7.88,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 45
+       },
+       "to_mm": 8.2,
+       "unit": "mm\u00b3/s",
+       "value": 9.0911
+      },
+      {
+       "from_mm": 8.2,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 46
+       },
+       "to_mm": 8.52,
+       "unit": "mm\u00b3/s",
+       "value": 9.2931
+      },
+      {
+       "from_mm": 8.52,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 47
+       },
+       "to_mm": 9.16,
+       "unit": "mm\u00b3/s",
+       "value": 9.4952
+      },
+      {
+       "from_mm": 9.16,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 48
+       },
+       "to_mm": 9.48,
+       "unit": "mm\u00b3/s",
+       "value": 9.6972
+      },
+      {
+       "from_mm": 9.48,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 49
+       },
+       "to_mm": 9.8,
+       "unit": "mm\u00b3/s",
+       "value": 9.8992
+      },
+      {
+       "from_mm": 9.8,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 50
+       },
+       "to_mm": 10.12,
+       "unit": "mm\u00b3/s",
+       "value": 10.1012
+      },
+      {
+       "from_mm": 10.12,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 51
+       },
+       "to_mm": 10.76,
+       "unit": "mm\u00b3/s",
+       "value": 10.3033
+      },
+      {
+       "from_mm": 10.76,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 52
+       },
+       "to_mm": 11.08,
+       "unit": "mm\u00b3/s",
+       "value": 10.5053
+      },
+      {
+       "from_mm": 11.08,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 53
+       },
+       "to_mm": 11.4,
+       "unit": "mm\u00b3/s",
+       "value": 10.7073
+      },
+      {
+       "from_mm": 11.4,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 54
+       },
+       "to_mm": 11.72,
+       "unit": "mm\u00b3/s",
+       "value": 10.9093
+      },
+      {
+       "from_mm": 11.72,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 55
+       },
+       "to_mm": 12.36,
+       "unit": "mm\u00b3/s",
+       "value": 11.1114
+      },
+      {
+       "from_mm": 12.36,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 56
+       },
+       "to_mm": 12.68,
+       "unit": "mm\u00b3/s",
+       "value": 11.3134
+      },
+      {
+       "from_mm": 12.68,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 57
+       },
+       "to_mm": 13.0,
+       "unit": "mm\u00b3/s",
+       "value": 11.5154
+      },
+      {
+       "from_mm": 13.0,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 58
+       },
+       "to_mm": 13.32,
+       "unit": "mm\u00b3/s",
+       "value": 11.7174
+      },
+      {
+       "from_mm": 13.32,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 59
+       },
+       "to_mm": 13.96,
+       "unit": "mm\u00b3/s",
+       "value": 11.9195
+      },
+      {
+       "from_mm": 13.96,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 60
+       },
+       "to_mm": 14.28,
+       "unit": "mm\u00b3/s",
+       "value": 12.1215
+      },
+      {
+       "from_mm": 14.28,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 61
+       },
+       "to_mm": 14.6,
+       "unit": "mm\u00b3/s",
+       "value": 12.3235
+      },
+      {
+       "from_mm": 14.6,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 62
+       },
+       "to_mm": 15.24,
+       "unit": "mm\u00b3/s",
+       "value": 12.5255
+      },
+      {
+       "from_mm": 15.24,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 63
+       },
+       "to_mm": 15.56,
+       "unit": "mm\u00b3/s",
+       "value": 12.7276
+      },
+      {
+       "from_mm": 15.56,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 64
+       },
+       "to_mm": 15.88,
+       "unit": "mm\u00b3/s",
+       "value": 12.9296
+      },
+      {
+       "from_mm": 15.88,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 65
+       },
+       "to_mm": 16.2,
+       "unit": "mm\u00b3/s",
+       "value": 13.1316
+      },
+      {
+       "from_mm": 16.2,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 66
+       },
+       "to_mm": 16.84,
+       "unit": "mm\u00b3/s",
+       "value": 13.3336
+      },
+      {
+       "from_mm": 16.84,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 67
+       },
+       "to_mm": 17.16,
+       "unit": "mm\u00b3/s",
+       "value": 13.5357
+      },
+      {
+       "from_mm": 17.16,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 68
+       },
+       "to_mm": 17.48,
+       "unit": "mm\u00b3/s",
+       "value": 13.7377
+      },
+      {
+       "from_mm": 17.48,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 69
+       },
+       "to_mm": 17.8,
+       "unit": "mm\u00b3/s",
+       "value": 13.9397
+      },
+      {
+       "from_mm": 17.8,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 70
+       },
+       "to_mm": 18.44,
+       "unit": "mm\u00b3/s",
+       "value": 14.1417
+      },
+      {
+       "from_mm": 18.44,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 71
+       },
+       "to_mm": 18.76,
+       "unit": "mm\u00b3/s",
+       "value": 14.3438
+      },
+      {
+       "from_mm": 18.76,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 72
+       },
+       "to_mm": 19.08,
+       "unit": "mm\u00b3/s",
+       "value": 14.5458
+      },
+      {
+       "from_mm": 19.08,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 73
+       },
+       "to_mm": 19.4,
+       "unit": "mm\u00b3/s",
+       "value": 14.7478
+      },
+      {
+       "from_mm": 19.4,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 74
+       },
+       "to_mm": 20.04,
+       "unit": "mm\u00b3/s",
+       "value": 14.9498
+      },
+      {
+       "from_mm": 20.04,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 75
+       },
+       "to_mm": 20.36,
+       "unit": "mm\u00b3/s",
+       "value": 15.1519
+      },
+      {
+       "from_mm": 20.36,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 76
+       },
+       "to_mm": 20.68,
+       "unit": "mm\u00b3/s",
+       "value": 15.3539
+      },
+      {
+       "from_mm": 20.68,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 77
+       },
+       "to_mm": 21.0,
+       "unit": "mm\u00b3/s",
+       "value": 15.5559
+      },
+      {
+       "from_mm": 21.0,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 78
+       },
+       "to_mm": 21.64,
+       "unit": "mm\u00b3/s",
+       "value": 15.7579
+      },
+      {
+       "from_mm": 21.64,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 79
+       },
+       "to_mm": 21.96,
+       "unit": "mm\u00b3/s",
+       "value": 15.96
+      },
+      {
+       "from_mm": 21.96,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 80
+       },
+       "to_mm": 22.28,
+       "unit": "mm\u00b3/s",
+       "value": 16.162
+      },
+      {
+       "from_mm": 22.28,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 81
+       },
+       "to_mm": 22.92,
+       "unit": "mm\u00b3/s",
+       "value": 16.364
+      },
+      {
+       "from_mm": 22.92,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 82
+       },
+       "to_mm": 23.24,
+       "unit": "mm\u00b3/s",
+       "value": 16.566
+      },
+      {
+       "from_mm": 23.24,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 83
+       },
+       "to_mm": 23.56,
+       "unit": "mm\u00b3/s",
+       "value": 16.7681
+      },
+      {
+       "from_mm": 23.56,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 84
+       },
+       "to_mm": 23.88,
+       "unit": "mm\u00b3/s",
+       "value": 16.9701
+      },
+      {
+       "from_mm": 23.88,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 85
+       },
+       "to_mm": 24.52,
+       "unit": "mm\u00b3/s",
+       "value": 17.1721
+      },
+      {
+       "from_mm": 24.52,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 86
+       },
+       "to_mm": 24.84,
+       "unit": "mm\u00b3/s",
+       "value": 17.3741
+      },
+      {
+       "from_mm": 24.84,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 87
+       },
+       "to_mm": 25.16,
+       "unit": "mm\u00b3/s",
+       "value": 17.5762
+      },
+      {
+       "from_mm": 25.16,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 88
+       },
+       "to_mm": 25.48,
+       "unit": "mm\u00b3/s",
+       "value": 17.7782
+      },
+      {
+       "from_mm": 25.48,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 89
+       },
+       "to_mm": 26.12,
+       "unit": "mm\u00b3/s",
+       "value": 17.9802
+      },
+      {
+       "from_mm": 26.12,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 90
+       },
+       "to_mm": 26.44,
+       "unit": "mm\u00b3/s",
+       "value": 18.1822
+      },
+      {
+       "from_mm": 26.44,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 91
+       },
+       "to_mm": 26.76,
+       "unit": "mm\u00b3/s",
+       "value": 18.3843
+      },
+      {
+       "from_mm": 26.76,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 92
+       },
+       "to_mm": 27.08,
+       "unit": "mm\u00b3/s",
+       "value": 18.5863
+      },
+      {
+       "from_mm": 27.08,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 93
+       },
+       "to_mm": 27.72,
+       "unit": "mm\u00b3/s",
+       "value": 18.7883
+      },
+      {
+       "from_mm": 27.72,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 94
+       },
+       "to_mm": 28.04,
+       "unit": "mm\u00b3/s",
+       "value": 18.9903
+      },
+      {
+       "from_mm": 28.04,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 95
+       },
+       "to_mm": 28.36,
+       "unit": "mm\u00b3/s",
+       "value": 19.1924
+      },
+      {
+       "from_mm": 28.36,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 96
+       },
+       "to_mm": 28.68,
+       "unit": "mm\u00b3/s",
+       "value": 19.3944
+      },
+      {
+       "from_mm": 28.68,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 97
+       },
+       "to_mm": 29.32,
+       "unit": "mm\u00b3/s",
+       "value": 19.5964
+      },
+      {
+       "from_mm": 29.32,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 98
+       },
+       "to_mm": 29.64,
+       "unit": "mm\u00b3/s",
+       "value": 19.7984
+      },
+      {
+       "from_mm": 29.64,
+       "setting": {
+        "key": "outer_wall_speed",
+        "value": 99
+       },
+       "to_mm": 32.2,
+       "unit": "mm\u00b3/s",
+       "value": 20.0005
+      }
+     ],
+     "first_layer_height": 0.2,
+     "height_mm": 32.0,
+     "how_to_read": "Find the height where the wall first goes rough, thin or gappy. The limit is the starting flow plus that height in mm times the increase per millimetre; put a little less than that in the filament profile.",
+     "layer_height": 0.32,
+     "model": "volumetric_speed/SpeedTestStructure.drc",
+     "name": "Max volumetric speed",
+     "notes": [
+      "Orca prints this test as a spiral vase. Its command line refuses a vase whose wall speed changes with height, so here it is one ordinary wall per layer with the seam lined up on one side: the same speeds at the same heights, plus a seam line. Read the walls away from the seam.",
+      "Each mm/s of wall speed here is 0.2020 mm\u00b3/s of plastic (a 0.7 mm line, 0.32 mm layers)."
+     ],
+     "params": {
+      "brim": false,
+      "end": 20.0,
+      "start": 5.0,
+      "step": 0.5
+     },
+     "per_object": {},
+     "test": "max_volumetric_speed",
+     "verified": {
+      "evidence": {},
+      "message": "All 75 steps are in the finished file.",
+      "ok": true
+     }
+    },
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "SpeedTestStructure.drc",
+    "overrides": {
+     "enable_wrapping_detection": 0,
+     "filament_max_volumetric_speed": 200,
+     "max_volumetric_extrusion_rate_slope": 0,
+     "resonance_avoidance": 0,
+     "slow_down_layer_time": 0,
+     "spiral_mode": 0,
+     "timelapse_type": 0
+    },
+    "process": "0.20 Standard @A1"
+   },
+   "result": {
+    "duration_s": 0.11,
+    "error": null,
+    "exit_code": 0,
+    "filament_cost": 0.1,
+    "filament_g": 36.4,
+    "filament_mm": 1020.5,
+    "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-calibration-fixture-wbn89g8x/data/slicer/jobs/cbc2a77cf547-candidate/out/plate_1.gcode",
+    "layer_count": 130,
+    "object_height_mm": 26.0,
+    "object_labels": {
+     "count": 1,
+     "define_bytes": 102,
+     "defined": 1,
+     "expected": 1,
+     "kind": "klipper",
+     "label_ids": [],
+     "longest_define": 101,
+     "started": 1
+    },
+    "ok": true,
+    "override_effects": {
+     "enable_wrapping_detection": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0",
+      "resolved": "0"
+     },
+     "filament_max_volumetric_speed": {
+      "applied": true,
+      "preset": "filament",
+      "requested": [
+       "200"
+      ],
+      "resolved": [
+       "200"
+      ]
+     },
+     "max_volumetric_extrusion_rate_slope": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0",
+      "resolved": "0"
+     },
+     "resonance_avoidance": {
+      "applied": true,
+      "preset": "machine",
+      "requested": "0",
+      "resolved": "0"
+     },
+     "slow_down_layer_time": {
+      "applied": true,
+      "preset": "filament",
+      "requested": [
+       "0"
+      ],
+      "resolved": [
+       "0"
+      ]
+     },
+     "spiral_mode": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0",
+      "resolved": "0"
+     },
+     "timelapse_type": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0",
+      "resolved": "0"
+     }
+    },
+    "plate_count": 1,
+    "predicted_time_s": 3723,
+    "resolved_setting_count": 26,
+    "warnings": []
+   },
+   "state": "done",
+   "warnings": [
+    "I could not read which nozzle Acme A1 has fitted and this file does not say which it was made for, so I assumed 0.4mm. If that is wrong, tell me the nozzle and I will use the right profile."
+   ]
+  },
+  "done_temperature": {
+   "has_plan": false,
+   "job_id": "047cf0de78ed",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.2,
+    "message": "finished",
+    "percent": 100.0,
+    "stage": "done"
+   },
+   "request": {
+    "bed_plate": null,
+    "calibration": {
+     "bands": [
+      {
+       "from_mm": 0.0,
+       "gcode": "M104 S230",
+       "to_mm": 10.0,
+       "unit": "\u00b0C",
+       "value": 230
+      },
+      {
+       "from_mm": 10.0,
+       "gcode": "M104 S225",
+       "to_mm": 20.0,
+       "unit": "\u00b0C",
+       "value": 225
+      },
+      {
+       "from_mm": 20.0,
+       "gcode": "M104 S220",
+       "to_mm": 30.0,
+       "unit": "\u00b0C",
+       "value": 220
+      },
+      {
+       "from_mm": 30.0,
+       "gcode": "M104 S215",
+       "to_mm": 40.0,
+       "unit": "\u00b0C",
+       "value": 215
+      },
+      {
+       "from_mm": 40.0,
+       "gcode": "M104 S210",
+       "to_mm": 50.0,
+       "unit": "\u00b0C",
+       "value": 210
+      },
+      {
+       "from_mm": 50.0,
+       "gcode": "M104 S205",
+       "to_mm": 60.0,
+       "unit": "\u00b0C",
+       "value": 205
+      },
+      {
+       "from_mm": 60.0,
+       "gcode": "M104 S200",
+       "to_mm": 70.0,
+       "unit": "\u00b0C",
+       "value": 200
+      }
+     ],
+     "first_layer_height": 0.2,
+     "height_mm": 70.0,
+     "how_to_read": "Each block is labelled with its temperature. Pick the block with the cleanest overhangs, the least stringing and the best bridge; that is the temperature to put in the filament profile.",
+     "layer_height": 0.2,
+     "model": "temperature_tower/temperature_tower.drc",
+     "name": "Temperature tower",
+     "notes": [],
+     "params": {
+      "brim": false,
+      "end": 200,
+      "start": 230
+     },
+     "per_object": {},
+     "test": "temperature_tower",
+     "verified": {
+      "evidence": {},
+      "message": "All 7 steps are in the finished file.",
+      "ok": true
+     }
+    },
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "temperature_tower.drc",
+    "overrides": {
+     "enable_wrapping_detection": 0,
+     "initial_layer_print_height": 0.2,
+     "layer_height": 0.2,
+     "nozzle_temperature": 230,
+     "nozzle_temperature_initial_layer": 230,
+     "resonance_avoidance": 0
+    },
+    "process": "0.20 Standard @A1"
+   },
+   "result": {
+    "duration_s": 0.11,
+    "error": null,
+    "exit_code": 0,
+    "filament_cost": 0.1,
+    "filament_g": 36.4,
+    "filament_mm": 1020.5,
+    "gcode_path": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-calibration-fixture-wbn89g8x/data/slicer/jobs/047cf0de78ed-candidate/out/plate_1.gcode",
+    "layer_count": 130,
+    "object_height_mm": 26.0,
+    "object_labels": {
+     "count": 1,
+     "define_bytes": 102,
+     "defined": 1,
+     "expected": 1,
+     "kind": "klipper",
+     "label_ids": [],
+     "longest_define": 101,
+     "started": 1
+    },
+    "ok": true,
+    "override_effects": {
+     "enable_wrapping_detection": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0",
+      "resolved": "0"
+     },
+     "initial_layer_print_height": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0.2",
+      "resolved": "0.2"
+     },
+     "layer_height": {
+      "applied": true,
+      "preset": "process",
+      "requested": "0.2",
+      "resolved": "0.2"
+     },
+     "nozzle_temperature": {
+      "applied": true,
+      "preset": "filament",
+      "requested": [
+       "230"
+      ],
+      "resolved": [
+       "230"
+      ]
+     },
+     "nozzle_temperature_initial_layer": {
+      "applied": true,
+      "preset": "filament",
+      "requested": [
+       "230"
+      ],
+      "resolved": [
+       "230"
+      ]
+     },
+     "resonance_avoidance": {
+      "applied": true,
+      "preset": "machine",
+      "requested": "0",
+      "resolved": "0"
+     }
+    },
+    "plate_count": 1,
+    "predicted_time_s": 3723,
+    "resolved_setting_count": 23,
+    "warnings": []
+   },
+   "state": "done",
+   "warnings": [
+    "I could not read which nozzle Acme A1 has fitted and this file does not say which it was made for, so I assumed 0.4mm. If that is wrong, tell me the nozzle and I will use the right profile."
+   ]
+  },
+  "failed_no_model": {
+   "has_plan": false,
+   "job_id": "c8b37ca86a68",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.2,
+    "message": "OrcaSlicer saved the calibration model as 0 parts, not one, so the hub cannot cut it. Nothing was sliced.",
+    "percent": null,
+    "stage": "failed"
+   },
+   "request": {
+    "bed_plate": null,
+    "calibration": {
+     "bands": [
+      {
+       "from_mm": 0.0,
+       "gcode": "M104 S230",
+       "to_mm": 10.0,
+       "unit": "\u00b0C",
+       "value": 230
+      },
+      {
+       "from_mm": 10.0,
+       "gcode": "M104 S225",
+       "to_mm": 20.0,
+       "unit": "\u00b0C",
+       "value": 225
+      },
+      {
+       "from_mm": 20.0,
+       "gcode": "M104 S220",
+       "to_mm": 30.0,
+       "unit": "\u00b0C",
+       "value": 220
+      },
+      {
+       "from_mm": 30.0,
+       "gcode": "M104 S215",
+       "to_mm": 40.0,
+       "unit": "\u00b0C",
+       "value": 215
+      },
+      {
+       "from_mm": 40.0,
+       "gcode": "M104 S210",
+       "to_mm": 50.0,
+       "unit": "\u00b0C",
+       "value": 210
+      },
+      {
+       "from_mm": 50.0,
+       "gcode": "M104 S205",
+       "to_mm": 60.0,
+       "unit": "\u00b0C",
+       "value": 205
+      },
+      {
+       "from_mm": 60.0,
+       "gcode": "M104 S200",
+       "to_mm": 70.0,
+       "unit": "\u00b0C",
+       "value": 200
+      }
+     ],
+     "first_layer_height": 0.2,
+     "height_mm": 70.0,
+     "how_to_read": "Each block is labelled with its temperature. Pick the block with the cleanest overhangs, the least stringing and the best bridge; that is the temperature to put in the filament profile.",
+     "layer_height": 0.2,
+     "model": "temperature_tower/temperature_tower.drc",
+     "name": "Temperature tower",
+     "notes": [],
+     "params": {
+      "brim": false,
+      "end": 200,
+      "start": 230
+     },
+     "per_object": {},
+     "test": "temperature_tower"
+    },
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "temperature_tower.drc",
+    "overrides": {
+     "enable_wrapping_detection": 0,
+     "initial_layer_print_height": 0.2,
+     "layer_height": 0.2,
+     "nozzle_temperature": 230,
+     "nozzle_temperature_initial_layer": 230,
+     "resonance_avoidance": 0
+    },
+    "process": "0.20 Standard @A1"
+   },
+   "state": "failed",
+   "warnings": [
+    "I could not read which nozzle Acme A1 has fitted and this file does not say which it was made for, so I assumed 0.4mm. If that is wrong, tell me the nozzle and I will use the right profile."
+   ]
+  },
+  "running": {
+   "has_plan": false,
+   "job_id": "132026bb432f",
+   "phase": "candidate",
+   "progress": {
+    "elapsed_s": 0.2,
+    "message": "making the calibration model",
+    "percent": null,
+    "stage": "preparing"
+   },
+   "request": {
+    "bed_plate": null,
+    "calibration": {
+     "bands": [
+      {
+       "from_mm": 0.0,
+       "gcode": "M104 S230",
+       "to_mm": 10.0,
+       "unit": "\u00b0C",
+       "value": 230
+      },
+      {
+       "from_mm": 10.0,
+       "gcode": "M104 S225",
+       "to_mm": 20.0,
+       "unit": "\u00b0C",
+       "value": 225
+      },
+      {
+       "from_mm": 20.0,
+       "gcode": "M104 S220",
+       "to_mm": 30.0,
+       "unit": "\u00b0C",
+       "value": 220
+      },
+      {
+       "from_mm": 30.0,
+       "gcode": "M104 S215",
+       "to_mm": 40.0,
+       "unit": "\u00b0C",
+       "value": 215
+      },
+      {
+       "from_mm": 40.0,
+       "gcode": "M104 S210",
+       "to_mm": 50.0,
+       "unit": "\u00b0C",
+       "value": 210
+      },
+      {
+       "from_mm": 50.0,
+       "gcode": "M104 S205",
+       "to_mm": 60.0,
+       "unit": "\u00b0C",
+       "value": 205
+      },
+      {
+       "from_mm": 60.0,
+       "gcode": "M104 S200",
+       "to_mm": 70.0,
+       "unit": "\u00b0C",
+       "value": 200
+      }
+     ],
+     "first_layer_height": 0.2,
+     "height_mm": 70.0,
+     "how_to_read": "Each block is labelled with its temperature. Pick the block with the cleanest overhangs, the least stringing and the best bridge; that is the temperature to put in the filament profile.",
+     "layer_height": 0.2,
+     "model": "temperature_tower/temperature_tower.drc",
+     "name": "Temperature tower",
+     "notes": [],
+     "params": {
+      "brim": false,
+      "end": 200,
+      "start": 230
+     },
+     "per_object": {},
+     "test": "temperature_tower"
+    },
+    "filament": [
+     "Acme PLA"
+    ],
+    "locks": [],
+    "machine": "Acme A1 (0.4 nozzle)",
+    "model": "temperature_tower.drc",
+    "overrides": {
+     "enable_wrapping_detection": 0,
+     "initial_layer_print_height": 0.2,
+     "layer_height": 0.2,
+     "nozzle_temperature": 230,
+     "nozzle_temperature_initial_layer": 230,
+     "resonance_avoidance": 0
+    },
+    "process": "0.20 Standard @A1"
+   },
+   "state": "running",
+   "warnings": [
+    "I could not read which nozzle Acme A1 has fitted and this file does not say which it was made for, so I assumed 0.4mm. If that is wrong, tell me the nozzle and I will use the right profile."
+   ]
+  }
+ },
+ "list_no_filament": {
+  "body": {
+   "calib_models": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-calibration-fixture-wbn89g8x/calib",
+   "not_offered": [
+    {
+     "id": "pressure_advance_line",
+     "name": "Pressure advance, line method",
+     "why_not": "Orca draws this test line by line in its own G-code generator; there is no model for the hub to slice, so it cannot be made faithfully outside Orca's own window. The pressure advance tower measures the same thing."
+    },
+    {
+     "id": "pressure_advance_pattern",
+     "name": "Pressure advance, pattern method",
+     "why_not": "Orca generates this pattern in its own G-code generator, not from a model, so the hub cannot reproduce it faithfully. The pressure advance tower measures the same thing."
+    },
+    {
+     "id": "retraction_tower",
+     "name": "Retraction tower",
+     "why_not": "Orca changes the retraction length inside its own G-code writer at every layer. Retraction length is not a setting a height range can carry, and doing it with firmware retraction needs a section in the printer's own configuration that the hub cannot check without contacting the printer."
+    },
+    {
+     "id": "input_shaping",
+     "name": "Input shaping (frequency and damping)",
+     "why_not": "These tests re-program the printer's motion settings, which stay changed after the print. That is printer control, not slicing, and belongs with the printer's own tuning screens."
+    },
+    {
+     "id": "cornering",
+     "name": "Cornering (jerk / square corner velocity)",
+     "why_not": "This test re-programs the printer's cornering limit, which stays changed after the print. That is printer control, not slicing, and belongs with the printer's own tuning screens."
+    }
+   ],
+   "tests": [
+    {
+     "available": true,
+     "group": "temperature",
+     "how_to_read": "Each block is labelled with its temperature. Pick the block with the cleanest overhangs, the least stringing and the best bridge; that is the temperature to put in the filament profile.",
+     "id": "temperature_tower",
+     "name": "Temperature tower",
+     "params": [
+      {
+       "default": 230,
+       "key": "start",
+       "kind": "integer",
+       "label": "Hottest (bottom block)",
+       "max": 500,
+       "min": 160,
+       "multiple_of": 5,
+       "step": 5,
+       "unit": "\u00b0C"
+      },
+      {
+       "default": 190,
+       "key": "end",
+       "kind": "integer",
+       "label": "Coolest (top block)",
+       "max": 495,
+       "min": 155,
+       "multiple_of": 5,
+       "step": 5,
+       "unit": "\u00b0C"
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts a 5 mm brim on this tower; turn it on if tall narrow prints come loose on your bed.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Which nozzle temperature this filament prints best at: each 10 mm block is printed 5 \u00b0C cooler than the one below it."
+    },
+    {
+     "available": true,
+     "group": "flow",
+     "how_to_read": "Look at the top of each square in good light and pick the smoothest one: no gaps between the lines and no ridges. Your new flow ratio is your current one times (100 + the number on that square) / 100.",
+     "id": "flow_pass1",
+     "name": "Flow ratio, pass 1",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Whether this filament is over- or under-extruding, to within 5%: nine squares from -20% to +20%."
+    },
+    {
+     "available": true,
+     "group": "flow",
+     "how_to_read": "Look at the top of each square in good light and pick the smoothest one: no gaps between the lines and no ridges. Your new flow ratio is your current one times (100 + the number on that square) / 100.",
+     "id": "flow_pass2",
+     "name": "Flow ratio, pass 2",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "The fine version of pass 1, run after it: ten squares from 0% to -9% in 1% steps."
+    },
+    {
+     "available": true,
+     "group": "flow",
+     "how_to_read": "Pick the smoothest square (no gaps, no ridges). Your new flow ratio is your current one plus the number printed on that square.",
+     "id": "flow_yolo",
+     "name": "Flow ratio, YOLO",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Orca's one-print flow test: eleven squares from -0.05 to +0.05 on your current flow ratio."
+    },
+    {
+     "available": true,
+     "group": "flow",
+     "how_to_read": "Pick the smoothest square (no gaps, no ridges). Your new flow ratio is your current one plus the number printed on that square.",
+     "id": "flow_yolo_fine",
+     "name": "Flow ratio, YOLO (perfectionist)",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "The finer one-print flow test: sixteen squares from -0.04 to +0.035 in 0.005 steps."
+    },
+    {
+     "available": true,
+     "group": "pressure_advance",
+     "how_to_read": "Find the height where the corners are sharpest without a gap or a bulge just after them. Measure it in mm from the bed: the value is the starting value plus that height times the step (the phone lists each band). The printer keeps the last value until it restarts or the next print sets its own.",
+     "id": "pressure_advance_tower",
+     "name": "Pressure advance tower",
+     "params": [
+      {
+       "default": 0.0,
+       "key": "start",
+       "kind": "number",
+       "label": "Starting value",
+       "max": 2.0,
+       "min": 0.0,
+       "step": 0.001,
+       "unit": ""
+      },
+      {
+       "default": 0.1,
+       "help": "0.1 suits a direct-drive extruder; Orca uses 1.0 for a Bowden tube.",
+       "key": "end",
+       "kind": "number",
+       "label": "Ending value",
+       "max": 2.0,
+       "min": 0.0,
+       "step": 0.001,
+       "unit": ""
+      },
+      {
+       "default": 0.002,
+       "key": "step",
+       "kind": "number",
+       "label": "Change per millimetre",
+       "max": 0.5,
+       "min": 0.0001,
+       "step": 0.001,
+       "unit": ""
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts small brim ears on the corners of this tower; turn them on if its corners lift.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "How much pressure advance this filament needs: the value rises by the step every millimetre of the tower."
+    },
+    {
+     "available": true,
+     "group": "speed",
+     "how_to_read": "Find the height where the wall first goes rough, thin or gappy. The limit is the starting flow plus that height in mm times the increase per millimetre; put a little less than that in the filament profile.",
+     "id": "max_volumetric_speed",
+     "name": "Max volumetric speed",
+     "params": [
+      {
+       "default": 5.0,
+       "key": "start",
+       "kind": "number",
+       "label": "Starting flow",
+       "max": 100.0,
+       "min": 0.5,
+       "step": 0.5,
+       "unit": "mm\u00b3/s"
+      },
+      {
+       "default": 20.0,
+       "key": "end",
+       "kind": "number",
+       "label": "Ending flow",
+       "max": 200.0,
+       "min": 1.0,
+       "step": 0.5,
+       "unit": "mm\u00b3/s"
+      },
+      {
+       "default": 0.5,
+       "key": "step",
+       "kind": "number",
+       "label": "Increase per millimetre",
+       "max": 10.0,
+       "min": 0.05,
+       "step": 0.05,
+       "unit": "mm\u00b3/s"
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts a 5 mm brim inside and outside this vase; turn it on if its thin wall comes loose.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "How much plastic per second the hot end can melt: the wall is printed faster the higher it goes."
+    },
+    {
+     "available": true,
+     "group": "speed",
+     "how_to_read": "Each 5 mm band is one speed (listed by the phone). Pick the fastest band whose walls are still smooth, and keep outer wall speeds out of the bands that ripple.",
+     "id": "vfa",
+     "name": "Vertical fine artifacts (VFA)",
+     "params": [
+      {
+       "default": 40.0,
+       "key": "start",
+       "kind": "number",
+       "label": "Starting speed",
+       "max": 1000.0,
+       "min": 5.0,
+       "step": 5,
+       "unit": "mm/s"
+      },
+      {
+       "default": 200.0,
+       "key": "end",
+       "kind": "number",
+       "label": "Ending speed",
+       "max": 1000.0,
+       "min": 10.0,
+       "step": 5,
+       "unit": "mm/s"
+      },
+      {
+       "default": 10.0,
+       "key": "step",
+       "kind": "number",
+       "label": "Increase per 5 mm band",
+       "max": 200.0,
+       "min": 1.0,
+       "step": 1,
+       "unit": "mm/s"
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts a 3 mm brim on this vase; turn it on if it comes loose.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Which wall speeds make fine vertical ripples on this printer: the wall gets faster every 5 mm."
+    }
+   ]
+  },
+  "status": 200
+ },
+ "list_no_printer": {
+  "body": {
+   "fix": "Pass ?printer=<printer id>.",
+   "reason": "printer is required."
+  },
+  "status": 422
+ },
+ "list_unknown_printer": {
+  "body": {
+   "fix": "",
+   "reason": "No such printer."
+  },
+  "status": 404
+ },
+ "list_unprofiled_printer": {
+  "body": {
+   "calib_models": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-calibration-fixture-wbn89g8x/calib",
+   "not_offered": [
+    {
+     "id": "pressure_advance_line",
+     "name": "Pressure advance, line method",
+     "why_not": "Orca draws this test line by line in its own G-code generator; there is no model for the hub to slice, so it cannot be made faithfully outside Orca's own window. The pressure advance tower measures the same thing."
+    },
+    {
+     "id": "pressure_advance_pattern",
+     "name": "Pressure advance, pattern method",
+     "why_not": "Orca generates this pattern in its own G-code generator, not from a model, so the hub cannot reproduce it faithfully. The pressure advance tower measures the same thing."
+    },
+    {
+     "id": "retraction_tower",
+     "name": "Retraction tower",
+     "why_not": "Orca changes the retraction length inside its own G-code writer at every layer. Retraction length is not a setting a height range can carry, and doing it with firmware retraction needs a section in the printer's own configuration that the hub cannot check without contacting the printer."
+    },
+    {
+     "id": "input_shaping",
+     "name": "Input shaping (frequency and damping)",
+     "why_not": "These tests re-program the printer's motion settings, which stay changed after the print. That is printer control, not slicing, and belongs with the printer's own tuning screens."
+    },
+    {
+     "id": "cornering",
+     "name": "Cornering (jerk / square corner velocity)",
+     "why_not": "This test re-programs the printer's cornering limit, which stays changed after the print. That is printer control, not slicing, and belongs with the printer's own tuning screens."
+    }
+   ],
+   "tests": [
+    {
+     "available": false,
+     "group": "temperature",
+     "how_to_read": "Each block is labelled with its temperature. Pick the block with the cleanest overhangs, the least stringing and the best bridge; that is the temperature to put in the filament profile.",
+     "id": "temperature_tower",
+     "name": "Temperature tower",
+     "params": [
+      {
+       "default": 230,
+       "key": "start",
+       "kind": "integer",
+       "label": "Hottest (bottom block)",
+       "max": 500,
+       "min": 160,
+       "multiple_of": 5,
+       "step": 5,
+       "unit": "\u00b0C"
+      },
+      {
+       "default": 190,
+       "key": "end",
+       "kind": "integer",
+       "label": "Coolest (top block)",
+       "max": 495,
+       "min": 155,
+       "multiple_of": 5,
+       "step": 5,
+       "unit": "\u00b0C"
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts a 5 mm brim on this tower; turn it on if tall narrow prints come loose on your bed.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Which nozzle temperature this filament prints best at: each 10 mm block is printed 5 \u00b0C cooler than the one below it.",
+     "why_not": "I do not have slicing profiles for this printer yet. So I cannot make a calibration print for it."
+    },
+    {
+     "available": false,
+     "group": "flow",
+     "how_to_read": "Look at the top of each square in good light and pick the smoothest one: no gaps between the lines and no ridges. Your new flow ratio is your current one times (100 + the number on that square) / 100.",
+     "id": "flow_pass1",
+     "name": "Flow ratio, pass 1",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Whether this filament is over- or under-extruding, to within 5%: nine squares from -20% to +20%.",
+     "why_not": "I do not have slicing profiles for this printer yet. So I cannot make a calibration print for it."
+    },
+    {
+     "available": false,
+     "group": "flow",
+     "how_to_read": "Look at the top of each square in good light and pick the smoothest one: no gaps between the lines and no ridges. Your new flow ratio is your current one times (100 + the number on that square) / 100.",
+     "id": "flow_pass2",
+     "name": "Flow ratio, pass 2",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "The fine version of pass 1, run after it: ten squares from 0% to -9% in 1% steps.",
+     "why_not": "I do not have slicing profiles for this printer yet. So I cannot make a calibration print for it."
+    },
+    {
+     "available": false,
+     "group": "flow",
+     "how_to_read": "Pick the smoothest square (no gaps, no ridges). Your new flow ratio is your current one plus the number printed on that square.",
+     "id": "flow_yolo",
+     "name": "Flow ratio, YOLO",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Orca's one-print flow test: eleven squares from -0.05 to +0.05 on your current flow ratio.",
+     "why_not": "I do not have slicing profiles for this printer yet. So I cannot make a calibration print for it."
+    },
+    {
+     "available": false,
+     "group": "flow",
+     "how_to_read": "Pick the smoothest square (no gaps, no ridges). Your new flow ratio is your current one plus the number printed on that square.",
+     "id": "flow_yolo_fine",
+     "name": "Flow ratio, YOLO (perfectionist)",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "The finer one-print flow test: sixteen squares from -0.04 to +0.035 in 0.005 steps.",
+     "why_not": "I do not have slicing profiles for this printer yet. So I cannot make a calibration print for it."
+    },
+    {
+     "available": false,
+     "group": "pressure_advance",
+     "how_to_read": "Find the height where the corners are sharpest without a gap or a bulge just after them. Measure it in mm from the bed: the value is the starting value plus that height times the step (the phone lists each band). The printer keeps the last value until it restarts or the next print sets its own.",
+     "id": "pressure_advance_tower",
+     "name": "Pressure advance tower",
+     "params": [
+      {
+       "default": 0.0,
+       "key": "start",
+       "kind": "number",
+       "label": "Starting value",
+       "max": 2.0,
+       "min": 0.0,
+       "step": 0.001,
+       "unit": ""
+      },
+      {
+       "default": 0.1,
+       "help": "0.1 suits a direct-drive extruder; Orca uses 1.0 for a Bowden tube.",
+       "key": "end",
+       "kind": "number",
+       "label": "Ending value",
+       "max": 2.0,
+       "min": 0.0,
+       "step": 0.001,
+       "unit": ""
+      },
+      {
+       "default": 0.002,
+       "key": "step",
+       "kind": "number",
+       "label": "Change per millimetre",
+       "max": 0.5,
+       "min": 0.0001,
+       "step": 0.001,
+       "unit": ""
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts small brim ears on the corners of this tower; turn them on if its corners lift.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "How much pressure advance this filament needs: the value rises by the step every millimetre of the tower.",
+     "why_not": "I do not have slicing profiles for this printer yet. So I cannot make a calibration print for it."
+    },
+    {
+     "available": false,
+     "group": "speed",
+     "how_to_read": "Find the height where the wall first goes rough, thin or gappy. The limit is the starting flow plus that height in mm times the increase per millimetre; put a little less than that in the filament profile.",
+     "id": "max_volumetric_speed",
+     "name": "Max volumetric speed",
+     "params": [
+      {
+       "default": 5.0,
+       "key": "start",
+       "kind": "number",
+       "label": "Starting flow",
+       "max": 100.0,
+       "min": 0.5,
+       "step": 0.5,
+       "unit": "mm\u00b3/s"
+      },
+      {
+       "default": 20.0,
+       "key": "end",
+       "kind": "number",
+       "label": "Ending flow",
+       "max": 200.0,
+       "min": 1.0,
+       "step": 0.5,
+       "unit": "mm\u00b3/s"
+      },
+      {
+       "default": 0.5,
+       "key": "step",
+       "kind": "number",
+       "label": "Increase per millimetre",
+       "max": 10.0,
+       "min": 0.05,
+       "step": 0.05,
+       "unit": "mm\u00b3/s"
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts a 5 mm brim inside and outside this vase; turn it on if its thin wall comes loose.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "How much plastic per second the hot end can melt: the wall is printed faster the higher it goes.",
+     "why_not": "I do not have slicing profiles for this printer yet. So I cannot make a calibration print for it."
+    },
+    {
+     "available": false,
+     "group": "speed",
+     "how_to_read": "Each 5 mm band is one speed (listed by the phone). Pick the fastest band whose walls are still smooth, and keep outer wall speeds out of the bands that ripple.",
+     "id": "vfa",
+     "name": "Vertical fine artifacts (VFA)",
+     "params": [
+      {
+       "default": 40.0,
+       "key": "start",
+       "kind": "number",
+       "label": "Starting speed",
+       "max": 1000.0,
+       "min": 5.0,
+       "step": 5,
+       "unit": "mm/s"
+      },
+      {
+       "default": 200.0,
+       "key": "end",
+       "kind": "number",
+       "label": "Ending speed",
+       "max": 1000.0,
+       "min": 10.0,
+       "step": 5,
+       "unit": "mm/s"
+      },
+      {
+       "default": 10.0,
+       "key": "step",
+       "kind": "number",
+       "label": "Increase per 5 mm band",
+       "max": 200.0,
+       "min": 1.0,
+       "step": 1,
+       "unit": "mm/s"
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts a 3 mm brim on this vase; turn it on if it comes loose.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Which wall speeds make fine vertical ripples on this printer: the wall gets faster every 5 mm.",
+     "why_not": "I do not have slicing profiles for this printer yet. So I cannot make a calibration print for it."
+    }
+   ]
+  },
+  "status": 200
+ },
+ "list_with_filament": {
+  "body": {
+   "calib_models": "/var/folders/ys/t3c1l9wj4j910jcrgldmqn180000gn/T/pp-calibration-fixture-wbn89g8x/calib",
+   "not_offered": [
+    {
+     "id": "pressure_advance_line",
+     "name": "Pressure advance, line method",
+     "why_not": "Orca draws this test line by line in its own G-code generator; there is no model for the hub to slice, so it cannot be made faithfully outside Orca's own window. The pressure advance tower measures the same thing."
+    },
+    {
+     "id": "pressure_advance_pattern",
+     "name": "Pressure advance, pattern method",
+     "why_not": "Orca generates this pattern in its own G-code generator, not from a model, so the hub cannot reproduce it faithfully. The pressure advance tower measures the same thing."
+    },
+    {
+     "id": "retraction_tower",
+     "name": "Retraction tower",
+     "why_not": "Orca changes the retraction length inside its own G-code writer at every layer. Retraction length is not a setting a height range can carry, and doing it with firmware retraction needs a section in the printer's own configuration that the hub cannot check without contacting the printer."
+    },
+    {
+     "id": "input_shaping",
+     "name": "Input shaping (frequency and damping)",
+     "why_not": "These tests re-program the printer's motion settings, which stay changed after the print. That is printer control, not slicing, and belongs with the printer's own tuning screens."
+    },
+    {
+     "id": "cornering",
+     "name": "Cornering (jerk / square corner velocity)",
+     "why_not": "This test re-programs the printer's cornering limit, which stays changed after the print. That is printer control, not slicing, and belongs with the printer's own tuning screens."
+    }
+   ],
+   "tests": [
+    {
+     "available": true,
+     "group": "temperature",
+     "how_to_read": "Each block is labelled with its temperature. Pick the block with the cleanest overhangs, the least stringing and the best bridge; that is the temperature to put in the filament profile.",
+     "id": "temperature_tower",
+     "name": "Temperature tower",
+     "params": [
+      {
+       "default": 230,
+       "key": "start",
+       "kind": "integer",
+       "label": "Hottest (bottom block)",
+       "max": 500,
+       "min": 160,
+       "multiple_of": 5,
+       "step": 5,
+       "unit": "\u00b0C"
+      },
+      {
+       "default": 190,
+       "key": "end",
+       "kind": "integer",
+       "label": "Coolest (top block)",
+       "max": 495,
+       "min": 155,
+       "multiple_of": 5,
+       "step": 5,
+       "unit": "\u00b0C"
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts a 5 mm brim on this tower; turn it on if tall narrow prints come loose on your bed.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Which nozzle temperature this filament prints best at: each 10 mm block is printed 5 \u00b0C cooler than the one below it."
+    },
+    {
+     "available": true,
+     "group": "flow",
+     "how_to_read": "Look at the top of each square in good light and pick the smoothest one: no gaps between the lines and no ridges. Your new flow ratio is your current one times (100 + the number on that square) / 100.",
+     "id": "flow_pass1",
+     "name": "Flow ratio, pass 1",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Whether this filament is over- or under-extruding, to within 5%: nine squares from -20% to +20%."
+    },
+    {
+     "available": true,
+     "group": "flow",
+     "how_to_read": "Look at the top of each square in good light and pick the smoothest one: no gaps between the lines and no ridges. Your new flow ratio is your current one times (100 + the number on that square) / 100.",
+     "id": "flow_pass2",
+     "name": "Flow ratio, pass 2",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "The fine version of pass 1, run after it: ten squares from 0% to -9% in 1% steps."
+    },
+    {
+     "available": true,
+     "group": "flow",
+     "how_to_read": "Pick the smoothest square (no gaps, no ridges). Your new flow ratio is your current one plus the number printed on that square.",
+     "id": "flow_yolo",
+     "name": "Flow ratio, YOLO",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Orca's one-print flow test: eleven squares from -0.05 to +0.05 on your current flow ratio."
+    },
+    {
+     "available": true,
+     "group": "flow",
+     "how_to_read": "Pick the smoothest square (no gaps, no ridges). Your new flow ratio is your current one plus the number printed on that square.",
+     "id": "flow_yolo_fine",
+     "name": "Flow ratio, YOLO (perfectionist)",
+     "params": [
+      {
+       "choices": [
+        {
+         "label": "Archimedean chords",
+         "value": "archimedeanchords"
+        },
+        {
+         "label": "Monotonic",
+         "value": "monotonic"
+        }
+       ],
+       "default": "archimedeanchords",
+       "help": "Orca's own default is Archimedean chords: its circles make over- and under-extrusion easy to see.",
+       "key": "top_surface_pattern",
+       "kind": "choice",
+       "label": "Top surface pattern",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "The finer one-print flow test: sixteen squares from -0.04 to +0.035 in 0.005 steps."
+    },
+    {
+     "available": true,
+     "group": "pressure_advance",
+     "how_to_read": "Find the height where the corners are sharpest without a gap or a bulge just after them. Measure it in mm from the bed: the value is the starting value plus that height times the step (the phone lists each band). The printer keeps the last value until it restarts or the next print sets its own.",
+     "id": "pressure_advance_tower",
+     "name": "Pressure advance tower",
+     "params": [
+      {
+       "default": 0.0,
+       "key": "start",
+       "kind": "number",
+       "label": "Starting value",
+       "max": 2.0,
+       "min": 0.0,
+       "step": 0.001,
+       "unit": ""
+      },
+      {
+       "default": 0.1,
+       "help": "0.1 suits a direct-drive extruder; Orca uses 1.0 for a Bowden tube.",
+       "key": "end",
+       "kind": "number",
+       "label": "Ending value",
+       "max": 2.0,
+       "min": 0.0,
+       "step": 0.001,
+       "unit": ""
+      },
+      {
+       "default": 0.002,
+       "key": "step",
+       "kind": "number",
+       "label": "Change per millimetre",
+       "max": 0.5,
+       "min": 0.0001,
+       "step": 0.001,
+       "unit": ""
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts small brim ears on the corners of this tower; turn them on if its corners lift.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "How much pressure advance this filament needs: the value rises by the step every millimetre of the tower."
+    },
+    {
+     "available": true,
+     "group": "speed",
+     "how_to_read": "Find the height where the wall first goes rough, thin or gappy. The limit is the starting flow plus that height in mm times the increase per millimetre; put a little less than that in the filament profile.",
+     "id": "max_volumetric_speed",
+     "name": "Max volumetric speed",
+     "params": [
+      {
+       "default": 5.0,
+       "key": "start",
+       "kind": "number",
+       "label": "Starting flow",
+       "max": 100.0,
+       "min": 0.5,
+       "step": 0.5,
+       "unit": "mm\u00b3/s"
+      },
+      {
+       "default": 20.0,
+       "key": "end",
+       "kind": "number",
+       "label": "Ending flow",
+       "max": 200.0,
+       "min": 1.0,
+       "step": 0.5,
+       "unit": "mm\u00b3/s"
+      },
+      {
+       "default": 0.5,
+       "key": "step",
+       "kind": "number",
+       "label": "Increase per millimetre",
+       "max": 10.0,
+       "min": 0.05,
+       "step": 0.05,
+       "unit": "mm\u00b3/s"
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts a 5 mm brim inside and outside this vase; turn it on if its thin wall comes loose.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "How much plastic per second the hot end can melt: the wall is printed faster the higher it goes."
+    },
+    {
+     "available": true,
+     "group": "speed",
+     "how_to_read": "Each 5 mm band is one speed (listed by the phone). Pick the fastest band whose walls are still smooth, and keep outer wall speeds out of the bands that ripple.",
+     "id": "vfa",
+     "name": "Vertical fine artifacts (VFA)",
+     "params": [
+      {
+       "default": 40.0,
+       "key": "start",
+       "kind": "number",
+       "label": "Starting speed",
+       "max": 1000.0,
+       "min": 5.0,
+       "step": 5,
+       "unit": "mm/s"
+      },
+      {
+       "default": 200.0,
+       "key": "end",
+       "kind": "number",
+       "label": "Ending speed",
+       "max": 1000.0,
+       "min": 10.0,
+       "step": 5,
+       "unit": "mm/s"
+      },
+      {
+       "default": 10.0,
+       "key": "step",
+       "kind": "number",
+       "label": "Increase per 5 mm band",
+       "max": 200.0,
+       "min": 1.0,
+       "step": 1,
+       "unit": "mm/s"
+      },
+      {
+       "default": false,
+       "help": "Off unless you turn it on. Orca puts a 3 mm brim on this vase; turn it on if it comes loose.",
+       "key": "brim",
+       "kind": "bool",
+       "label": "Brim",
+       "unit": ""
+      }
+     ],
+     "what_it_tells_you": "Which wall speeds make fine vertical ripples on this printer: the wall gets faster every 5 mm."
+    }
+   ]
+  },
+  "status": 200
+ },
+ "presets": {
+  "filament": [
+   {
+    "compatible": "yes",
+    "name": "Acme PLA",
+    "vendor": "Acme"
+   },
+   {
+    "compatible": "yes",
+    "name": "Generic PLA",
+    "vendor": "OrcaFilamentLibrary"
+   }
+  ],
+  "machine": [
+   {
+    "name": "Acme A1 (0.4 nozzle)",
+    "nozzle_diameter": null,
+    "printer_variant": "0.4",
+    "vendor": "Acme"
+   }
+  ],
+  "matched_models": [
+   {
+    "model": "Acme A1",
+    "vendor": "Acme"
+   }
+  ],
+  "printer": "acme-a1",
+  "process": [
+   {
+    "compatible": "yes",
+    "name": "0.20 Standard @A1",
+    "vendor": "Acme"
+   },
+   {
+    "compatible": "unverified",
+    "name": "0.20 Cond",
+    "vendor": "Acme"
+   }
+  ]
+ },
+ "printers": [
+  {
+   "alerts": [],
+   "brand": "Acme",
+   "cameras": [],
+   "capabilities": [
+    "status",
+    "start"
+   ],
+   "colour": "#888888",
+   "family": "moonraker",
+   "id": "acme-a1",
+   "job": null,
+   "materials": [],
+   "model": "A1",
+   "name": "Acme A1",
+   "online": true,
+   "shape": "corexy_enclosed",
+   "state": "idle",
+   "temps": {
+    "bed": {
+     "current": 0.0,
+     "target": 0.0
+    },
+    "chamber": null,
+    "nozzles": []
+   },
+   "tier": "full"
+  },
+  {
+   "alerts": [],
+   "brand": "Nobody",
+   "cameras": [],
+   "capabilities": [
+    "status",
+    "start"
+   ],
+   "colour": "#888888",
+   "family": "moonraker",
+   "id": "mystery",
+   "job": null,
+   "materials": [],
+   "model": "Nothing 9000",
+   "name": "Garage Printer",
+   "online": true,
+   "shape": "corexy_enclosed",
+   "state": "idle",
+   "temps": {
+    "bed": {
+     "current": 0.0,
+     "target": 0.0
+    },
+    "chamber": null,
+    "nozzles": []
+   },
+   "tier": "full"
+  }
+ ],
+ "queue_add_ok": {
+  "body": {
+   "adapt_job": null,
+   "added_at": "2025-04-05T04:20:38Z",
+   "id": "01M5P27A6R7KAQDPD7ZBEV11NY",
+   "kind": "file",
+   "name": "Temperature tower",
+   "prepared_for": {
+    "brand": "Acme",
+    "model": "A1",
+    "name": "Acme A1",
+    "printer_id": "acme-a1"
+   },
+   "problem": null,
+   "queue_id": "01M5P27A6QQVM2K278ZPXE9K1H",
+   "size_bytes": 51366,
+   "startable": true,
+   "target_printer": null,
+   "transfer": null
+  },
+  "status": 201
+ },
+ "refused_bad_step": {
+  "body": {
+   "fix": "",
+   "reason": "Hottest (bottom block) must be a multiple of 5 \u00b0C, because that is how the model is labelled."
+  },
+  "status": 422
+ },
+ "refused_no_printer": {
+  "body": {
+   "fix": "Pass printer, or machine and process.",
+   "reason": "Say which printer this calibration is for."
+  },
+  "status": 422
+ },
+ "refused_not_offered": {
+  "body": {
+   "fix": "",
+   "reason": "Retraction tower is not offered. Orca changes the retraction length inside its own G-code writer at every layer. Retraction length is not a setting a height range can carry, and doing it with firmware retraction needs a section in the printer's own configuration that the hub cannot check without contacting the printer."
+  },
+  "status": 422
+ },
+ "refused_unknown_test": {
+  "body": {
+   "fix": "Use one of: temperature_tower, flow_pass1, flow_pass2, flow_yolo, flow_yolo_fine, pressure_advance_tower, max_volumetric_speed, vfa, pressure_advance_line, pressure_advance_pattern, retraction_tower, input_shaping, cornering.",
+   "reason": "There is no calibration called nope."
+  },
+  "status": 404
+ },
+ "started": {
+  "has_plan": false,
+  "job_id": "c8b37ca86a68",
+  "phase": "candidate",
+  "progress": {
+   "elapsed_s": 0.0,
+   "message": "",
+   "percent": null,
+   "stage": "queued"
+  },
+  "request": {
+   "bed_plate": null,
+   "calibration": {
+    "bands": [
+     {
+      "from_mm": 0.0,
+      "gcode": "M104 S230",
+      "to_mm": 10.0,
+      "unit": "\u00b0C",
+      "value": 230
+     },
+     {
+      "from_mm": 10.0,
+      "gcode": "M104 S225",
+      "to_mm": 20.0,
+      "unit": "\u00b0C",
+      "value": 225
+     },
+     {
+      "from_mm": 20.0,
+      "gcode": "M104 S220",
+      "to_mm": 30.0,
+      "unit": "\u00b0C",
+      "value": 220
+     },
+     {
+      "from_mm": 30.0,
+      "gcode": "M104 S215",
+      "to_mm": 40.0,
+      "unit": "\u00b0C",
+      "value": 215
+     },
+     {
+      "from_mm": 40.0,
+      "gcode": "M104 S210",
+      "to_mm": 50.0,
+      "unit": "\u00b0C",
+      "value": 210
+     },
+     {
+      "from_mm": 50.0,
+      "gcode": "M104 S205",
+      "to_mm": 60.0,
+      "unit": "\u00b0C",
+      "value": 205
+     },
+     {
+      "from_mm": 60.0,
+      "gcode": "M104 S200",
+      "to_mm": 70.0,
+      "unit": "\u00b0C",
+      "value": 200
+     }
+    ],
+    "first_layer_height": 0.2,
+    "height_mm": 70.0,
+    "how_to_read": "Each block is labelled with its temperature. Pick the block with the cleanest overhangs, the least stringing and the best bridge; that is the temperature to put in the filament profile.",
+    "layer_height": 0.2,
+    "model": "temperature_tower/temperature_tower.drc",
+    "name": "Temperature tower",
+    "notes": [],
+    "params": {
+     "brim": false,
+     "end": 200,
+     "start": 230
+    },
+    "per_object": {},
+    "test": "temperature_tower"
+   },
+   "filament": [
+    "Acme PLA"
+   ],
+   "locks": [],
+   "machine": "Acme A1 (0.4 nozzle)",
+   "model": "temperature_tower.drc",
+   "overrides": {
+    "enable_wrapping_detection": 0,
+    "initial_layer_print_height": 0.2,
+    "layer_height": 0.2,
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 230,
+    "resonance_avoidance": 0
+   },
+   "process": "0.20 Standard @A1"
+  },
+  "state": "queued",
+  "warnings": [
+   "I could not read which nozzle Acme A1 has fitted and this file does not say which it was made for, so I assumed 0.4mm. If that is wrong, tell me the nozzle and I will use the right profile."
+  ]
+ }
+}

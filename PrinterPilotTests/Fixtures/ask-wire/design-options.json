@@ -1,0 +1,537 @@
+{
+ "ai": {
+  "dropped": [],
+  "notes": [],
+  "otherwise": "If none of them is close, what should I do differently?",
+  "question": "Is any of these close enough to start from? Tell me which one and what to change.",
+  "questions": [
+   "How thick are the sticky notes?"
+  ],
+  "rounds": 1,
+  "route": "generated_options",
+  "spread": {
+   "axes": [
+    "span",
+    "aspect",
+    "slenderness",
+    "bulk",
+    "pieces",
+    "shape_factor"
+   ],
+   "closest": {
+    "a": 1,
+    "b": 2,
+    "distance": 0.3568
+   },
+   "mean": 0.4205,
+   "near_identical_below": 0.08,
+   "pairs": [
+    {
+     "a": 1,
+     "b": 2,
+     "distance": 0.3568
+    },
+    {
+     "a": 1,
+     "b": 3,
+     "distance": 0.391
+    },
+    {
+     "a": 2,
+     "b": 3,
+     "distance": 0.5138
+    }
+   ]
+  }
+ },
+ "bed": {
+  "depth_mm": 270.0,
+  "height_mm": 335.0,
+  "printer": "U1",
+  "width_mm": 270.0
+ },
+ "bed_note": null,
+ "created": false,
+ "created_at": "2025-09-01T04:08:58Z",
+ "kind": "generated",
+ "message": "Built and checked 3 different designs for that. Is any of these close enough to start from? Tell me which one and what to change.",
+ "notes": [],
+ "option_set": "os-c31d893dc7",
+ "options": [
+  {
+   "approach": "One way.",
+   "checks": [
+    {
+     "check": "solid",
+     "measurement": {},
+     "sentence": "The shape is a sound solid.",
+     "status": "pass"
+    },
+    {
+     "check": "one_piece",
+     "measurement": {},
+     "sentence": "It is one piece.",
+     "status": "pass"
+    },
+    {
+     "check": "watertight",
+     "measurement": {
+      "triangles": 12
+     },
+     "sentence": "The surface is sealed, with no holes or doubled edges.",
+     "status": "pass"
+    },
+    {
+     "check": "bed",
+     "measurement": {
+      "bed_mm": [
+       270.0,
+       270.0,
+       335.0
+      ],
+      "part_mm": [
+       60.0,
+       40.0,
+       6.0
+      ],
+      "spare_mm": 210.0
+     },
+     "sentence": "It is 60 x 40 x 6 mm and fits the U1's 270 x 270 mm bed.",
+     "status": "pass"
+    },
+    {
+     "check": "walls",
+     "measurement": {
+      "fail_below_mm": 0.4,
+      "one_line_below_mm": 0.8,
+      "thin_area_mm2": 0.0,
+      "thinnest_mm": 5.0,
+      "warn_below_mm": 1.2
+     },
+     "sentence": "Every wall is at least 1.2 mm thick.",
+     "status": "pass"
+    },
+    {
+     "check": "base",
+     "measurement": {
+      "base_area_mm2": 2400.0
+     },
+     "sentence": "2400 mm\u00b2 sits flat on the bed.",
+     "status": "pass"
+    },
+    {
+     "check": "overhang",
+     "measurement": {},
+     "sentence": "Nothing hangs out over empty space, so it needs no support material.",
+     "status": "pass"
+    }
+   ],
+   "dimensions_mm": [
+    60.0,
+    40.0,
+    6.0
+   ],
+   "measured": {
+    "aspect": 1.5,
+    "bulk": 14400.0,
+    "pieces": 1.0,
+    "shape_factor": 10.13700332595567,
+    "slenderness": 0.12247448713915891,
+    "span": 72.36021006050217
+   },
+   "metrics": {
+    "area_mm2": 6000.0,
+    "base_area_mm2": 2400.0,
+    "max_mm": [
+     30.0,
+     20.0,
+     6.0
+    ],
+    "mesh": {
+     "degenerate_triangles": 0,
+     "open_edges": 0,
+     "overshared_edges": 0,
+     "triangles": 12
+    },
+    "min_mm": [
+     -30.0,
+     -20.0,
+     0.0
+    ],
+    "overhang_area_mm2": 0,
+    "overhangs": [],
+    "size_mm": [
+     60.0,
+     40.0,
+     6.0
+    ],
+    "solids": 1,
+    "thin": {
+     "at": [
+      -30.0,
+      -6.7,
+      2.0
+     ],
+     "checked": true,
+     "edge_area_mm2": 0.0,
+     "edge_min_mm": 5.0,
+     "min_mm": 5.0,
+     "min_wall_mm": 1.2,
+     "samples": 12,
+     "thin_area_mm2": 0.0,
+     "wall_at": [
+      -30.0,
+      -6.7,
+      2.0
+     ],
+     "wall_min_mm": 5.0
+    },
+    "valid": true,
+    "volume_mm3": 14400.0
+   },
+   "n": 1,
+   "pieces": 1,
+   "print_time": {
+    "hours": null,
+    "seconds": null,
+    "sentence": "Not measured yet. Ask for the print time and the slicer will work it out for this design.",
+    "status": "unknown",
+    "within_limit": null
+   },
+   "ready": true,
+   "script": "from build123d import *\nresult = Box(60, 40, 6)\n",
+   "stamp": {
+    "font": {
+     "file": "Arial.ttf",
+     "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+    },
+    "kernel": "build123d",
+    "kernel_version": "0.13.0",
+    "ocp_version": "8.0.1.0",
+    "python": "3.11.14",
+    "schema_version": 1
+   },
+   "summary": "It should print well.",
+   "title": "Flat tray",
+   "volume_cm3": 14.4
+  },
+  {
+   "approach": "One way.",
+   "checks": [
+    {
+     "check": "solid",
+     "measurement": {},
+     "sentence": "The shape is a sound solid.",
+     "status": "pass"
+    },
+    {
+     "check": "one_piece",
+     "measurement": {},
+     "sentence": "It is one piece.",
+     "status": "pass"
+    },
+    {
+     "check": "watertight",
+     "measurement": {
+      "triangles": 12
+     },
+     "sentence": "The surface is sealed, with no holes or doubled edges.",
+     "status": "pass"
+    },
+    {
+     "check": "bed",
+     "measurement": {
+      "bed_mm": [
+       270.0,
+       270.0,
+       335.0
+      ],
+      "part_mm": [
+       20.0,
+       20.0,
+       70.0
+      ],
+      "spare_mm": 250.0
+     },
+     "sentence": "It is 20 x 20 x 70 mm and fits the U1's 270 x 270 mm bed.",
+     "status": "pass"
+    },
+    {
+     "check": "walls",
+     "measurement": {
+      "fail_below_mm": 0.4,
+      "one_line_below_mm": 0.8,
+      "thin_area_mm2": 0.0,
+      "thinnest_mm": 5.0,
+      "warn_below_mm": 1.2
+     },
+     "sentence": "Every wall is at least 1.2 mm thick.",
+     "status": "pass"
+    },
+    {
+     "check": "base",
+     "measurement": {
+      "base_area_mm2": 400.0
+     },
+     "sentence": "400 mm\u00b2 sits flat on the bed.",
+     "status": "pass"
+    },
+    {
+     "check": "overhang",
+     "measurement": {},
+     "sentence": "Nothing hangs out over empty space, so it needs no support material.",
+     "status": "pass"
+    }
+   ],
+   "dimensions_mm": [
+    20.0,
+    20.0,
+    70.0
+   ],
+   "measured": {
+    "aspect": 1.0,
+    "bulk": 28000.0,
+    "pieces": 1.0,
+    "shape_factor": 6.94077479285866,
+    "slenderness": 3.5,
+    "span": 75.49834435270749
+   },
+   "metrics": {
+    "area_mm2": 6400.0,
+    "base_area_mm2": 400.0,
+    "max_mm": [
+     10.0,
+     10.0,
+     70.0
+    ],
+    "mesh": {
+     "degenerate_triangles": 0,
+     "open_edges": 0,
+     "overshared_edges": 0,
+     "triangles": 12
+    },
+    "min_mm": [
+     -10.0,
+     -10.0,
+     0.0
+    ],
+    "overhang_area_mm2": 0,
+    "overhangs": [],
+    "size_mm": [
+     20.0,
+     20.0,
+     70.0
+    ],
+    "solids": 1,
+    "thin": {
+     "at": [
+      -10.0,
+      -3.3,
+      23.3
+     ],
+     "checked": true,
+     "edge_area_mm2": 0.0,
+     "edge_min_mm": 5.0,
+     "min_mm": 5.0,
+     "min_wall_mm": 1.2,
+     "samples": 12,
+     "thin_area_mm2": 0.0,
+     "wall_at": [
+      -10.0,
+      -3.3,
+      23.3
+     ],
+     "wall_min_mm": 5.0
+    },
+    "valid": true,
+    "volume_mm3": 28000.0
+   },
+   "n": 2,
+   "pieces": 1,
+   "print_time": {
+    "hours": null,
+    "seconds": null,
+    "sentence": "Not measured yet. Ask for the print time and the slicer will work it out for this design.",
+    "status": "unknown",
+    "within_limit": null
+   },
+   "ready": true,
+   "script": "from build123d import *\nresult = Box(20, 20, 70)\n",
+   "stamp": {
+    "font": {
+     "file": "Arial.ttf",
+     "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+    },
+    "kernel": "build123d",
+    "kernel_version": "0.13.0",
+    "ocp_version": "8.0.1.0",
+    "python": "3.11.14",
+    "schema_version": 1
+   },
+   "summary": "It should print well.",
+   "title": "Upright tower",
+   "volume_cm3": 28.0
+  },
+  {
+   "approach": "One way.",
+   "checks": [
+    {
+     "check": "solid",
+     "measurement": {},
+     "sentence": "The shape is a sound solid.",
+     "status": "pass"
+    },
+    {
+     "check": "one_piece",
+     "measurement": {
+      "pieces": 2
+     },
+     "sentence": "It is 2 separate pieces, as designed.",
+     "status": "pass"
+    },
+    {
+     "check": "watertight",
+     "measurement": {
+      "triangles": 24
+     },
+     "sentence": "The surface is sealed, with no holes or doubled edges.",
+     "status": "pass"
+    },
+    {
+     "check": "bed",
+     "measurement": {
+      "bed_mm": [
+       270.0,
+       270.0,
+       335.0
+      ],
+      "part_mm": [
+       60.0,
+       20.0,
+       10.0
+      ],
+      "spare_mm": 210.0
+     },
+     "sentence": "It is 60 x 20 x 10 mm and fits the U1's 270 x 270 mm bed.",
+     "status": "pass"
+    },
+    {
+     "check": "walls",
+     "measurement": {
+      "fail_below_mm": 0.4,
+      "one_line_below_mm": 0.8,
+      "thin_area_mm2": 0.0,
+      "thinnest_mm": 5.0,
+      "warn_below_mm": 1.2
+     },
+     "sentence": "Every wall is at least 1.2 mm thick.",
+     "status": "pass"
+    },
+    {
+     "check": "base",
+     "measurement": {
+      "base_area_mm2": 800.0
+     },
+     "sentence": "800 mm\u00b2 sits flat on the bed.",
+     "status": "pass"
+    },
+    {
+     "check": "overhang",
+     "measurement": {},
+     "sentence": "Nothing hangs out over empty space, so it needs no support material.",
+     "status": "pass"
+    }
+   ],
+   "dimensions_mm": [
+    60.0,
+    20.0,
+    10.0
+   ],
+   "measured": {
+    "aspect": 3.0,
+    "bulk": 8000.0,
+    "pieces": 2.0,
+    "shape_factor": 8.000000000000002,
+    "slenderness": 0.28867513459481287,
+    "span": 64.03124237432849
+   },
+   "metrics": {
+    "area_mm2": 3200.0,
+    "base_area_mm2": 800.0,
+    "max_mm": [
+     30.0,
+     10.0,
+     10.0
+    ],
+    "mesh": {
+     "degenerate_triangles": 0,
+     "open_edges": 0,
+     "overshared_edges": 0,
+     "triangles": 24
+    },
+    "min_mm": [
+     -30.0,
+     -10.0,
+     0.0
+    ],
+    "overhang_area_mm2": 0,
+    "overhangs": [],
+    "size_mm": [
+     60.0,
+     20.0,
+     10.0
+    ],
+    "solids": 2,
+    "thin": {
+     "at": [
+      -30.0,
+      -3.3,
+      3.3
+     ],
+     "checked": true,
+     "edge_area_mm2": 0.0,
+     "edge_min_mm": 5.0,
+     "min_mm": 5.0,
+     "min_wall_mm": 1.2,
+     "samples": 24,
+     "thin_area_mm2": 0.0,
+     "wall_at": [
+      -30.0,
+      -3.3,
+      3.3
+     ],
+     "wall_min_mm": 5.0
+    },
+    "valid": true,
+    "volume_mm3": 8000.0
+   },
+   "n": 3,
+   "pieces": 2,
+   "print_time": {
+    "hours": null,
+    "seconds": null,
+    "sentence": "Not measured yet. Ask for the print time and the slicer will work it out for this design.",
+    "status": "unknown",
+    "within_limit": null
+   },
+   "ready": true,
+   "script": "from build123d import *\nresult = [Box(20, 20, 10), Pos(40, 0, 0) * Box(20, 20, 10)]\n",
+   "stamp": {
+    "font": {
+     "file": "Arial.ttf",
+     "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+    },
+    "kernel": "build123d",
+    "kernel_version": "0.13.0",
+    "ocp_version": "8.0.1.0",
+    "python": "3.11.14",
+    "schema_version": 1
+   },
+   "summary": "It should print well.",
+   "title": "Two blocks",
+   "volume_cm3": 8.0
+  }
+ ],
+ "printer": "u1",
+ "request": "a desk tidy"
+}

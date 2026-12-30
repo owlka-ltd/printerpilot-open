@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "_about": "What each printer will and will not accept, as DATA, for the check that runs when a file is sliced (limits.py). A value is here only with the source it came from. A printer or a field that is not listed is UNKNOWN, and the check says nothing about it rather than guessing. 'machine' means the printer's own configuration read over Moonraker (tests/fixtures/real_printer_capabilities.json, captured 2026-10-04 from the user's real printers); 'spec' means the maker's published specification; 'owner' means the user's own recorded observation. 'machine' and 'spec' values are hardware limits and can STOP a slice. An 'owner' value is an observation nobody has traced to a cause, so it can only WARN: a wrong 'will not print' is the one thing that gets a check switched off.",
+  "models": {
+    "sovol/sv08-max": {
+      "name": "Sovol SV08 Max",
+      "aliases": ["sovolsv08max"],
+      "bed_temp_max_c": {"value": 110, "basis": "machine", "source": "heater_bed.max_temp 110, captured 2026-10-04"},
+      "nozzle_temp_max_c": {"value": 310, "basis": "machine", "source": "extruder.max_temp 310, captured 2026-10-04"},
+      "z_hard_floor_mm": {"value": -10.0, "basis": "machine", "source": "stepper_z.position_min -10, captured 2026-10-04"},
+      "z_negative_ok": {"value": false, "basis": "owner", "source": "From use: Bambu accepts a negative Z, other printers abort. NOT reproduced from this printer's own configuration, which allows down to -10 mm; kept as a warning, never a stop."},
+      "chamber_heater": {"value": true, "basis": "machine", "source": "M141 and M191 are in the printer's command list, captured 2026-10-04"},
+      "default_bed_plate": {"value": "High Temp Plate", "basis": "owner", "source": "22 of 22 G-code files the user sliced for this printer (~/Documents/PrinterPilot, read 2026-10-19) carry curr_bed_type = High Temp Plate: 21 at a 65 C first layer, 1 at 55 C. Orca's CLI ignores this and slices for Cool Plate at 35 C unless told, which is the 2026-09-12 print that did not stick."}
+    },
+    "snapmaker/u1": {
+      "name": "Snapmaker U1",
+      "aliases": ["snapmakeru1"],
+      "bed_temp_max_c": {"value": 100, "basis": "machine", "source": "heater_bed.max_temp 100, captured 2026-10-04"},
+      "nozzle_temp_max_c": {"value": 300, "basis": "machine", "source": "extruder.max_temp 300 on all four tools, captured 2026-10-04"},
+      "z_hard_floor_mm": {"value": -6.0, "basis": "machine", "source": "stepper_z.position_min -6, captured 2026-10-04"},
+      "z_negative_ok": {"value": false, "basis": "owner", "source": "From use: Bambu accepts a negative Z, other printers abort. NOT reproduced from this printer's own configuration, which allows down to -6 mm; kept as a warning, never a stop."},
+      "chamber_heater": {"value": false, "basis": "machine", "source": "neither M141 nor M191 is in the printer's command list, captured 2026-10-04"},
+      "default_bed_plate": {"value": "Textured PEI Plate", "basis": "owner", "source": "15 of 18 G-code files the user sliced for this printer (13 at 65 C, 2 at 55 C, read 2026-10-19) carry curr_bed_type = Textured PEI Plate, and Snapmaker's own U1 machine profile states default_bed_type = Textured PEI Plate. The other 3 were High Temp Plate (2) and Cool Plate (1)."},
+      "pla_bed_temp_c": {"value": 65, "basis": "owner", "source": "13 of the 15 Textured PEI Plate files the user sliced for this printer heat the bed to 65 C under PLA (the other 2 at 55 C, read 2026-10-19). OrcaSlicer 2.4.2's bundled Snapmaker PLA @U1 states NO Textured PEI temperature (0), which is a cold bed; since 2026-10-24 nothing prints with the bed under 50 C, so PLA on this printer would otherwise be refused outright."}
+    },
+    "bambu-lab/a1": {
+      "name": "Bambu A1",
+      "aliases": ["bambulaba1"],
+      "bed_temp_max_c": {"value": 100, "basis": "spec", "source": "Bambu Lab A1 specification: heatbed up to 100 C"},
+      "nozzle_temp_max_c": {"value": 300, "basis": "spec", "source": "Bambu Lab A1 specification: hotend up to 300 C"},
+      "z_negative_ok": {"value": true, "basis": "owner", "source": "From use: Bambu accepts a -1 Z offset. How far below that it goes is not known, so there is no hard floor."},
+      "chamber_heater": {"value": false, "basis": "spec", "source": "The A1 is an open-frame printer with no chamber heater; Orca's own A1 profile has support_chamber_temp_control off"},
+      "default_bed_plate": {"value": "Textured PEI Plate", "basis": "owner", "source": "The A1 file in the user's PrinterPilot folder (bambu_plate_cute_macaroon_no_key_plate_1.gcode.3mf, read 2026-10-19) carries curr_bed_type = Textured PEI Plate at a 65 C first layer, as does the A1 Benchy cited in drivers/bambu_3mf.py. Two files; no larger history exists for this printer."}
+    },
+    "bambu-lab/h3c": {
+      "name": "Bambu H3C",
+      "aliases": ["bambulabh3c"],
+      "bed_temp_max_c": {"value": 120, "basis": "spec", "source": "Bambu Lab H3C launch post (blog.bambulab.com, 2026-11-03): bed up to 120 C; Bambu Studio 02.09.01.70 resources/printers/N10.json bed_temp_range [0, 120]"},
+      "nozzle_temp_max_c": {"value": 350, "basis": "spec", "source": "Bambu Lab H3C launch post (2026-11-03): nozzle up to 350 C per tool; Bambu Studio resources/printers/N10.json nozzle_temp_range [0, 350]"},
+      "chamber_heater": {"value": true, "basis": "spec", "source": "Bambu Lab H3C launch post (2026-11-03): active chamber heating up to 65 C; Bambu Studio N10.json support_chamber_temp_edit_range [0, 65]"},
+      "chamber_temp_max_c": {"value": 65, "basis": "spec", "source": "Bambu Studio resources/printers/N10.json support_chamber_temp_edit_range [0, 65], and the launch post"},
+      "default_bed_plate": {"value": "Textured PEI Plate", "basis": "spec", "source": "Bambu Studio 02.09.01.70 BBL/machine/Bambu Lab H3C.json: default_bed_type Textured PEI Plate, and not_support_bed_type lists Cool Plate (so Orca's 35 C Cool Plate default cannot be the H3C's plate)"}
+    }
+  }
+}

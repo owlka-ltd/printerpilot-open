@@ -1,0 +1,12 @@
+{
+ "hidden": [
+  {
+   "option": "api_key",
+   "where": "[spoolman]"
+  }
+ ],
+ "note": "I hid the value of 1 setting that look like passwords or keys: api_key [spoolman]. Everything else is shown as it is. Ask to include them if you want to see them.",
+ "path": "printer.cfg",
+ "redacted": 1,
+ "text": "[mcu]\nserial: /dev/x\n\n[spoolman]\napi_key: [hidden]\n\n[gcode_macro hi]\ngcode:\n  M117 hi"
+}

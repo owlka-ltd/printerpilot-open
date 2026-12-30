@@ -1,0 +1,140 @@
+{
+ "ai": null,
+ "bed": {
+  "depth_mm": 270.0,
+  "height_mm": 335.0,
+  "printer": "U1",
+  "width_mm": 270.0
+ },
+ "changed": true,
+ "checks": [
+  {
+   "check": "solid",
+   "measurement": {},
+   "sentence": "The shape is a sound solid.",
+   "status": "pass"
+  },
+  {
+   "check": "one_piece",
+   "measurement": {},
+   "sentence": "It is one piece.",
+   "status": "pass"
+  },
+  {
+   "check": "watertight",
+   "measurement": {
+    "triangles": 1004
+   },
+   "sentence": "The surface is sealed, with no holes or doubled edges.",
+   "status": "pass"
+  },
+  {
+   "check": "bed",
+   "measurement": {
+    "bed_mm": [
+     270.0,
+     270.0,
+     335.0
+    ],
+    "part_mm": [
+     90.0,
+     90.0,
+     6.0
+    ],
+    "spare_mm": 180.0
+   },
+   "sentence": "It is 90 x 90 x 6 mm and fits the U1's 270 x 270 mm bed.",
+   "status": "pass"
+  },
+  {
+   "check": "walls",
+   "measurement": {
+    "fail_below_mm": 0.4,
+    "one_line_below_mm": 0.8,
+    "thin_area_mm2": 0.0,
+    "thinnest_mm": 2.393,
+    "warn_below_mm": 1.2
+   },
+   "sentence": "Every wall is at least 1.2 mm thick.",
+   "status": "pass"
+  },
+  {
+   "check": "base",
+   "measurement": {
+    "base_area_mm2": 6361.73
+   },
+   "sentence": "6361.7 mm\u00b2 sits flat on the bed.",
+   "status": "pass"
+  },
+  {
+   "check": "overhang",
+   "measurement": {},
+   "sentence": "Nothing hangs out over empty space, so it needs no support material.",
+   "status": "pass"
+  }
+ ],
+ "created_at": "2025-08-18T04:09:21Z",
+ "design": "coaster-33a471",
+ "dimensions_mm": [
+  90.0,
+  90.0,
+  6.0
+ ],
+ "files": {
+  "3mf": "/v1/cad/designs/coaster-33a471/revisions/01M4540ZRSM7GCMCRT6FAM6NTF/export?format=3mf",
+  "glb": "/v1/cad/designs/coaster-33a471/revisions/01M4540ZRSM7GCMCRT6FAM6NTF/export?format=glb",
+  "step": "/v1/cad/designs/coaster-33a471/revisions/01M4540ZRSM7GCMCRT6FAM6NTF/export?format=step",
+  "stl": "/v1/cad/designs/coaster-33a471/revisions/01M4540ZRSM7GCMCRT6FAM6NTF/export?format=stl"
+ },
+ "intent": "Went back to an earlier version.",
+ "is_head": true,
+ "name": "Coaster",
+ "notes": [],
+ "parent": "01M4540ZN8TKD6NJSEX2B5W578",
+ "part": {
+  "name": "Coaster",
+  "ops": [
+   {
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "id": "body",
+    "kind": "coaster",
+    "mode": "add",
+    "op": "shape",
+    "params": {
+     "diameter": 90.0,
+     "rim_height": 2.0,
+     "rim_width": 2.4,
+     "sides": 0,
+     "thickness": 4.0
+    },
+    "rotate_z": 0.0
+   }
+  ],
+  "schema": 1
+ },
+ "previous": "01M4540ZN8TKD6NJSEX2B5W578",
+ "printer": "u1",
+ "ready": true,
+ "revision": "01M4540ZRSM7GCMCRT6FAM6NTF",
+ "seq": 3,
+ "source": "customer",
+ "stamp": {
+  "created_at": "2025-08-18T04:09:21Z",
+  "font": {
+   "file": "Arial.ttf",
+   "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+  },
+  "kernel": "build123d",
+  "kernel_version": "0.13.0",
+  "ocp_version": "8.0.1.0",
+  "python": "3.11.14",
+  "schema_version": 1
+ },
+ "summary": "It should print well.",
+ "variables": [],
+ "volume_cm3": 26.77
+}

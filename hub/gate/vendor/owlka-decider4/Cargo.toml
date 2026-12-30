@@ -1,0 +1,12 @@
+[package]
+name = "owlka-decider4"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "THE FOUR-QUESTION DECIDER. Cards iff irreversible AND not read-only AND dangerous in ordinary use AND unauthorised. Default is ALLOW. No pattern list: an unrecognised command is not thereby dangerous."
+
+[dependencies]
+owlka-approval-contract = { path = "../owlka-approval-contract" }
+owlka-vocab = { path = "../owlka-vocab" }
+owlka-spawn = { path = "../owlka-spawn" }

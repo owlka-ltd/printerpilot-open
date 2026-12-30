@@ -1,0 +1,104 @@
+{
+ "curated": false,
+ "index": {
+  "items": 7,
+  "sources": [
+   "printables"
+  ],
+  "stale": false,
+  "updated_at": "2026-10-13T10:00:00+00:00"
+ },
+ "keyword": true,
+ "picks": [
+  {
+   "category": "Home / Desk",
+   "designer": "dan",
+   "downloads": 100,
+   "id": "printables:5",
+   "likes": 10,
+   "listed_for": "",
+   "listed_hours": null,
+   "profiles": [],
+   "site": "printables",
+   "summary": "Dragon wrapped around your phone",
+   "thumb_url": "https://media.printables.com/5.jpg",
+   "time_note": "No print time listed. It is known once sliced for your printer.",
+   "title": "Dragon Phone Stand",
+   "url": "https://www.printables.com/model/5-x"
+  },
+  {
+   "category": "Toys & Games / Other Toys & Games",
+   "designer": "alice",
+   "downloads": 16000,
+   "id": "printables:1",
+   "likes": 10,
+   "listed_for": "",
+   "listed_hours": null,
+   "profiles": [],
+   "site": "printables",
+   "summary": "Print in place articulated dragon",
+   "thumb_url": "https://media.printables.com/1.jpg",
+   "time_note": "No print time listed. It is known once sliced for your printer.",
+   "title": "Flexi Dragon",
+   "url": "https://www.printables.com/model/1-x"
+  },
+  {
+   "category": "Home / Boxes",
+   "designer": "bob",
+   "downloads": 100,
+   "id": "printables:3",
+   "likes": 10,
+   "listed_for": "",
+   "listed_hours": null,
+   "profiles": [],
+   "site": "printables",
+   "summary": "A box shaped like a dragon egg",
+   "thumb_url": "https://media.printables.com/3.jpg",
+   "time_note": "No print time listed. It is known once sliced for your printer.",
+   "title": "Dragon Egg Box",
+   "url": "https://www.printables.com/model/3-x"
+  },
+  {
+   "category": "Toys & Games / Other Toys & Games",
+   "designer": "alice",
+   "downloads": 900,
+   "id": "printables:2",
+   "likes": 10,
+   "listed_for": "",
+   "listed_hours": null,
+   "profiles": [],
+   "site": "printables",
+   "summary": "Smaller print in place dragon",
+   "thumb_url": "https://media.printables.com/2.jpg",
+   "time_note": "No print time listed. It is known once sliced for your printer.",
+   "title": "Flexi Dragon Mini",
+   "url": "https://www.printables.com/model/2-x"
+  },
+  {
+   "category": "Art / Sculptures",
+   "designer": "cara",
+   "downloads": 100,
+   "id": "printables:4",
+   "likes": 10,
+   "listed_for": "",
+   "listed_hours": null,
+   "profiles": [],
+   "site": "printables",
+   "summary": "Static low poly dragon head for the shelf",
+   "thumb_url": "https://media.printables.com/4.jpg",
+   "time_note": "No print time listed. It is known once sliced for your printer.",
+   "title": "Low Poly Dragon Bust",
+   "url": "https://www.printables.com/model/4-x"
+  }
+ ],
+ "reason": "No AI is set up on this hub, so I cannot work that out from a description.",
+ "searched": [
+  "printables"
+ ],
+ "stage": 1,
+ "terms": [
+  "bendy",
+  "dragon",
+  "desk"
+ ]
+}

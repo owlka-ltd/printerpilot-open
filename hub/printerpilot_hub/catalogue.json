@@ -1,0 +1,1915 @@
+{
+ "version": 1,
+ "brands": [
+  {
+   "id": "bambu",
+   "name": "Bambu Lab",
+   "models": [
+    {
+     "id": "x1-carbon",
+     "name": "X1 Carbon",
+     "family": "bambu",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      256.0,
+      256.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab X1 Carbon 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "x1",
+     "name": "X1",
+     "family": "bambu",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      256.0,
+      256.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab X1 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "x1e",
+     "name": "X1E",
+     "family": "bambu",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      256.0,
+      256.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab X1E 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "p1p",
+     "name": "P1P",
+     "family": "bambu",
+     "shape": "corexy_open",
+     "bed_mm": [
+      256.0,
+      256.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab P1P 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "p1s",
+     "name": "P1S",
+     "family": "bambu",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      256.0,
+      256.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab P1S 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "p2s",
+     "name": "P2S",
+     "family": "bambu",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      256.0,
+      256.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab P2S 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "a1",
+     "name": "A1",
+     "family": "bambu",
+     "shape": "bedslinger",
+     "bed_mm": [
+      256.0,
+      256.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab A1 0.4 nozzle.json (printable_area)",
+     "tier_hint": "control",
+     "validated": true,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "a1-mini",
+     "name": "A1 mini",
+     "family": "bambu",
+     "shape": "bedslinger",
+     "bed_mm": [
+      180.0,
+      180.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab A1 mini 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "h2d",
+     "name": "H2D",
+     "family": "bambu",
+     "shape": "idex",
+     "bed_mm": [
+      350.0,
+      320.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab H2D 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Dual nozzle; camera is RTSP, which the hub does not read yet."
+    },
+    {
+     "id": "h2s",
+     "name": "H2S",
+     "family": "bambu",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      340.0,
+      320.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: BBL/machine/Bambu Lab H2S 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Camera is RTSP, which the hub does not read yet."
+    },
+    {
+     "id": "h2c",
+     "name": "H2C",
+     "family": "bambu",
+     "shape": "toolchanger",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Camera is RTSP, which the hub does not read yet."
+    },
+    {
+     "id": "h3c",
+     "name": "H3C",
+     "family": "bambu",
+     "slicer": {
+      "engine": "bambu_studio",
+      "machine_model": "Bambu Lab H3C",
+      "model_id": "N10",
+      "default_plate": "Textured PEI Plate",
+      "not_supported_plates": "Cool Plate;Smooth PEI Plate / High Temp Plate",
+      "source": "Bambu Studio 02.09.01.70 BBL/machine/Bambu Lab H3C.json (model_id, default_bed_type, not_support_bed_type). No OrcaSlicer has an H3C profile, so this printer is sliced by Bambu Studio's command line (slicer/bambu_cli.py)"
+     },
+     "shape": "toolchanger",
+     "bed_mm": [
+      330.0,
+      320.0
+     ],
+     "bed_source": "Bambu Studio 02.09.01.70 bundled machine profile: BBL/machine/Bambu Lab H3C 0.4 nozzle.json (printable_area); copy in tests/fixtures/bambu_studio_h3c_0.4_nozzle.json, as no OrcaSlicer ships an H3C yet. Height 325 mm; matches Bambu Lab's launch post, 2026-11-03",
+     "height_mm": 325.0,
+     "tier_hint": "watch",
+     "validated": false,
+     "awaiting_first_connection": true,
+     "fields": [
+      "host",
+      "serial",
+      "access_code"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Choose how you want to use this printer. Watch only keeps Bambu's own app and cloud working. Full control needs LAN Only mode, which signs the printer out of Bambu Handy and the Bambu cloud.",
+       "image_key": "bambu_choice"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network (WLAN), and switch on LAN Only Mode. Newer firmware also asks you to switch on Developer Mode in the same place.",
+       "image_key": "bambu_lan_mode"
+      },
+      {
+       "text": "On the same screen read the Access Code (8 characters). Enter it in the Access code box.",
+       "image_key": "bambu_access_code"
+      },
+      {
+       "text": "Find the serial number: Settings, then Device, or the sticker on the back of the printer. Enter it in the Serial box.",
+       "image_key": "bambu_serial"
+      },
+      {
+       "text": "Enter the printer's IP address (shown on the same Network screen) and tap Pair. We never ask for your Bambu account password.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Nine PrintTools (index 7, PrintTool 8, is the 2.85 mm TPU tool). Not yet seen by PrinterPilot: per-tool readings follow Bambu Studio's published format and are checked on the first real connection. Camera is RTSPS on port 322 and needs LAN Mode Liveview switched on."
+    }
+   ]
+  },
+  {
+   "id": "creality",
+   "name": "Creality",
+   "models": [
+    {
+     "id": "k1",
+     "name": "K1",
+     "family": "creality",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      220.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Creality/machine/Creality K1 (0.4 nozzle).json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi and that it runs Creality OS (K1, K2, Ender-3 V3 and Hi do).",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "creality_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "k1c",
+     "name": "K1C",
+     "family": "creality",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      220.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Creality/machine/Creality K1C 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi and that it runs Creality OS (K1, K2, Ender-3 V3 and Hi do).",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "creality_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "k1-max",
+     "name": "K1 Max",
+     "family": "creality",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      300.0,
+      300.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Creality/machine/Creality K1 Max (0.4 nozzle).json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi and that it runs Creality OS (K1, K2, Ender-3 V3 and Hi do).",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "creality_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "k2-plus",
+     "name": "K2 Plus",
+     "family": "creality",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      350.0,
+      350.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Creality/machine/Creality K2 Plus 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi and that it runs Creality OS (K1, K2, Ender-3 V3 and Hi do).",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "creality_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "name": "K2",
+     "family": "creality",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      260.0,
+      260.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Creality/machine/Creality K2 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi and that it runs Creality OS (K1, K2, Ender-3 V3 and Hi do).",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "creality_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "ender-3-v3",
+     "name": "Ender-3 V3",
+     "family": "creality",
+     "shape": "bedslinger",
+     "bed_mm": [
+      220.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Creality/machine/Creality Ender-3 V3 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi and that it runs Creality OS (K1, K2, Ender-3 V3 and Hi do).",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "creality_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "ender-3-v3-ke",
+     "name": "Ender-3 V3 KE",
+     "family": "creality",
+     "shape": "bedslinger",
+     "bed_mm": [
+      220.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Creality/machine/Creality Ender-3 V3 KE 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi and that it runs Creality OS (K1, K2, Ender-3 V3 and Hi do).",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "creality_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "hi",
+     "name": "Hi",
+     "family": "creality",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      260.0,
+      260.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Creality/machine/Creality Hi 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi and that it runs Creality OS (K1, K2, Ender-3 V3 and Hi do).",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "creality_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elegoo",
+   "name": "Elegoo",
+   "models": [
+    {
+     "id": "centauri-carbon",
+     "name": "Centauri Carbon",
+     "family": "elegoo",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      256.0,
+      256.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Elegoo/machine/ECC/Elegoo Centauri Carbon 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "elegoo_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair. Elegoo printers allow only a few connections, so the hub shares one with the app.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "neptune-4",
+     "name": "Neptune 4",
+     "family": "moonraker",
+     "shape": "bedslinger",
+     "bed_mm": [
+      230.0,
+      230.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Elegoo/machine/EN4SERIES/Elegoo Neptune 4 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Ships with Klipper and Moonraker."
+    },
+    {
+     "id": "neptune-4-pro",
+     "name": "Neptune 4 Pro",
+     "family": "moonraker",
+     "shape": "bedslinger",
+     "bed_mm": [
+      230.0,
+      230.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Elegoo/machine/EN4SERIES/Elegoo Neptune 4 Pro 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Ships with Klipper and Moonraker."
+    },
+    {
+     "id": "saturn-4-ultra",
+     "name": "Saturn 4 Ultra",
+     "family": "elegoo",
+     "shape": "resin",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "elegoo_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair. Elegoo printers allow only a few connections, so the hub shares one with the app.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "mars-5-ultra",
+     "name": "Mars 5 Ultra",
+     "family": "elegoo",
+     "shape": "resin",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "elegoo_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair. Elegoo printers allow only a few connections, so the hub shares one with the app.",
+       "image_key": "enter_host"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sovol",
+   "name": "Sovol",
+   "models": [
+    {
+     "id": "sv06",
+     "name": "SV06",
+     "family": "moonraker",
+     "shape": "bedslinger",
+     "bed_mm": [
+      220.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Sovol/machine/Sovol SV06 0.4 High-Speed nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Needs a Klipper build with Moonraker."
+    },
+    {
+     "id": "sv07",
+     "name": "SV07",
+     "family": "moonraker",
+     "shape": "bedslinger",
+     "bed_mm": [
+      220.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Sovol/machine/Sovol SV07 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "sv08",
+     "name": "SV08",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      350.0,
+      350.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Sovol/machine/Sovol SV08 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "sv08-max",
+     "name": "SV08 Max",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      500.0,
+      500.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Sovol/machine/Sovol SV08 MAX 0.4 nozzle.json (printable_area)",
+     "tier_hint": "control",
+     "validated": true,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "m1d",
+     "name": "M1D",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Shape is our best guess."
+    }
+   ]
+  },
+  {
+   "id": "snapmaker",
+   "name": "Snapmaker",
+   "models": [
+    {
+     "id": "u1",
+     "name": "U1",
+     "family": "moonraker",
+     "shape": "toolchanger",
+     "bed_mm": [
+      270.0,
+      270.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Snapmaker/machine/Snapmaker U1 (0.4 nozzle).json (printable_area)",
+     "tier_hint": "control",
+     "validated": true,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the U1 is on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the U1 screen open Settings, then Network, and note the IP address.",
+       "image_key": "u1_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Four toolheads. Stop uses the printer's own cancel command and always asks you to confirm."
+    },
+    {
+     "id": "snapmaker-2-a150",
+     "name": "2.0 A150",
+     "family": "snapmaker2",
+     "shape": "bedslinger",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the controller screen are on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the Snapmaker touchscreen open Settings, then Network, and note the IP address.",
+       "image_key": "snapmaker2_ip"
+      },
+      {
+       "text": "Enter the IP address and tap Pair. Confirm the connection on the touchscreen when it asks.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "snapmaker-2-a250",
+     "name": "2.0 A250",
+     "family": "snapmaker2",
+     "shape": "bedslinger",
+     "bed_mm": [
+      230.0,
+      250.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Snapmaker/machine/Snapmaker A250 (0.4 nozzle).json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the controller screen are on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the Snapmaker touchscreen open Settings, then Network, and note the IP address.",
+       "image_key": "snapmaker2_ip"
+      },
+      {
+       "text": "Enter the IP address and tap Pair. Confirm the connection on the touchscreen when it asks.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "snapmaker-2-a350",
+     "name": "2.0 A350",
+     "family": "snapmaker2",
+     "shape": "bedslinger",
+     "bed_mm": [
+      320.0,
+      350.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Snapmaker/machine/Snapmaker A350 (0.4 nozzle).json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the controller screen are on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the Snapmaker touchscreen open Settings, then Network, and note the IP address.",
+       "image_key": "snapmaker2_ip"
+      },
+      {
+       "text": "Enter the IP address and tap Pair. Confirm the connection on the touchscreen when it asks.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "j1",
+     "name": "J1",
+     "family": "snapmaker2",
+     "shape": "idex",
+     "bed_mm": [
+      324.0,
+      200.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Snapmaker/machine/Snapmaker J1 (0.4 nozzle).json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the controller screen are on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the Snapmaker touchscreen open Settings, then Network, and note the IP address.",
+       "image_key": "snapmaker2_ip"
+      },
+      {
+       "text": "Enter the IP address and tap Pair. Confirm the connection on the touchscreen when it asks.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "artisan",
+     "name": "Artisan",
+     "family": "snapmaker2",
+     "shape": "bedslinger",
+     "bed_mm": [
+      400.0,
+      400.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Snapmaker/machine/Snapmaker Artisan (0.4 nozzle).json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the controller screen are on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the Snapmaker touchscreen open Settings, then Network, and note the IP address.",
+       "image_key": "snapmaker2_ip"
+      },
+      {
+       "text": "Enter the IP address and tap Pair. Confirm the connection on the touchscreen when it asks.",
+       "image_key": "enter_host"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prusa",
+   "name": "Prusa",
+   "models": [
+    {
+     "id": "mk4",
+     "name": "MK4 / MK4S",
+     "family": "prusalink",
+     "shape": "bedslinger",
+     "bed_mm": [
+      250.0,
+      210.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Prusa/machine/Prusa MK4 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "api_key"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, then PrusaLink. Note the IP address and the API key shown there.",
+       "image_key": "prusalink_key"
+      },
+      {
+       "text": "Enter the IP address and the API key and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "core-one",
+     "name": "Core One",
+     "family": "prusalink",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      250.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Prusa/machine/Prusa CORE One 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "api_key"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, then PrusaLink. Note the IP address and the API key shown there.",
+       "image_key": "prusalink_key"
+      },
+      {
+       "text": "Enter the IP address and the API key and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "mini-plus",
+     "name": "MINI+",
+     "family": "prusalink",
+     "shape": "bedslinger",
+     "bed_mm": [
+      180.0,
+      180.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Prusa/machine/Prusa MINI 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "api_key"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, then PrusaLink. Note the IP address and the API key shown there.",
+       "image_key": "prusalink_key"
+      },
+      {
+       "text": "Enter the IP address and the API key and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "xl",
+     "name": "XL",
+     "family": "prusalink",
+     "shape": "toolchanger",
+     "bed_mm": [
+      360.0,
+      360.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Prusa/machine/Prusa XL 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "api_key"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, then PrusaLink. Note the IP address and the API key shown there.",
+       "image_key": "prusalink_key"
+      },
+      {
+       "text": "Enter the IP address and the API key and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anycubic",
+   "name": "Anycubic",
+   "models": [
+    {
+     "id": "kobra-3",
+     "name": "Kobra 3",
+     "family": "anycubic",
+     "shape": "bedslinger",
+     "bed_mm": [
+      255.0,
+      255.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Anycubic/machine/Anycubic Kobra 3 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "anycubic_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "kobra-s1",
+     "name": "Kobra S1",
+     "family": "anycubic",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      250.0,
+      250.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Anycubic/machine/Anycubic Kobra S1 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and note the IP address.",
+       "image_key": "anycubic_ip"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qidi",
+   "name": "Qidi",
+   "models": [
+    {
+     "id": "q1-pro",
+     "name": "Q1 Pro",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      245.0,
+      245.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Qidi/machine/Qidi Q1 Pro 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "plus4",
+     "name": "Plus4",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      305.0,
+      305.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Qidi/machine/Qidi X-Plus 4 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "name": "Q2",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      270.0,
+      270.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Qidi/machine/Qidi Q2 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "x-max-4",
+     "name": "X-Max 4",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      390.0,
+      390.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Qidi/machine/Qidi X-Max 4 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flashforge",
+   "name": "Flashforge",
+   "models": [
+    {
+     "id": "adventurer-5m",
+     "name": "Adventurer 5M",
+     "family": "flashforge",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      220.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Flashforge/machine/Flashforge Adventurer 5M 0.4 Nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and switch on LAN mode. Note the IP address.",
+       "image_key": "flashforge_lan"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "adventurer-5m-pro",
+     "name": "Adventurer 5M Pro",
+     "family": "flashforge",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      220.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Flashforge/machine/Flashforge Adventurer 5M Pro 0.4 Nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and switch on LAN mode. Note the IP address.",
+       "image_key": "flashforge_lan"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "ad5x",
+     "name": "AD5X",
+     "family": "flashforge",
+     "shape": "corexy_enclosed",
+     "bed_mm": [
+      220.0,
+      220.0
+     ],
+     "bed_source": "OrcaSlicer 2.x bundled machine profile: Flashforge/machine/Flashforge AD5X 0.4 nozzle.json (printable_area)",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer is on your Wi-Fi.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "On the printer screen open Settings, then Network, and switch on LAN mode. Note the IP address.",
+       "image_key": "flashforge_lan"
+      },
+      {
+       "text": "Type the IP address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "voron",
+   "name": "Voron",
+   "models": [
+    {
+     "id": "voron-2-4",
+     "name": "Voron 2.4",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "voron-trident",
+     "name": "Voron Trident",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    },
+    {
+     "id": "voron-0",
+     "name": "Voron 0",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lightmake",
+   "name": "LightMake",
+   "models": [
+    {
+     "id": "l4",
+     "name": "L4",
+     "family": "moonraker",
+     "shape": "multihead",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Likely Klipper. Shape is our best guess until a unit is tested."
+    }
+   ]
+  },
+  {
+   "id": "co-print",
+   "name": "Co Print",
+   "models": [
+    {
+     "id": "quadro",
+     "name": "Quadro",
+     "family": "moonraker",
+     "shape": "multihead",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Likely Klipper. Shape is our best guess until a unit is tested."
+    }
+   ]
+  },
+  {
+   "id": "atomform",
+   "name": "AtomForm",
+   "models": [
+    {
+     "id": "palette-300",
+     "name": "Palette 300",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Unknown until units ship. Watch only until then."
+    }
+   ]
+  },
+  {
+   "id": "axiloop",
+   "name": "AxiLoop",
+   "models": [
+    {
+     "id": "mc8",
+     "name": "MC8",
+     "family": "moonraker",
+     "shape": "multihead",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Eight toolheads. Unknown until units ship. Watch only until then."
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "name": "Other / not listed",
+   "models": [
+    {
+     "id": "klipper",
+     "name": "Any Klipper printer (Moonraker)",
+     "family": "moonraker",
+     "shape": "corexy_enclosed",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Make sure the printer and the hub are on the same Wi-Fi or network.",
+       "image_key": "net_same_wifi"
+      },
+      {
+       "text": "Open the printer's web page (Mainsail or Fluidd). Its address in the browser bar, without the port, is what we need.",
+       "image_key": "moonraker_find_host"
+      },
+      {
+       "text": "Type that address into the Host box and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Works with anything running Moonraker."
+    },
+    {
+     "id": "octoprint",
+     "name": "Any printer running OctoPrint",
+     "family": "octoprint",
+     "shape": "bedslinger",
+     "tier_hint": "watch",
+     "validated": false,
+     "fields": [
+      "host",
+      "api_key"
+     ],
+     "pairing_steps": [
+      {
+       "text": "Open OctoPrint in your browser. The address in the browser bar is the Host.",
+       "image_key": "octoprint_host"
+      },
+      {
+       "text": "In OctoPrint open Settings, then Application Keys (or API), and create a key for PrinterPilot.",
+       "image_key": "octoprint_key"
+      },
+      {
+       "text": "Enter the address and the key and tap Pair.",
+       "image_key": "enter_host"
+      }
+     ],
+     "note": "Watch only."
+    }
+   ]
+  }
+ ]
+}
